@@ -190,7 +190,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :white_check_mark: Velero `v1.12.4` — all 7 repos aligned
 
-:shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.3#shield-open-cve-fix-prs-1)
+:white_check_mark: No open CVE fix PRs
 
 > Latest PR: [oadp-must-gather #147](https://github.com/openshift/oadp-must-gather/pull/147) Wave 5 · **today**
 
@@ -199,7 +199,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 **Open rebase PRs:**
 
-- [openshift-velero-plugin #441](https://github.com/openshift/openshift-velero-plugin/pull/441) — Wave 4 (2026-07-14)
 - [oadp-must-gather #147](https://github.com/openshift/oadp-must-gather/pull/147) — Wave 5 (2026-07-14)
 
 <details>
@@ -209,17 +208,13 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 *OADP Rebase Status: oadp-1.3*
 7/9 repos ready (77%) | 3 error(s)
 :white_check_mark: Velero v1.12.4 — all 7 repos aligned
-:shield: 1 open CVE fix PR(s)
-  • openshift/openshift-velero-plugin #441 — Fix 6 CVEs (CVE-2024-41110, CVE-2026-34986, CVE-2025-52881, ...)
-    https://github.com/openshift/openshift-velero-plugin/pull/441
+:white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
   • Wave 3 — Plugins and Operator (4/5)
   • Wave 5 — Final Dependents (0/1)
 
 :memo: Open rebase PRs:
-  • openshift-velero-plugin #441 — Wave 4 (2026-07-14)
-    https://github.com/openshift/openshift-velero-plugin/pull/441
   • oadp-must-gather #147 — Wave 5 (2026-07-14)
     https://github.com/openshift/oadp-must-gather/pull/147
 
