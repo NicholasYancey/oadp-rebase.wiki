@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.3
 
-_Generated 2026-07-14 22:54 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-07-14 23:49 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **7/9 repos ready (77%)** | 3 errors
 
@@ -69,13 +69,14 @@ All 7 repos pinned at or after `v1.12.4` (`7d8417b2c587`)
 | [oadp-must-gather](https://github.com/openshift/oadp-must-gather/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.3](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-oadp-must-gather-oadp-1-3)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-oadp-must-gather-oadp-1-3) | [#147](https://github.com/openshift/oadp-must-gather/pull/147) | [✅](https://github.com/oadp-rebasebot/oadp-must-gather/tree/rebase-bot-oadp-1.3) | [1.25.8](https://github.com/openshift/oadp-must-gather/blob/oadp-1.3/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/oadp-must-gather) | 5/6 | — | [2026-07-14](https://quay.io/repository/konveyor/oadp-must-gather?tab=tags) | [rhel_9_golang_1.24](https://github.com/openshift/oadp-must-gather/blob/oadp-1.3/konflux.Dockerfile) |
 
 **oadp-must-gather**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.3): `059bc655127a` → `0a6d8198d8dd`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.3): `059bc655127a` → `5000c2e2a196`
   - [`96063c2c8cb8`](https://github.com/openshift/oadp-operator/commit/96063c2c8cb8f1f650135018b5cbdd970893cf22) Added image ref for oadp-1.3
   - [`ba73c61a57ca`](https://github.com/openshift/oadp-operator/commit/ba73c61a57cae6b4cdd045e3db8abe7063eb86db) Merge pull request #2296 from NicholasYancey/image-ref-oadp-1.3
   - [`d7e87816cef7`](https://github.com/openshift/oadp-operator/commit/d7e87816cef73bee630c886f66843da0d6c737ad) Backport cli download controller to oadp-1.3
   - [`1e630af8589e`](https://github.com/openshift/oadp-operator/commit/1e630af8589eb35cf552c47974f8872b86495eff) Add consoleclidownloads kubebuilder RBAC marker to dpa_controller.go
   - [`5a10b977be5a`](https://github.com/openshift/oadp-operator/commit/5a10b977be5ad19ca9089de976920a93f62099a7) UPSTREAM: <drop>: Updating go modules (#2298)
   - [`0a6d8198d8dd`](https://github.com/openshift/oadp-operator/commit/0a6d8198d8ddb20a50b361631c8f3c61d1a19dfe) Merge pull request #2299 from NicholasYancey/backport-cli-download-1.3
+  - [`5000c2e2a196`](https://github.com/openshift/oadp-operator/commit/5000c2e2a196a6702629e161ae36411323682b92) Backport cli e2e 1.3 (#2300)
 
 ---
 
