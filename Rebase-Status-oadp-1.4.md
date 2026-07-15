@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.4
 
-_Generated 2026-07-15 09:58 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-07-15 11:36 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **4/11 repos ready (36%)** | 9 errors | 1 warnings
 
@@ -38,15 +38,15 @@ All 7 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
 
 **kopia**
 - :chart_with_downwards_trend: `github.com/prometheus/common`: `v0.44.0` → `v0.52.3`
-- :chart_with_downwards_trend: `github.com/google/fswalker`: `v0.3.2` → `v0.3.3`
-- :chart_with_downwards_trend: `github.com/prometheus/client_golang`: `v1.16.0` → `v1.19.0`
-- :chart_with_downwards_trend: `github.com/Azure/azure-sdk-for-go/sdk/azidentity`: `v1.3.1` → `v1.5.2`
-- :chart_with_downwards_trend: `github.com/hanwen/go-fuse/v2`: `v2.4.0` → `v2.5.1`
-- :chart_with_downwards_trend: `github.com/Azure/azure-sdk-for-go/sdk/storage/azblob`: `v1.1.0` → `v1.3.2`
 - :chart_with_downwards_trend: `github.com/alecthomas/kingpin/v2`: `v2.3.2` → `v2.4.0`
+- :chart_with_downwards_trend: `github.com/google/fswalker`: `v0.3.2` → `v0.3.3`
 - :chart_with_downwards_trend: `go.uber.org/zap`: `v1.25.0` → `v1.27.0`
-- :chart_with_downwards_trend: `github.com/Azure/azure-sdk-for-go/sdk/azcore`: `v1.7.1` → `v1.11.1`
+- :chart_with_downwards_trend: `github.com/Azure/azure-sdk-for-go/sdk/azidentity`: `v1.3.1` → `v1.5.2`
 - :chart_with_downwards_trend: `github.com/gorilla/mux`: `v1.8.0` → `v1.8.1`
+- :chart_with_downwards_trend: `github.com/Azure/azure-sdk-for-go/sdk/storage/azblob`: `v1.1.0` → `v1.3.2`
+- :chart_with_downwards_trend: `github.com/hanwen/go-fuse/v2`: `v2.4.0` → `v2.5.1`
+- :chart_with_downwards_trend: `github.com/prometheus/client_golang`: `v1.16.0` → `v1.19.0`
+- :chart_with_downwards_trend: `github.com/Azure/azure-sdk-for-go/sdk/azcore`: `v1.7.1` → `v1.11.1`
 - :warning: 10 direct deps downgraded vs upstream
 
 ## :white_check_mark: Wave 2 — Velero Integration (1/1)
@@ -188,6 +188,9 @@ All 7 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`e59ab22cced4`](https://github.com/migtools/kopia/commit/e59ab22cced46d8bc70fcd46d1314758943e6462) fix(deps): remediate HIGH/CRITICAL CVEs in Go dependencies
   - [`9cad90910e44`](https://github.com/migtools/kopia/commit/9cad90910e44e508f3dd14ac47d949676be314fa) UPSTREAM: <drop>: Updating go modules
   - [`e16b6993d3fe`](https://github.com/migtools/kopia/commit/e16b6993d3fefaccb3482bc8a9bc7074562b1761) Merge pull request #39 from oadp-rebasebot/rebase-bot-oadp-1.4
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `d2360cc9d557` → `21da6ab34f9e`
+  - [`12cc772534c0`](https://github.com/openshift/velero/commit/12cc772534c0ac50849505f653ad9d6477fc9f40) UPSTREAM: <drop>: Updating go modules
+  - [`21da6ab34f9e`](https://github.com/openshift/velero/commit/21da6ab34f9ef07312c2275ef1b2e0b461191728) Merge pull request #540 from oadp-rebasebot/rebase-bot-oadp-1.4
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.4): `3b709ad463d9` → `e16b6993d3fe`
   - [`c68a5451291a`](https://github.com/migtools/kopia/commit/c68a5451291a90c21d41a9c18b7ead8642bdf9d2) build(deps-dev): bump electron from 26.1.0 to 26.2.1 in /app (#3320)
   - [`ce15e98a4b5a`](https://github.com/migtools/kopia/commit/ce15e98a4b5a5049d506d78d6bc59c1bab8b0ab0) build(deps): bump github/codeql-action from 2.21.5 to 2.21.7 (#3325)
@@ -422,9 +425,6 @@ All 7 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`e59ab22cced4`](https://github.com/migtools/kopia/commit/e59ab22cced46d8bc70fcd46d1314758943e6462) fix(deps): remediate HIGH/CRITICAL CVEs in Go dependencies
   - [`9cad90910e44`](https://github.com/migtools/kopia/commit/9cad90910e44e508f3dd14ac47d949676be314fa) UPSTREAM: <drop>: Updating go modules
   - [`e16b6993d3fe`](https://github.com/migtools/kopia/commit/e16b6993d3fefaccb3482bc8a9bc7074562b1761) Merge pull request #39 from oadp-rebasebot/rebase-bot-oadp-1.4
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `d2360cc9d557` → `21da6ab34f9e`
-  - [`12cc772534c0`](https://github.com/openshift/velero/commit/12cc772534c0ac50849505f653ad9d6477fc9f40) UPSTREAM: <drop>: Updating go modules
-  - [`21da6ab34f9e`](https://github.com/openshift/velero/commit/21da6ab34f9ef07312c2275ef1b2e0b461191728) Merge pull request #540 from oadp-rebasebot/rebase-bot-oadp-1.4
 
 **oadp-cli**
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `ea5de9549ff4` → `21da6ab34f9e`
