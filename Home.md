@@ -121,7 +121,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :shield: 3 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.4#shield-open-cve-fix-prs-3)
 
-> Latest PR: [oadp-must-gather #143](https://github.com/openshift/oadp-must-gather/pull/143) Wave 5 · **2 days ago**
+> Latest PR: [oadp-operator #2302](https://github.com/openshift/oadp-operator/pull/2302) Wave 3 · **today**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.4#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (1/6)](Rebase-Status-oadp-1.4#construction-wave-3--plugins-and-operator-16)
@@ -130,7 +130,8 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 **Open rebase PRs:**
 
 - [kopia #40](https://github.com/migtools/kopia/pull/40) — Wave 1 (2026-07-13)
-- [velero #543](https://github.com/openshift/velero/pull/543) — Wave 2 (2026-07-13)
+- [velero #553](https://github.com/openshift/velero/pull/553) — Wave 2 (2026-07-15)
+- [oadp-operator #2302](https://github.com/openshift/oadp-operator/pull/2302) — Wave 3 (2026-07-15)
 - [velero-plugin-for-aws #155](https://github.com/openshift/velero-plugin-for-aws/pull/155) — Wave 3 (2026-07-08)
 - [velero-plugin-for-gcp #152](https://github.com/openshift/velero-plugin-for-gcp/pull/152) — Wave 3 (2026-07-08)
 - [oadp-must-gather #143](https://github.com/openshift/oadp-must-gather/pull/143) — Wave 5 (2026-07-13)
@@ -159,8 +160,10 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 :memo: Open rebase PRs:
   • kopia #40 — Wave 1 (2026-07-13)
     https://github.com/migtools/kopia/pull/40
-  • velero #543 — Wave 2 (2026-07-13)
-    https://github.com/openshift/velero/pull/543
+  • velero #553 — Wave 2 (2026-07-15)
+    https://github.com/openshift/velero/pull/553
+  • oadp-operator #2302 — Wave 3 (2026-07-15)
+    https://github.com/openshift/oadp-operator/pull/2302
   • velero-plugin-for-aws #155 — Wave 3 (2026-07-08)
     https://github.com/openshift/velero-plugin-for-aws/pull/155
   • velero-plugin-for-gcp #152 — Wave 3 (2026-07-08)
