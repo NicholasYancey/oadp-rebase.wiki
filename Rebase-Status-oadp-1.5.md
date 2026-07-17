@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.5
 
-_Generated 2026-07-17 22:43 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-07-17 23:48 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **1/13 repos ready (7%)** | 12 errors
 
@@ -726,16 +726,16 @@ _Generated 2026-07-17 22:43 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`04e8f00c613a`](https://github.com/openshift/velero/commit/04e8f00c613a79a3e808f90bfdfb8589c3d6ef1f) Merge pull request #541 from oadp-rebasebot/rebase-bot-oadp-1.5
   - [`98482fdb5175`](https://github.com/openshift/velero/commit/98482fdb5175b176377819233254239a51aa6e0f) Fix CVE-2026-34986
   - [`c9cfd6421c45`](https://github.com/openshift/velero/commit/c9cfd6421c452aefd3c69d8171db0fc4382a964b) Merge pull request #544 from oadp-rebasebot/cve-fix/oadp-1.5/20260713-1
-- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.5): `84facc5965e3` → `a89770bdd70e`
-  - [`1936bbada264`](https://github.com/migtools/kopia/commit/1936bbada2646896a8203b1a048016ad0df6c83e) fix cve's for 1.5.8
-  - [`0b8e2ce6467d`](https://github.com/migtools/kopia/commit/0b8e2ce6467d41fbb48cb7510769038f5d7523bf) screw ur checks
-  - [`a89770bdd70e`](https://github.com/migtools/kopia/commit/a89770bdd70e4b8070a54b7f9ebd56e6fc313990) Merge pull request #25 from migtools/oadp158cve
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `d673230b813e` → `c9cfd6421c45`
   - [`8afc61b4cf35`](https://github.com/openshift/velero/commit/8afc61b4cf352f141d27291c23190684062bf26e) UPSTREAM: <drop>: Updating go modules
   - [`d5e66c7ed438`](https://github.com/openshift/velero/commit/d5e66c7ed438af4914a5c21bc681e19a41ce4309) UPSTREAM: <drop>: update restic @ 34ec6f236 (branch oadp-1.5)
   - [`04e8f00c613a`](https://github.com/openshift/velero/commit/04e8f00c613a79a3e808f90bfdfb8589c3d6ef1f) Merge pull request #541 from oadp-rebasebot/rebase-bot-oadp-1.5
   - [`98482fdb5175`](https://github.com/openshift/velero/commit/98482fdb5175b176377819233254239a51aa6e0f) Fix CVE-2026-34986
   - [`c9cfd6421c45`](https://github.com/openshift/velero/commit/c9cfd6421c452aefd3c69d8171db0fc4382a964b) Merge pull request #544 from oadp-rebasebot/cve-fix/oadp-1.5/20260713-1
+- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.5): `84facc5965e3` → `a89770bdd70e`
+  - [`1936bbada264`](https://github.com/migtools/kopia/commit/1936bbada2646896a8203b1a048016ad0df6c83e) fix cve's for 1.5.8
+  - [`0b8e2ce6467d`](https://github.com/migtools/kopia/commit/0b8e2ce6467d41fbb48cb7510769038f5d7523bf) screw ur checks
+  - [`a89770bdd70e`](https://github.com/migtools/kopia/commit/a89770bdd70e4b8070a54b7f9ebd56e6fc313990) Merge pull request #25 from migtools/oadp158cve
 
 **oadp-cli**
 - :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.5): `8b31db9e5f3f` → `02c34c5b9b5e`
