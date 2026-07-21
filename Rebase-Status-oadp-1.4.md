@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.4
 
-_Generated 2026-07-21 02:10 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-07-21 05:46 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **5/11 repos ready (45%)** | 6 errors
 
@@ -38,7 +38,7 @@ All 7 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
 
 | Component | Upstream | Rebase CI | PR | Rebase | Go | CI | Deps | Drift | Quay | Konflux |
 | --- | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [velero](https://github.com/openshift/velero/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.14.0](https://github.com/velero-io/velero/tree/v1.14.0) | [![oadp-1.4](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-4)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-4) | [#553](https://github.com/openshift/velero/pull/553) | [✅](https://github.com/oadp-rebasebot/velero/tree/rebase-bot-oadp-1.4) | [1.25.0](https://github.com/openshift/velero/blob/oadp-1.4/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero) | 1/2 | ✅ | [2026-07-21](https://quay.io/repository/konveyor/velero?tab=tags) [(2/2)](#images-velero) | [rhel_9_golang_1.25](https://github.com/openshift/velero/blob/oadp-1.4/konflux.Dockerfile) |
+| [velero](https://github.com/openshift/velero/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.14.0](https://github.com/velero-io/velero/tree/v1.14.0) | [![oadp-1.4](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-4)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-4) | [#553](https://github.com/openshift/velero/pull/553) | [✅](https://github.com/oadp-rebasebot/velero/tree/rebase-bot-oadp-1.4) | [1.25.0](https://github.com/openshift/velero/blob/oadp-1.4/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero) | 1/2 | ✅ | [2026-07-21](https://quay.io/repository/konveyor/velero-restore-helper?tab=tags) [(2/2)](#images-velero) | [rhel_9_golang_1.25](https://github.com/openshift/velero/blob/oadp-1.4/konflux.Dockerfile) |
 
 **velero**
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.4): `e16b6993d3fe` → `8c9b4fe2502c`
@@ -128,6 +128,9 @@ All 7 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`12ea8f4281bd`](https://github.com/migtools/kopia/commit/12ea8f4281bd746bbbb83c4b69ec61e943350105) UPSTREAM: <drop>: reconcile go.mod versions with upstream
   - [`932d7eb3581f`](https://github.com/migtools/kopia/commit/932d7eb3581f32b550fdf97e87379d50ea085044) UPSTREAM: <drop>: Updating go modules
   - [`8c9b4fe2502c`](https://github.com/migtools/kopia/commit/8c9b4fe2502cec69be6a36117adf819e67c20c1f) Merge pull request #42 from oadp-rebasebot/rebase-bot-oadp-1.4
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `d2360cc9d557` → `21da6ab34f9e`
+  - [`12cc772534c0`](https://github.com/openshift/velero/commit/12cc772534c0ac50849505f653ad9d6477fc9f40) UPSTREAM: <drop>: Updating go modules
+  - [`21da6ab34f9e`](https://github.com/openshift/velero/commit/21da6ab34f9ef07312c2275ef1b2e0b461191728) Merge pull request #540 from oadp-rebasebot/rebase-bot-oadp-1.4
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.4): `3b709ad463d9` → `8c9b4fe2502c`
   - [`c68a5451291a`](https://github.com/migtools/kopia/commit/c68a5451291a90c21d41a9c18b7ead8642bdf9d2) build(deps-dev): bump electron from 26.1.0 to 26.2.1 in /app (#3320)
   - [`ce15e98a4b5a`](https://github.com/migtools/kopia/commit/ce15e98a4b5a5049d506d78d6bc59c1bab8b0ab0) build(deps): bump github/codeql-action from 2.21.5 to 2.21.7 (#3325)
@@ -365,9 +368,6 @@ All 7 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`12ea8f4281bd`](https://github.com/migtools/kopia/commit/12ea8f4281bd746bbbb83c4b69ec61e943350105) UPSTREAM: <drop>: reconcile go.mod versions with upstream
   - [`932d7eb3581f`](https://github.com/migtools/kopia/commit/932d7eb3581f32b550fdf97e87379d50ea085044) UPSTREAM: <drop>: Updating go modules
   - [`8c9b4fe2502c`](https://github.com/migtools/kopia/commit/8c9b4fe2502cec69be6a36117adf819e67c20c1f) Merge pull request #42 from oadp-rebasebot/rebase-bot-oadp-1.4
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `d2360cc9d557` → `21da6ab34f9e`
-  - [`12cc772534c0`](https://github.com/openshift/velero/commit/12cc772534c0ac50849505f653ad9d6477fc9f40) UPSTREAM: <drop>: Updating go modules
-  - [`21da6ab34f9e`](https://github.com/openshift/velero/commit/21da6ab34f9ef07312c2275ef1b2e0b461191728) Merge pull request #540 from oadp-rebasebot/rebase-bot-oadp-1.4
 
 **oadp-cli**
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `ea5de9549ff4` → `21da6ab34f9e`
