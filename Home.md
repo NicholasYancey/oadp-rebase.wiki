@@ -49,7 +49,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 1/13 repos ready (7%) | 12 error(s)
 
-:construction: Velero `v1.16.2` — 6/10 repos aligned ([details](Rebase-Status-oadp-1.5#velero-tag-alignment))
+:construction: Velero `v1.16.2` — 7/10 repos aligned ([details](Rebase-Status-oadp-1.5#velero-tag-alignment))
 
 :shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.5#shield-open-cve-fix-prs-1)
 
@@ -74,7 +74,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 ```
 *OADP Rebase Status: oadp-1.5*
 1/13 repos ready (7%) | 12 error(s)
-:construction: Velero v1.16.2 — 6/10 repos aligned
+:construction: Velero v1.16.2 — 7/10 repos aligned
 :shield: 1 open CVE fix PR(s)
   • openshift/oadp-operator #2295 — Fix CVE-2026-34986
     https://github.com/openshift/oadp-operator/pull/2295
