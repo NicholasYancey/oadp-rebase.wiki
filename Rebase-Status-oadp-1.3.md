@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.3
 
-_Generated 2026-07-24 20:17 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-07-24 22:02 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **8/9 repos ready (88%)** | 1 errors
 
@@ -64,7 +64,7 @@ All 7 repos pinned at or after `v1.12.4` (`7d8417b2c587`)
 | [oadp-must-gather](https://github.com/openshift/oadp-must-gather/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.3](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-oadp-must-gather-oadp-1-3)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-oadp-must-gather-oadp-1-3) | — | [✅](https://github.com/oadp-rebasebot/oadp-must-gather/tree/rebase-bot-oadp-1.3) | [1.25.8](https://github.com/openshift/oadp-must-gather/blob/oadp-1.3/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/oadp-must-gather) | 5/6 | — | [2026-07-24](https://quay.io/repository/konveyor/oadp-must-gather?tab=tags) | [rhel_9_golang_1.24](https://github.com/openshift/oadp-must-gather/blob/oadp-1.3/konflux.Dockerfile) |
 
 **oadp-must-gather**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.3): `5000c2e2a196` → `d911a14ec15c`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.3): `5000c2e2a196` → `14c44e5e84aa`
   - [`e1f6ef19d9fa`](https://github.com/openshift/oadp-operator/commit/e1f6ef19d9fa261aa49bad570c9e3cfde17fe424) update go.mod
   - [`c5756737f1e0`](https://github.com/openshift/oadp-operator/commit/c5756737f1e0fca55fa660da877375d0969cebb5) Merge pull request #2303 from weshayutin/oadp-13-modupdate
   - [`0ac8a8f33d8b`](https://github.com/openshift/oadp-operator/commit/0ac8a8f33d8b06f81b5353a4c4cc08900d6e82b6) add readiness probes and service accounts to CLI download server
@@ -73,6 +73,8 @@ All 7 repos pinned at or after `v1.12.4` (`7d8417b2c587`)
   - [`669f0dfd962c`](https://github.com/openshift/oadp-operator/commit/669f0dfd962ce61a14784706cb4e1d36fedff0bd) Merge pull request #2317 from NicholasYancey/add-startup-probe-1.3
   - [`b81af64fcd38`](https://github.com/openshift/oadp-operator/commit/b81af64fcd38b8ddf0814c004cfa6c700ef048af) reconciling the ServiceAccount
   - [`d911a14ec15c`](https://github.com/openshift/oadp-operator/commit/d911a14ec15c17e78c7c4fda1000b3fca49681de) Merge pull request #2323 from NicholasYancey/backport-service-account-reconcile-1.3
+  - [`7694c45160c2`](https://github.com/openshift/oadp-operator/commit/7694c45160c2104c2f60df044cb68e76fa772fb2) Added backfill to startup probe
+  - [`14c44e5e84aa`](https://github.com/openshift/oadp-operator/commit/14c44e5e84aadb33b26dc21987cb2e9fa3435bf3) Merge pull request #2326 from NicholasYancey/fix-startup-probe-backfill-1.3
 
 ---
 
