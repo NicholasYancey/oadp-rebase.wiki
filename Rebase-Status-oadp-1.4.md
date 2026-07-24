@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.4
 
-_Generated 2026-07-24 18:15 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-07-24 20:17 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **5/11 repos ready (45%)** | 6 errors
 
@@ -91,7 +91,7 @@ All 7 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
 | [oadp-cli](https://github.com/migtools/oadp-cli/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.4](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-cli-oadp-1-4)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-cli-oadp-1-4) | — | [✅](https://github.com/oadp-rebasebot/oadp-cli/tree/rebase-bot-oadp-1.4) | [1.25.0](https://github.com/migtools/oadp-cli/blob/oadp-1.4/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-cli) | 2/3 | — | [2026-07-24](https://quay.io/repository/konveyor/oadp-cli-binaries?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-cli/blob/oadp-1.4/konflux.Dockerfile) |
 
 **oadp-must-gather**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.4): `c6f44732952f` → `59175fda0f40`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.4): `c6f44732952f` → `17801ccb5250`
   - [`ee23fb1df283`](https://github.com/openshift/oadp-operator/commit/ee23fb1df28336bf5325192a1f427ad6cc9f9009) Bump CSV metadata to v1.4.11
   - [`dbc2eda2a8c8`](https://github.com/openshift/oadp-operator/commit/dbc2eda2a8c88f5ac392cd44615a3ecbb9cd77f7) Merge pull request #2281 from Joeavaikath/bump-csv-1.4.11
   - [`e6227bf8bd34`](https://github.com/openshift/oadp-operator/commit/e6227bf8bd3441e7c4170a482ce03a2528759f75) Add e2e backup and restore test suite for oadp-cli (#1835)
@@ -115,6 +115,8 @@ All 7 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`a1eedd666133`](https://github.com/openshift/oadp-operator/commit/a1eedd6661332b9305a3a124d1491ea953f88c7d) add readiness probes to CLI download server (#2312)
   - [`d2351263e6db`](https://github.com/openshift/oadp-operator/commit/d2351263e6db39ec9c4a20c1621f96febd074d23) reconciling the ServiceAccount
   - [`59175fda0f40`](https://github.com/openshift/oadp-operator/commit/59175fda0f400eba8a5e926ece419830ee8e9851) Merge pull request #2322 from NicholasYancey/backport-service-account-reconcile-1.4
+  - [`03dafacc63e0`](https://github.com/openshift/oadp-operator/commit/03dafacc63e0de8f7e52a577cc93fc2ea795bcb8) added service probe
+  - [`17801ccb5250`](https://github.com/openshift/oadp-operator/commit/17801ccb5250f50322109fc7516ff7423f201b9a) Merge pull request #2325 from NicholasYancey/add-startup-probe-1.4-only
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `d2360cc9d557` → `21da6ab34f9e`
   - [`12cc772534c0`](https://github.com/openshift/velero/commit/12cc772534c0ac50849505f653ad9d6477fc9f40) UPSTREAM: <drop>: Updating go modules
   - [`21da6ab34f9e`](https://github.com/openshift/velero/commit/21da6ab34f9ef07312c2275ef1b2e0b461191728) Merge pull request #540 from oadp-rebasebot/rebase-bot-oadp-1.4
@@ -373,7 +375,7 @@ All 7 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`8c9b4fe2502c`](https://github.com/migtools/kopia/commit/8c9b4fe2502cec69be6a36117adf819e67c20c1f) Merge pull request #42 from oadp-rebasebot/rebase-bot-oadp-1.4
 
 **oadp-cli**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.4): `c10a22a15a36` → `59175fda0f40`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.4): `c10a22a15a36` → `17801ccb5250`
   - [`6e9b9a318b4b`](https://github.com/openshift/oadp-operator/commit/6e9b9a318b4bf29d5816474c0eba47740d3991ad) Add joeavaikath to OWNERS
   - [`86d0d3045e26`](https://github.com/openshift/oadp-operator/commit/86d0d3045e26bd8ae9408f89c73bac501b957c68) Merge pull request #2269 from Joeavaikath/owners-add-joeavaikath-oadp-1.4
   - [`5ef1f8628469`](https://github.com/openshift/oadp-operator/commit/5ef1f8628469356dc292b2f30ce9c4a5b8f9ca8b) Remove duplicate legacy controller-gen variable and target
@@ -401,6 +403,8 @@ All 7 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`a1eedd666133`](https://github.com/openshift/oadp-operator/commit/a1eedd6661332b9305a3a124d1491ea953f88c7d) add readiness probes to CLI download server (#2312)
   - [`d2351263e6db`](https://github.com/openshift/oadp-operator/commit/d2351263e6db39ec9c4a20c1621f96febd074d23) reconciling the ServiceAccount
   - [`59175fda0f40`](https://github.com/openshift/oadp-operator/commit/59175fda0f400eba8a5e926ece419830ee8e9851) Merge pull request #2322 from NicholasYancey/backport-service-account-reconcile-1.4
+  - [`03dafacc63e0`](https://github.com/openshift/oadp-operator/commit/03dafacc63e0de8f7e52a577cc93fc2ea795bcb8) added service probe
+  - [`17801ccb5250`](https://github.com/openshift/oadp-operator/commit/17801ccb5250f50322109fc7516ff7423f201b9a) Merge pull request #2325 from NicholasYancey/add-startup-probe-1.4-only
 
 ---
 

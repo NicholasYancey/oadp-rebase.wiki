@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-07-24 18:15 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-07-24 20:16 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **3/18 repos ready (16%)** | 15 errors
 
@@ -106,13 +106,18 @@ All 14 repos pinned at or after `v1.18.2-rc.2` (`c253c7fe37d7`)
 | [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 0/1 | — | [2026-07-24](https://quay.io/repository/konveyor/oadp-vmfr-access-sshd?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/konflux.Dockerfile) |
 
 **oadp-non-admin**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `cefcbc39372b` → `38eeab7c38d2`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `cefcbc39372b` → `44ea2ee1bcc9`
   - [`7f8b0d7c56ee`](https://github.com/openshift/oadp-operator/commit/7f8b0d7c56ee38537157a0b79985e2db380fcdc2) fix(gcp): use errors.Is/As for GCS bucket not-found checks
   - [`368a16c5bdce`](https://github.com/openshift/oadp-operator/commit/368a16c5bdce1e42caa35a4bc68904c08d2b43f6) add readiness probes to CLI and VMDP
   - [`e4c7155f5fef`](https://github.com/openshift/oadp-operator/commit/e4c7155f5fef9dfd80804228b0565771dd1159be) Add pods/log RBAC for kubevirt datamover controller
   - [`7957ae93b1bc`](https://github.com/openshift/oadp-operator/commit/7957ae93b1bceb4cd27172923e5c8d3759f3c78c) Merge pull request #2307 from openshift-cherrypick-robot/cherry-pick-2306-to-oadp-1.6
   - [`ca1b83e8a788`](https://github.com/openshift/oadp-operator/commit/ca1b83e8a7886d9837935dd2d1b03d42916c01a5) Merge pull request #2308 from openshift-cherrypick-robot/cherry-pick-2297-to-oadp-1.6
   - [`38eeab7c38d2`](https://github.com/openshift/oadp-operator/commit/38eeab7c38d24bc6ce4169ea1cee6d72f933f653) Merge pull request #2256 from openshift-cherrypick-robot/cherry-pick-2233-to-oadp-1.6
+  - [`f4211ec5ffea`](https://github.com/openshift/oadp-operator/commit/f4211ec5ffea0eba46c7a918aa7936b9e6e3b918) added service account to dev branch
+  - [`667173a91807`](https://github.com/openshift/oadp-operator/commit/667173a91807fc0b7f63f817a74e1a7f86d41b85) AutomountServiceAccountToken independently of ServiceAccountName
+  - [`21ca652b3ae5`](https://github.com/openshift/oadp-operator/commit/21ca652b3ae576f326aff9b3a3a9cfb71d664d99) Reconciled the ServiceAccount object
+  - [`4c768e7b5e8e`](https://github.com/openshift/oadp-operator/commit/4c768e7b5e8ed09f137a0a9d87c7cf8360bb73d5) CodeRabbit feedback implemented
+  - [`44ea2ee1bcc9`](https://github.com/openshift/oadp-operator/commit/44ea2ee1bcc94c6c6618b6ec0e81460c2a80b813) Merge pull request #2320 from openshift-cherrypick-robot/cherry-pick-2318-to-oadp-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `b7b4cdc9cc18` → `6eaceb8ae162`
   - [`b198a352f167`](https://github.com/openshift/velero/commit/b198a352f1672f0aeac751f905e5a15759dbcb9b) Bump velero version to v1.18.2-rc.2-OADP in konflux.Dockerfile
   - [`6eaceb8ae162`](https://github.com/openshift/velero/commit/6eaceb8ae162be4386a8ac25d09cd3225ecc6930) Merge pull request #545 from PrasadJoshi12/oadp-1.6-velero-v1.18.2-rc.2
@@ -146,13 +151,18 @@ All 14 repos pinned at or after `v1.18.2-rc.2` (`c253c7fe37d7`)
 | [kubevirt-datamover-plugin](https://github.com/migtools/kubevirt-datamover-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-plugin-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-plugin-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/kubevirt-datamover-plugin/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/migtools/kubevirt-datamover-plugin/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/kubevirt-datamover-plugin) | 0/2 | — | [2026-07-24](https://quay.io/repository/konveyor/kubevirt-datamover-plugin?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/kubevirt-datamover-plugin/blob/oadp-1.6/konflux.Dockerfile) |
 
 **oadp-must-gather**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `cefcbc39372b` → `38eeab7c38d2`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `cefcbc39372b` → `44ea2ee1bcc9`
   - [`7f8b0d7c56ee`](https://github.com/openshift/oadp-operator/commit/7f8b0d7c56ee38537157a0b79985e2db380fcdc2) fix(gcp): use errors.Is/As for GCS bucket not-found checks
   - [`368a16c5bdce`](https://github.com/openshift/oadp-operator/commit/368a16c5bdce1e42caa35a4bc68904c08d2b43f6) add readiness probes to CLI and VMDP
   - [`e4c7155f5fef`](https://github.com/openshift/oadp-operator/commit/e4c7155f5fef9dfd80804228b0565771dd1159be) Add pods/log RBAC for kubevirt datamover controller
   - [`7957ae93b1bc`](https://github.com/openshift/oadp-operator/commit/7957ae93b1bceb4cd27172923e5c8d3759f3c78c) Merge pull request #2307 from openshift-cherrypick-robot/cherry-pick-2306-to-oadp-1.6
   - [`ca1b83e8a788`](https://github.com/openshift/oadp-operator/commit/ca1b83e8a7886d9837935dd2d1b03d42916c01a5) Merge pull request #2308 from openshift-cherrypick-robot/cherry-pick-2297-to-oadp-1.6
   - [`38eeab7c38d2`](https://github.com/openshift/oadp-operator/commit/38eeab7c38d24bc6ce4169ea1cee6d72f933f653) Merge pull request #2256 from openshift-cherrypick-robot/cherry-pick-2233-to-oadp-1.6
+  - [`f4211ec5ffea`](https://github.com/openshift/oadp-operator/commit/f4211ec5ffea0eba46c7a918aa7936b9e6e3b918) added service account to dev branch
+  - [`667173a91807`](https://github.com/openshift/oadp-operator/commit/667173a91807fc0b7f63f817a74e1a7f86d41b85) AutomountServiceAccountToken independently of ServiceAccountName
+  - [`21ca652b3ae5`](https://github.com/openshift/oadp-operator/commit/21ca652b3ae576f326aff9b3a3a9cfb71d664d99) Reconciled the ServiceAccount object
+  - [`4c768e7b5e8e`](https://github.com/openshift/oadp-operator/commit/4c768e7b5e8ed09f137a0a9d87c7cf8360bb73d5) CodeRabbit feedback implemented
+  - [`44ea2ee1bcc9`](https://github.com/openshift/oadp-operator/commit/44ea2ee1bcc94c6c6618b6ec0e81460c2a80b813) Merge pull request #2320 from openshift-cherrypick-robot/cherry-pick-2318-to-oadp-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `b7b4cdc9cc18` → `6eaceb8ae162`
   - [`b198a352f167`](https://github.com/openshift/velero/commit/b198a352f1672f0aeac751f905e5a15759dbcb9b) Bump velero version to v1.18.2-rc.2-OADP in konflux.Dockerfile
   - [`6eaceb8ae162`](https://github.com/openshift/velero/commit/6eaceb8ae162be4386a8ac25d09cd3225ecc6930) Merge pull request #545 from PrasadJoshi12/oadp-1.6-velero-v1.18.2-rc.2
@@ -161,19 +171,24 @@ All 14 repos pinned at or after `v1.18.2-rc.2` (`c253c7fe37d7`)
   - [`6eaceb8ae162`](https://github.com/openshift/velero/commit/6eaceb8ae162be4386a8ac25d09cd3225ecc6930) Merge pull request #545 from PrasadJoshi12/oadp-1.6-velero-v1.18.2-rc.2
 
 **oadp-cli**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `cefcbc39372b` → `38eeab7c38d2`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `cefcbc39372b` → `44ea2ee1bcc9`
   - [`7f8b0d7c56ee`](https://github.com/openshift/oadp-operator/commit/7f8b0d7c56ee38537157a0b79985e2db380fcdc2) fix(gcp): use errors.Is/As for GCS bucket not-found checks
   - [`368a16c5bdce`](https://github.com/openshift/oadp-operator/commit/368a16c5bdce1e42caa35a4bc68904c08d2b43f6) add readiness probes to CLI and VMDP
   - [`e4c7155f5fef`](https://github.com/openshift/oadp-operator/commit/e4c7155f5fef9dfd80804228b0565771dd1159be) Add pods/log RBAC for kubevirt datamover controller
   - [`7957ae93b1bc`](https://github.com/openshift/oadp-operator/commit/7957ae93b1bceb4cd27172923e5c8d3759f3c78c) Merge pull request #2307 from openshift-cherrypick-robot/cherry-pick-2306-to-oadp-1.6
   - [`ca1b83e8a788`](https://github.com/openshift/oadp-operator/commit/ca1b83e8a7886d9837935dd2d1b03d42916c01a5) Merge pull request #2308 from openshift-cherrypick-robot/cherry-pick-2297-to-oadp-1.6
   - [`38eeab7c38d2`](https://github.com/openshift/oadp-operator/commit/38eeab7c38d24bc6ce4169ea1cee6d72f933f653) Merge pull request #2256 from openshift-cherrypick-robot/cherry-pick-2233-to-oadp-1.6
+  - [`f4211ec5ffea`](https://github.com/openshift/oadp-operator/commit/f4211ec5ffea0eba46c7a918aa7936b9e6e3b918) added service account to dev branch
+  - [`667173a91807`](https://github.com/openshift/oadp-operator/commit/667173a91807fc0b7f63f817a74e1a7f86d41b85) AutomountServiceAccountToken independently of ServiceAccountName
+  - [`21ca652b3ae5`](https://github.com/openshift/oadp-operator/commit/21ca652b3ae576f326aff9b3a3a9cfb71d664d99) Reconciled the ServiceAccount object
+  - [`4c768e7b5e8e`](https://github.com/openshift/oadp-operator/commit/4c768e7b5e8ed09f137a0a9d87c7cf8360bb73d5) CodeRabbit feedback implemented
+  - [`44ea2ee1bcc9`](https://github.com/openshift/oadp-operator/commit/44ea2ee1bcc94c6c6618b6ec0e81460c2a80b813) Merge pull request #2320 from openshift-cherrypick-robot/cherry-pick-2318-to-oadp-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `b7b4cdc9cc18` → `6eaceb8ae162`
   - [`b198a352f167`](https://github.com/openshift/velero/commit/b198a352f1672f0aeac751f905e5a15759dbcb9b) Bump velero version to v1.18.2-rc.2-OADP in konflux.Dockerfile
   - [`6eaceb8ae162`](https://github.com/openshift/velero/commit/6eaceb8ae162be4386a8ac25d09cd3225ecc6930) Merge pull request #545 from PrasadJoshi12/oadp-1.6-velero-v1.18.2-rc.2
 
 **kubevirt-datamover-plugin**
-- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-1.6): `0258f59b50f1` → `112264312bd0`
+- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-1.6): `0258f59b50f1` → `e59101fda7d7`
   - [`0d40e5011804`](https://github.com/migtools/kubevirt-datamover-controller/commit/0d40e501180423863b0fe9400af79690734d996b) Remove PR automation workflow
   - [`3e3e089f100b`](https://github.com/migtools/kubevirt-datamover-controller/commit/3e3e089f100be3ac73b870e20a392823d9082dae) Phase 0+1: DataDownload prerequisites and shared helper extraction
   - [`bdba8852061f`](https://github.com/migtools/kubevirt-datamover-controller/commit/bdba8852061f99f57fbf02736a42e9b438668035) fix: use ubi9 full image for qemu-img availability
@@ -199,6 +214,10 @@ All 14 repos pinned at or after `v1.18.2-rc.2` (`c253c7fe37d7`)
   - [`fea107c9bea8`](https://github.com/migtools/kubevirt-datamover-controller/commit/fea107c9bea8a9f3d587c9d215f7f04cd3946f17) Merge pull request #100 from openshift-cherrypick-robot/cherry-pick-92-to-oadp-1.6
   - [`f8b25fdd2e64`](https://github.com/migtools/kubevirt-datamover-controller/commit/f8b25fdd2e64fcc30989cbf611f415bbbda097ed) fix: read VMBackup failure detail from Reason, not Message
   - [`112264312bd0`](https://github.com/migtools/kubevirt-datamover-controller/commit/112264312bd0269f94c33801c8cc27231f8f1872) Merge pull request #132 from openshift-cherrypick-robot/cherry-pick-110-to-oadp-1.6
+  - [`a005a22b09b0`](https://github.com/migtools/kubevirt-datamover-controller/commit/a005a22b09b0595e554f8e6e1d6fd8f2e85dc5bb) [oadp-1.6] Force full backup when BSL checkpoint validation cannot confirm chain
+  - [`1fafebd365f0`](https://github.com/migtools/kubevirt-datamover-controller/commit/1fafebd365f00807d0174ab1368c423b55881c48) Merge pull request #137 from shubham-pampattiwar/cherry-pick-77-to-oadp-1.6
+  - [`cc249134c4dd`](https://github.com/migtools/kubevirt-datamover-controller/commit/cc249134c4ddc46257108b7be3a50f8e5662550e) [oadp-1.6] ci: upgrade workflow actions off deprecated Node 20
+  - [`e59101fda7d7`](https://github.com/migtools/kubevirt-datamover-controller/commit/e59101fda7d7e591681c967fa55540b97b66450c) Merge pull request #140 from shubham-pampattiwar/fix-lint-workflow-oadp-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `b7b4cdc9cc18` → `6eaceb8ae162`
   - [`b198a352f167`](https://github.com/openshift/velero/commit/b198a352f1672f0aeac751f905e5a15759dbcb9b) Bump velero version to v1.18.2-rc.2-OADP in konflux.Dockerfile
   - [`6eaceb8ae162`](https://github.com/openshift/velero/commit/6eaceb8ae162be4386a8ac25d09cd3225ecc6930) Merge pull request #545 from PrasadJoshi12/oadp-1.6-velero-v1.18.2-rc.2
