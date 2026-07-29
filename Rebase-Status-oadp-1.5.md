@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.5
 
-_Generated 2026-07-29 13:58 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-07-29 15:50 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **3/13 repos ready (23%)** | 10 errors
 
@@ -548,6 +548,12 @@ _Generated 2026-07-29 13:58 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`c9cfd6421c45`](https://github.com/openshift/velero/commit/c9cfd6421c452aefd3c69d8171db0fc4382a964b) Merge pull request #544 from oadp-rebasebot/cve-fix/oadp-1.5/20260713-1
   - [`8acbc327962b`](https://github.com/openshift/velero/commit/8acbc327962baae335466b1bb8396e1b87b21df9) Updated kopia dep to pull in tempdir fix
   - [`afb201fb788d`](https://github.com/openshift/velero/commit/afb201fb788d994214183f0bd06d2a4db4ac3c48) Merge pull request #555 from sseago/oadp-1.5-tempdir
+- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.5): `84facc5965e3` → `37718798c4a1`
+  - [`1936bbada264`](https://github.com/migtools/kopia/commit/1936bbada2646896a8203b1a048016ad0df6c83e) fix cve's for 1.5.8
+  - [`0b8e2ce6467d`](https://github.com/migtools/kopia/commit/0b8e2ce6467d41fbb48cb7510769038f5d7523bf) screw ur checks
+  - [`a89770bdd70e`](https://github.com/migtools/kopia/commit/a89770bdd70e4b8070a54b7f9ebd56e6fc313990) Merge pull request #25 from migtools/oadp158cve
+  - [`2cea3fc27241`](https://github.com/migtools/kopia/commit/2cea3fc2724170eb808b4292c5e6c3b4f757c901) fix(general): `tempfile.Create` on Linux (x64/arm64) (#4504)
+  - [`37718798c4a1`](https://github.com/migtools/kopia/commit/37718798c4a1ba4d2e7c8a37f558e4ceae0e3f6b) Merge pull request #44 from sseago/tmpdir-1.5
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `d673230b813e` → `afb201fb788d`
   - [`8afc61b4cf35`](https://github.com/openshift/velero/commit/8afc61b4cf352f141d27291c23190684062bf26e) UPSTREAM: <drop>: Updating go modules
   - [`d5e66c7ed438`](https://github.com/openshift/velero/commit/d5e66c7ed438af4914a5c21bc681e19a41ce4309) UPSTREAM: <drop>: update restic @ 34ec6f236 (branch oadp-1.5)
@@ -556,12 +562,6 @@ _Generated 2026-07-29 13:58 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`c9cfd6421c45`](https://github.com/openshift/velero/commit/c9cfd6421c452aefd3c69d8171db0fc4382a964b) Merge pull request #544 from oadp-rebasebot/cve-fix/oadp-1.5/20260713-1
   - [`8acbc327962b`](https://github.com/openshift/velero/commit/8acbc327962baae335466b1bb8396e1b87b21df9) Updated kopia dep to pull in tempdir fix
   - [`afb201fb788d`](https://github.com/openshift/velero/commit/afb201fb788d994214183f0bd06d2a4db4ac3c48) Merge pull request #555 from sseago/oadp-1.5-tempdir
-- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.5): `84facc5965e3` → `37718798c4a1`
-  - [`1936bbada264`](https://github.com/migtools/kopia/commit/1936bbada2646896a8203b1a048016ad0df6c83e) fix cve's for 1.5.8
-  - [`0b8e2ce6467d`](https://github.com/migtools/kopia/commit/0b8e2ce6467d41fbb48cb7510769038f5d7523bf) screw ur checks
-  - [`a89770bdd70e`](https://github.com/migtools/kopia/commit/a89770bdd70e4b8070a54b7f9ebd56e6fc313990) Merge pull request #25 from migtools/oadp158cve
-  - [`2cea3fc27241`](https://github.com/migtools/kopia/commit/2cea3fc2724170eb808b4292c5e6c3b4f757c901) fix(general): `tempfile.Create` on Linux (x64/arm64) (#4504)
-  - [`37718798c4a1`](https://github.com/migtools/kopia/commit/37718798c4a1ba4d2e7c8a37f558e4ceae0e3f6b) Merge pull request #44 from sseago/tmpdir-1.5
 
 **oadp-cli**
 - :zap: [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin/tree/oadp-1.5): `aad3132759e1` → `8146c6f00857`

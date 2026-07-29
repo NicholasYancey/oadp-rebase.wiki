@@ -10,7 +10,7 @@
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [velero #551](https://github.com/openshift/velero/pull/551) Wave 2 · **14 days ago**
+> Latest PR: [velero #551](https://github.com/openshift/velero/pull/551) Wave 2 · **15 days ago**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.6#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-07)
@@ -104,11 +104,11 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 5/11 repos ready (45%) | 6 error(s)
 
-:white_check_mark: Velero `v1.14.0` — all 7 repos aligned
+:white_check_mark: Velero `v1.14.0` — all 9 repos aligned
 
 :shield: 2 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.4#shield-open-cve-fix-prs-2)
 
-> Latest PR: [kubevirt-velero-plugin #77](https://github.com/migtools/kubevirt-velero-plugin/pull/77) Wave 3 · **12 days ago**
+> Latest PR: [oadp-operator #2302](https://github.com/openshift/oadp-operator/pull/2302) Wave 3 · **13 days ago**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.4#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (3/6)](Rebase-Status-oadp-1.4#construction-wave-3--plugins-and-operator-36)
@@ -118,10 +118,8 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 - [kopia #40](https://github.com/migtools/kopia/pull/40) — Wave 1 (2026-07-13)
 - [velero #553](https://github.com/openshift/velero/pull/553) — Wave 2 (2026-07-15)
-- [kubevirt-velero-plugin #77](https://github.com/migtools/kubevirt-velero-plugin/pull/77) — Wave 3 (2026-07-16)
 - [oadp-operator #2302](https://github.com/openshift/oadp-operator/pull/2302) — Wave 3 (2026-07-15)
 - [velero-plugin-for-aws #155](https://github.com/openshift/velero-plugin-for-aws/pull/155) — Wave 3 (2026-07-08)
-- [velero-plugin-for-legacy-aws #67](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/67) — Wave 3 (2026-07-16)
 - [velero-plugin-for-gcp #152](https://github.com/openshift/velero-plugin-for-gcp/pull/152) — Wave 3 (2026-07-08)
 - [oadp-must-gather #134](https://github.com/openshift/oadp-must-gather/pull/134) — Wave 5 (2026-07-07)
 
@@ -131,7 +129,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 ```
 *OADP Rebase Status: oadp-1.4*
 5/11 repos ready (45%) | 6 error(s)
-:white_check_mark: Velero v1.14.0 — all 7 repos aligned
+:white_check_mark: Velero v1.14.0 — all 9 repos aligned
 :shield: 2 open CVE fix PR(s)
   • migtools/kopia #40 — Fix CVE-2026-34986
     https://github.com/migtools/kopia/pull/40
@@ -148,14 +146,10 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
     https://github.com/migtools/kopia/pull/40
   • velero #553 — Wave 2 (2026-07-15)
     https://github.com/openshift/velero/pull/553
-  • kubevirt-velero-plugin #77 — Wave 3 (2026-07-16)
-    https://github.com/migtools/kubevirt-velero-plugin/pull/77
   • oadp-operator #2302 — Wave 3 (2026-07-15)
     https://github.com/openshift/oadp-operator/pull/2302
   • velero-plugin-for-aws #155 — Wave 3 (2026-07-08)
     https://github.com/openshift/velero-plugin-for-aws/pull/155
-  • velero-plugin-for-legacy-aws #67 — Wave 3 (2026-07-16)
-    https://github.com/openshift/velero-plugin-for-legacy-aws/pull/67
   • velero-plugin-for-gcp #152 — Wave 3 (2026-07-08)
     https://github.com/openshift/velero-plugin-for-gcp/pull/152
   • oadp-must-gather #134 — Wave 5 (2026-07-07)
