@@ -1,8 +1,8 @@
 # OADP Rebase Status: oadp-1.4
 
-_Generated 2026-07-29 17:11 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-07-29 19:07 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
-**1/11 repos ready (9%)** | 10 errors
+**2/11 repos ready (18%)** | 9 errors
 
 ### :white_check_mark: Velero Tag Alignment
 
@@ -21,12 +21,11 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
 | [openshift/velero-plugin-for-microsoft-azure](https://github.com/openshift/velero-plugin-for-microsoft-azure) | [`21da6ab34f9e`](https://github.com/openshift/velero/commit/21da6ab34f9e) | :white_check_mark: |
 
 
-### :shield: Open CVE Fix PRs (2)
+### :shield: Open CVE Fix PRs (1)
 
 | Repo | PR | Opened |
 | --- | --- | --- |
 | [migtools/kopia](https://github.com/migtools/kopia) | [#40 Fix CVE-2026-34986](https://github.com/migtools/kopia/pull/40) | 2026-07-13 |
-| [openshift/velero](https://github.com/openshift/velero) | [#543 Fix CVE-2026-34986](https://github.com/openshift/velero/pull/543) | 2026-07-13 |
 
 
 ## :white_check_mark: Wave 1 — Independent Dependencies (1/1)
@@ -36,17 +35,13 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
 | [kopia](https://github.com/migtools/kopia/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v0.17.0-velero.1](https://github.com/project-velero/kopia/tree/v0.17.0-velero.1) | [![oadp-1.4](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-kopia-oadp-1-4)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-kopia-oadp-1-4) | [#40](https://github.com/migtools/kopia/pull/40) | [✅](https://github.com/oadp-rebasebot/kopia/tree/rebase-bot-oadp-1.4) | [1.25.0](https://github.com/migtools/kopia/blob/oadp-1.4/go.mod) | — | ✅ | ✅ | — | — |
 | [restic](https://github.com/openshift/restic/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | | — | SKIP | SKIP | SKIP | SKIP | SKIP | SKIP | SKIP | SKIP |
 
-## :construction: Wave 2 — Velero Integration (0/1)
+## :white_check_mark: Wave 2 — Velero Integration (1/1)
 
 | Component | Upstream | Rebase CI | PR | Rebase | Go | CI | Deps | Drift | Quay | Konflux |
 | --- | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [velero](https://github.com/openshift/velero/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.14.0](https://github.com/velero-io/velero/tree/v1.14.0) | [![oadp-1.4](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-4)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-4) | [#553](https://github.com/openshift/velero/pull/553) | [✅](https://github.com/oadp-rebasebot/velero/tree/rebase-bot-oadp-1.4) | [1.25.0](https://github.com/openshift/velero/blob/oadp-1.4/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero) | 1/2 | ✅ | [2026-07-29](https://quay.io/repository/konveyor/velero?tab=tags) [(2/2)](#images-velero) | [rhel_9_golang_1.25](https://github.com/openshift/velero/blob/oadp-1.4/konflux.Dockerfile) |
+| [velero](https://github.com/openshift/velero/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.14.0](https://github.com/velero-io/velero/tree/v1.14.0) | [![oadp-1.4](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-4)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-4) | — | [✅](https://github.com/oadp-rebasebot/velero/tree/rebase-bot-oadp-1.4) | [1.25.0](https://github.com/openshift/velero/blob/oadp-1.4/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero) | 2/2 | ✅ | [2026-07-29](https://quay.io/repository/konveyor/velero?tab=tags) [(2/2)](#images-velero) | [rhel_9_golang_1.25](https://github.com/openshift/velero/blob/oadp-1.4/konflux.Dockerfile) |
 
 **velero**
-- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.4): `e16b6993d3fe` → `8c9b4fe2502c`
-  - [`12ea8f4281bd`](https://github.com/migtools/kopia/commit/12ea8f4281bd746bbbb83c4b69ec61e943350105) UPSTREAM: <drop>: reconcile go.mod versions with upstream
-  - [`932d7eb3581f`](https://github.com/migtools/kopia/commit/932d7eb3581f32b550fdf97e87379d50ea085044) UPSTREAM: <drop>: Updating go modules
-  - [`8c9b4fe2502c`](https://github.com/migtools/kopia/commit/8c9b4fe2502cec69be6a36117adf819e67c20c1f) Merge pull request #42 from oadp-rebasebot/rebase-bot-oadp-1.4
 
 <a id="images-velero"></a>
 - :white_check_mark: [velero](https://quay.io/repository/konveyor/velero?tab=tags): `:oadp-1.4` (2026-07-29)
@@ -64,7 +59,7 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
 | [velero-plugin-for-gcp](https://github.com/openshift/velero-plugin-for-gcp/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.10.1](https://github.com/velero-io/velero-plugin-for-gcp/tree/v1.10.1) | [![oadp-1.4](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-plugin-for-gcp-oadp-1-4)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-plugin-for-gcp-oadp-1-4) | [#152](https://github.com/openshift/velero-plugin-for-gcp/pull/152) | [✅](https://github.com/oadp-rebasebot/velero-plugin-for-gcp/tree/rebase-bot-oadp-1.4) | [1.25.0](https://github.com/openshift/velero-plugin-for-gcp/blob/oadp-1.4/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero-plugin-for-gcp) | 0/1 | ✅ | [2026-07-29](https://quay.io/repository/konveyor/velero-plugin-for-gcp?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/velero-plugin-for-gcp/blob/oadp-1.4/konflux.Dockerfile) |
 
 **kubevirt-velero-plugin**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `21da6ab34f9e` → `c291ff770dcf`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `21da6ab34f9e` → `abbc6c9095c9`
   - [`3dbaacc8867a`](https://github.com/openshift/velero/commit/3dbaacc8867a64d1e4155ae3953fb3e47c8a4464) Fix CI workflows: MinIO image, Go version, linter action, and typos
   - [`b62aabefd8d6`](https://github.com/openshift/velero/commit/b62aabefd8d623b3dd0e17911f16caa0ef694658) Regenerate CRDs and RBAC for controller-gen v0.16.5
   - [`04207216cc7d`](https://github.com/openshift/velero/commit/04207216cc7d52047344fd6cf0e12cda9ad455e6) Remove changelog check workflow from oadp-1.4
@@ -72,9 +67,14 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`157d637b88cb`](https://github.com/openshift/velero/commit/157d637b88cb1d6fb381c6ddafaf84d7e246b759) Replace inaccessible gcr.io/velero-gcp/busybox with busybox:1.37.0
   - [`41a1a07bd8ba`](https://github.com/openshift/velero/commit/41a1a07bd8ba07da40937a8abfbaebd9d2429745) Bump GitHub Actions to latest major versions
   - [`c291ff770dcf`](https://github.com/openshift/velero/commit/c291ff770dcf2cb070c2fc25d20ae4f4fe4b3ef5) Merge pull request #556 from Joeavaikath/fix-ci-workflows
+  - [`4c673d985b77`](https://github.com/openshift/velero/commit/4c673d985b773720e552a2c42ec6422ca24272c6) UPSTREAM: <drop>: Updating go modules
+  - [`0015a545a605`](https://github.com/openshift/velero/commit/0015a545a605d29c5c85d812365fa9dad6ef25db) Fix crds-verify-kind: use go-version-file and checkout first
+  - [`21173224722e`](https://github.com/openshift/velero/commit/21173224722e04e9ea7aaddbe7ce47349ae73210) Merge pull request #553 from oadp-rebasebot/rebase-bot-oadp-1.4
+  - [`2e2297d2f86f`](https://github.com/openshift/velero/commit/2e2297d2f86f88ad5fe6ab6340bc80c87b6f8a91) Fix CVE-2026-34986
+  - [`abbc6c9095c9`](https://github.com/openshift/velero/commit/abbc6c9095c95cc4eadcb061955fc0fa4c88c4e1) Merge pull request #543 from oadp-rebasebot/cve-fix/oadp-1.4/20260713-1
 
 **oadp-operator**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `21da6ab34f9e` → `c291ff770dcf`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `21da6ab34f9e` → `abbc6c9095c9`
   - [`3dbaacc8867a`](https://github.com/openshift/velero/commit/3dbaacc8867a64d1e4155ae3953fb3e47c8a4464) Fix CI workflows: MinIO image, Go version, linter action, and typos
   - [`b62aabefd8d6`](https://github.com/openshift/velero/commit/b62aabefd8d623b3dd0e17911f16caa0ef694658) Regenerate CRDs and RBAC for controller-gen v0.16.5
   - [`04207216cc7d`](https://github.com/openshift/velero/commit/04207216cc7d52047344fd6cf0e12cda9ad455e6) Remove changelog check workflow from oadp-1.4
@@ -82,13 +82,18 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`157d637b88cb`](https://github.com/openshift/velero/commit/157d637b88cb1d6fb381c6ddafaf84d7e246b759) Replace inaccessible gcr.io/velero-gcp/busybox with busybox:1.37.0
   - [`41a1a07bd8ba`](https://github.com/openshift/velero/commit/41a1a07bd8ba07da40937a8abfbaebd9d2429745) Bump GitHub Actions to latest major versions
   - [`c291ff770dcf`](https://github.com/openshift/velero/commit/c291ff770dcf2cb070c2fc25d20ae4f4fe4b3ef5) Merge pull request #556 from Joeavaikath/fix-ci-workflows
+  - [`4c673d985b77`](https://github.com/openshift/velero/commit/4c673d985b773720e552a2c42ec6422ca24272c6) UPSTREAM: <drop>: Updating go modules
+  - [`0015a545a605`](https://github.com/openshift/velero/commit/0015a545a605d29c5c85d812365fa9dad6ef25db) Fix crds-verify-kind: use go-version-file and checkout first
+  - [`21173224722e`](https://github.com/openshift/velero/commit/21173224722e04e9ea7aaddbe7ce47349ae73210) Merge pull request #553 from oadp-rebasebot/rebase-bot-oadp-1.4
+  - [`2e2297d2f86f`](https://github.com/openshift/velero/commit/2e2297d2f86f88ad5fe6ab6340bc80c87b6f8a91) Fix CVE-2026-34986
+  - [`abbc6c9095c9`](https://github.com/openshift/velero/commit/abbc6c9095c95cc4eadcb061955fc0fa4c88c4e1) Merge pull request #543 from oadp-rebasebot/cve-fix/oadp-1.4/20260713-1
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.4): `e16b6993d3fe` → `8c9b4fe2502c`
   - [`12ea8f4281bd`](https://github.com/migtools/kopia/commit/12ea8f4281bd746bbbb83c4b69ec61e943350105) UPSTREAM: <drop>: reconcile go.mod versions with upstream
   - [`932d7eb3581f`](https://github.com/migtools/kopia/commit/932d7eb3581f32b550fdf97e87379d50ea085044) UPSTREAM: <drop>: Updating go modules
   - [`8c9b4fe2502c`](https://github.com/migtools/kopia/commit/8c9b4fe2502cec69be6a36117adf819e67c20c1f) Merge pull request #42 from oadp-rebasebot/rebase-bot-oadp-1.4
 
 **velero-plugin-for-aws**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `d2360cc9d557` → `c291ff770dcf`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `d2360cc9d557` → `abbc6c9095c9`
   - [`12cc772534c0`](https://github.com/openshift/velero/commit/12cc772534c0ac50849505f653ad9d6477fc9f40) UPSTREAM: <drop>: Updating go modules
   - [`21da6ab34f9e`](https://github.com/openshift/velero/commit/21da6ab34f9ef07312c2275ef1b2e0b461191728) Merge pull request #540 from oadp-rebasebot/rebase-bot-oadp-1.4
   - [`3dbaacc8867a`](https://github.com/openshift/velero/commit/3dbaacc8867a64d1e4155ae3953fb3e47c8a4464) Fix CI workflows: MinIO image, Go version, linter action, and typos
@@ -98,9 +103,14 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`157d637b88cb`](https://github.com/openshift/velero/commit/157d637b88cb1d6fb381c6ddafaf84d7e246b759) Replace inaccessible gcr.io/velero-gcp/busybox with busybox:1.37.0
   - [`41a1a07bd8ba`](https://github.com/openshift/velero/commit/41a1a07bd8ba07da40937a8abfbaebd9d2429745) Bump GitHub Actions to latest major versions
   - [`c291ff770dcf`](https://github.com/openshift/velero/commit/c291ff770dcf2cb070c2fc25d20ae4f4fe4b3ef5) Merge pull request #556 from Joeavaikath/fix-ci-workflows
+  - [`4c673d985b77`](https://github.com/openshift/velero/commit/4c673d985b773720e552a2c42ec6422ca24272c6) UPSTREAM: <drop>: Updating go modules
+  - [`0015a545a605`](https://github.com/openshift/velero/commit/0015a545a605d29c5c85d812365fa9dad6ef25db) Fix crds-verify-kind: use go-version-file and checkout first
+  - [`21173224722e`](https://github.com/openshift/velero/commit/21173224722e04e9ea7aaddbe7ce47349ae73210) Merge pull request #553 from oadp-rebasebot/rebase-bot-oadp-1.4
+  - [`2e2297d2f86f`](https://github.com/openshift/velero/commit/2e2297d2f86f88ad5fe6ab6340bc80c87b6f8a91) Fix CVE-2026-34986
+  - [`abbc6c9095c9`](https://github.com/openshift/velero/commit/abbc6c9095c95cc4eadcb061955fc0fa4c88c4e1) Merge pull request #543 from oadp-rebasebot/cve-fix/oadp-1.4/20260713-1
 
 **velero-plugin-for-legacy-aws**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `21da6ab34f9e` → `c291ff770dcf`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `21da6ab34f9e` → `abbc6c9095c9`
   - [`3dbaacc8867a`](https://github.com/openshift/velero/commit/3dbaacc8867a64d1e4155ae3953fb3e47c8a4464) Fix CI workflows: MinIO image, Go version, linter action, and typos
   - [`b62aabefd8d6`](https://github.com/openshift/velero/commit/b62aabefd8d623b3dd0e17911f16caa0ef694658) Regenerate CRDs and RBAC for controller-gen v0.16.5
   - [`04207216cc7d`](https://github.com/openshift/velero/commit/04207216cc7d52047344fd6cf0e12cda9ad455e6) Remove changelog check workflow from oadp-1.4
@@ -108,9 +118,14 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`157d637b88cb`](https://github.com/openshift/velero/commit/157d637b88cb1d6fb381c6ddafaf84d7e246b759) Replace inaccessible gcr.io/velero-gcp/busybox with busybox:1.37.0
   - [`41a1a07bd8ba`](https://github.com/openshift/velero/commit/41a1a07bd8ba07da40937a8abfbaebd9d2429745) Bump GitHub Actions to latest major versions
   - [`c291ff770dcf`](https://github.com/openshift/velero/commit/c291ff770dcf2cb070c2fc25d20ae4f4fe4b3ef5) Merge pull request #556 from Joeavaikath/fix-ci-workflows
+  - [`4c673d985b77`](https://github.com/openshift/velero/commit/4c673d985b773720e552a2c42ec6422ca24272c6) UPSTREAM: <drop>: Updating go modules
+  - [`0015a545a605`](https://github.com/openshift/velero/commit/0015a545a605d29c5c85d812365fa9dad6ef25db) Fix crds-verify-kind: use go-version-file and checkout first
+  - [`21173224722e`](https://github.com/openshift/velero/commit/21173224722e04e9ea7aaddbe7ce47349ae73210) Merge pull request #553 from oadp-rebasebot/rebase-bot-oadp-1.4
+  - [`2e2297d2f86f`](https://github.com/openshift/velero/commit/2e2297d2f86f88ad5fe6ab6340bc80c87b6f8a91) Fix CVE-2026-34986
+  - [`abbc6c9095c9`](https://github.com/openshift/velero/commit/abbc6c9095c95cc4eadcb061955fc0fa4c88c4e1) Merge pull request #543 from oadp-rebasebot/cve-fix/oadp-1.4/20260713-1
 
 **velero-plugin-for-microsoft-azure**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `21da6ab34f9e` → `c291ff770dcf`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `21da6ab34f9e` → `abbc6c9095c9`
   - [`3dbaacc8867a`](https://github.com/openshift/velero/commit/3dbaacc8867a64d1e4155ae3953fb3e47c8a4464) Fix CI workflows: MinIO image, Go version, linter action, and typos
   - [`b62aabefd8d6`](https://github.com/openshift/velero/commit/b62aabefd8d623b3dd0e17911f16caa0ef694658) Regenerate CRDs and RBAC for controller-gen v0.16.5
   - [`04207216cc7d`](https://github.com/openshift/velero/commit/04207216cc7d52047344fd6cf0e12cda9ad455e6) Remove changelog check workflow from oadp-1.4
@@ -118,9 +133,14 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`157d637b88cb`](https://github.com/openshift/velero/commit/157d637b88cb1d6fb381c6ddafaf84d7e246b759) Replace inaccessible gcr.io/velero-gcp/busybox with busybox:1.37.0
   - [`41a1a07bd8ba`](https://github.com/openshift/velero/commit/41a1a07bd8ba07da40937a8abfbaebd9d2429745) Bump GitHub Actions to latest major versions
   - [`c291ff770dcf`](https://github.com/openshift/velero/commit/c291ff770dcf2cb070c2fc25d20ae4f4fe4b3ef5) Merge pull request #556 from Joeavaikath/fix-ci-workflows
+  - [`4c673d985b77`](https://github.com/openshift/velero/commit/4c673d985b773720e552a2c42ec6422ca24272c6) UPSTREAM: <drop>: Updating go modules
+  - [`0015a545a605`](https://github.com/openshift/velero/commit/0015a545a605d29c5c85d812365fa9dad6ef25db) Fix crds-verify-kind: use go-version-file and checkout first
+  - [`21173224722e`](https://github.com/openshift/velero/commit/21173224722e04e9ea7aaddbe7ce47349ae73210) Merge pull request #553 from oadp-rebasebot/rebase-bot-oadp-1.4
+  - [`2e2297d2f86f`](https://github.com/openshift/velero/commit/2e2297d2f86f88ad5fe6ab6340bc80c87b6f8a91) Fix CVE-2026-34986
+  - [`abbc6c9095c9`](https://github.com/openshift/velero/commit/abbc6c9095c95cc4eadcb061955fc0fa4c88c4e1) Merge pull request #543 from oadp-rebasebot/cve-fix/oadp-1.4/20260713-1
 
 **velero-plugin-for-gcp**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `d2360cc9d557` → `c291ff770dcf`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `d2360cc9d557` → `abbc6c9095c9`
   - [`12cc772534c0`](https://github.com/openshift/velero/commit/12cc772534c0ac50849505f653ad9d6477fc9f40) UPSTREAM: <drop>: Updating go modules
   - [`21da6ab34f9e`](https://github.com/openshift/velero/commit/21da6ab34f9ef07312c2275ef1b2e0b461191728) Merge pull request #540 from oadp-rebasebot/rebase-bot-oadp-1.4
   - [`3dbaacc8867a`](https://github.com/openshift/velero/commit/3dbaacc8867a64d1e4155ae3953fb3e47c8a4464) Fix CI workflows: MinIO image, Go version, linter action, and typos
@@ -130,6 +150,11 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`157d637b88cb`](https://github.com/openshift/velero/commit/157d637b88cb1d6fb381c6ddafaf84d7e246b759) Replace inaccessible gcr.io/velero-gcp/busybox with busybox:1.37.0
   - [`41a1a07bd8ba`](https://github.com/openshift/velero/commit/41a1a07bd8ba07da40937a8abfbaebd9d2429745) Bump GitHub Actions to latest major versions
   - [`c291ff770dcf`](https://github.com/openshift/velero/commit/c291ff770dcf2cb070c2fc25d20ae4f4fe4b3ef5) Merge pull request #556 from Joeavaikath/fix-ci-workflows
+  - [`4c673d985b77`](https://github.com/openshift/velero/commit/4c673d985b773720e552a2c42ec6422ca24272c6) UPSTREAM: <drop>: Updating go modules
+  - [`0015a545a605`](https://github.com/openshift/velero/commit/0015a545a605d29c5c85d812365fa9dad6ef25db) Fix crds-verify-kind: use go-version-file and checkout first
+  - [`21173224722e`](https://github.com/openshift/velero/commit/21173224722e04e9ea7aaddbe7ce47349ae73210) Merge pull request #553 from oadp-rebasebot/rebase-bot-oadp-1.4
+  - [`2e2297d2f86f`](https://github.com/openshift/velero/commit/2e2297d2f86f88ad5fe6ab6340bc80c87b6f8a91) Fix CVE-2026-34986
+  - [`abbc6c9095c9`](https://github.com/openshift/velero/commit/abbc6c9095c95cc4eadcb061955fc0fa4c88c4e1) Merge pull request #543 from oadp-rebasebot/cve-fix/oadp-1.4/20260713-1
 
 ## :construction: Wave 4 — Downstream Controllers (0/1)
 
@@ -138,7 +163,7 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
 | [openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.4](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-4)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-4) | [#455](https://github.com/openshift/openshift-velero-plugin/pull/455) | [✅](https://github.com/oadp-rebasebot/openshift-velero-plugin/tree/rebase-bot-oadp-1.4) | [1.25.0](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.4/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/openshift-velero-plugin) | 0/1 | — | [2026-07-29](https://quay.io/repository/konveyor/openshift-velero-plugin?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.4/konflux.Dockerfile) |
 
 **openshift-velero-plugin**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `21da6ab34f9e` → `c291ff770dcf`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `21da6ab34f9e` → `abbc6c9095c9`
   - [`3dbaacc8867a`](https://github.com/openshift/velero/commit/3dbaacc8867a64d1e4155ae3953fb3e47c8a4464) Fix CI workflows: MinIO image, Go version, linter action, and typos
   - [`b62aabefd8d6`](https://github.com/openshift/velero/commit/b62aabefd8d623b3dd0e17911f16caa0ef694658) Regenerate CRDs and RBAC for controller-gen v0.16.5
   - [`04207216cc7d`](https://github.com/openshift/velero/commit/04207216cc7d52047344fd6cf0e12cda9ad455e6) Remove changelog check workflow from oadp-1.4
@@ -146,6 +171,11 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`157d637b88cb`](https://github.com/openshift/velero/commit/157d637b88cb1d6fb381c6ddafaf84d7e246b759) Replace inaccessible gcr.io/velero-gcp/busybox with busybox:1.37.0
   - [`41a1a07bd8ba`](https://github.com/openshift/velero/commit/41a1a07bd8ba07da40937a8abfbaebd9d2429745) Bump GitHub Actions to latest major versions
   - [`c291ff770dcf`](https://github.com/openshift/velero/commit/c291ff770dcf2cb070c2fc25d20ae4f4fe4b3ef5) Merge pull request #556 from Joeavaikath/fix-ci-workflows
+  - [`4c673d985b77`](https://github.com/openshift/velero/commit/4c673d985b773720e552a2c42ec6422ca24272c6) UPSTREAM: <drop>: Updating go modules
+  - [`0015a545a605`](https://github.com/openshift/velero/commit/0015a545a605d29c5c85d812365fa9dad6ef25db) Fix crds-verify-kind: use go-version-file and checkout first
+  - [`21173224722e`](https://github.com/openshift/velero/commit/21173224722e04e9ea7aaddbe7ce47349ae73210) Merge pull request #553 from oadp-rebasebot/rebase-bot-oadp-1.4
+  - [`2e2297d2f86f`](https://github.com/openshift/velero/commit/2e2297d2f86f88ad5fe6ab6340bc80c87b6f8a91) Fix CVE-2026-34986
+  - [`abbc6c9095c9`](https://github.com/openshift/velero/commit/abbc6c9095c95cc4eadcb061955fc0fa4c88c4e1) Merge pull request #543 from oadp-rebasebot/cve-fix/oadp-1.4/20260713-1
 
 ## :construction: Wave 5 — Final Dependents (0/2)
 
@@ -181,7 +211,7 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`59175fda0f40`](https://github.com/openshift/oadp-operator/commit/59175fda0f400eba8a5e926ece419830ee8e9851) Merge pull request #2322 from NicholasYancey/backport-service-account-reconcile-1.4
   - [`03dafacc63e0`](https://github.com/openshift/oadp-operator/commit/03dafacc63e0de8f7e52a577cc93fc2ea795bcb8) added service probe
   - [`17801ccb5250`](https://github.com/openshift/oadp-operator/commit/17801ccb5250f50322109fc7516ff7423f201b9a) Merge pull request #2325 from NicholasYancey/add-startup-probe-1.4-only
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `d2360cc9d557` → `c291ff770dcf`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `d2360cc9d557` → `abbc6c9095c9`
   - [`12cc772534c0`](https://github.com/openshift/velero/commit/12cc772534c0ac50849505f653ad9d6477fc9f40) UPSTREAM: <drop>: Updating go modules
   - [`21da6ab34f9e`](https://github.com/openshift/velero/commit/21da6ab34f9ef07312c2275ef1b2e0b461191728) Merge pull request #540 from oadp-rebasebot/rebase-bot-oadp-1.4
   - [`3dbaacc8867a`](https://github.com/openshift/velero/commit/3dbaacc8867a64d1e4155ae3953fb3e47c8a4464) Fix CI workflows: MinIO image, Go version, linter action, and typos
@@ -191,6 +221,11 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`157d637b88cb`](https://github.com/openshift/velero/commit/157d637b88cb1d6fb381c6ddafaf84d7e246b759) Replace inaccessible gcr.io/velero-gcp/busybox with busybox:1.37.0
   - [`41a1a07bd8ba`](https://github.com/openshift/velero/commit/41a1a07bd8ba07da40937a8abfbaebd9d2429745) Bump GitHub Actions to latest major versions
   - [`c291ff770dcf`](https://github.com/openshift/velero/commit/c291ff770dcf2cb070c2fc25d20ae4f4fe4b3ef5) Merge pull request #556 from Joeavaikath/fix-ci-workflows
+  - [`4c673d985b77`](https://github.com/openshift/velero/commit/4c673d985b773720e552a2c42ec6422ca24272c6) UPSTREAM: <drop>: Updating go modules
+  - [`0015a545a605`](https://github.com/openshift/velero/commit/0015a545a605d29c5c85d812365fa9dad6ef25db) Fix crds-verify-kind: use go-version-file and checkout first
+  - [`21173224722e`](https://github.com/openshift/velero/commit/21173224722e04e9ea7aaddbe7ce47349ae73210) Merge pull request #553 from oadp-rebasebot/rebase-bot-oadp-1.4
+  - [`2e2297d2f86f`](https://github.com/openshift/velero/commit/2e2297d2f86f88ad5fe6ab6340bc80c87b6f8a91) Fix CVE-2026-34986
+  - [`abbc6c9095c9`](https://github.com/openshift/velero/commit/abbc6c9095c95cc4eadcb061955fc0fa4c88c4e1) Merge pull request #543 from oadp-rebasebot/cve-fix/oadp-1.4/20260713-1
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.4): `e07d5b7de567` → `8c9b4fe2502c`
   - [`4f06d71a97b7`](https://github.com/migtools/kopia/commit/4f06d71a97b7fec994cc87171796acbe8aa8c667) fix(deps): OADP-7565,OADP-7569,OADP-7572: bump Go toolchain to 1.25.8 and update dependencies
   - [`8cb74ddf8617`](https://github.com/migtools/kopia/commit/8cb74ddf8617538dde0df13967860063a237ebc5) Merge pull request #12 from kaovilai/oadp-1.4-go1.25.8
@@ -204,7 +239,7 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`12ea8f4281bd`](https://github.com/migtools/kopia/commit/12ea8f4281bd746bbbb83c4b69ec61e943350105) UPSTREAM: <drop>: reconcile go.mod versions with upstream
   - [`932d7eb3581f`](https://github.com/migtools/kopia/commit/932d7eb3581f32b550fdf97e87379d50ea085044) UPSTREAM: <drop>: Updating go modules
   - [`8c9b4fe2502c`](https://github.com/migtools/kopia/commit/8c9b4fe2502cec69be6a36117adf819e67c20c1f) Merge pull request #42 from oadp-rebasebot/rebase-bot-oadp-1.4
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `d2360cc9d557` → `c291ff770dcf`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `d2360cc9d557` → `abbc6c9095c9`
   - [`12cc772534c0`](https://github.com/openshift/velero/commit/12cc772534c0ac50849505f653ad9d6477fc9f40) UPSTREAM: <drop>: Updating go modules
   - [`21da6ab34f9e`](https://github.com/openshift/velero/commit/21da6ab34f9ef07312c2275ef1b2e0b461191728) Merge pull request #540 from oadp-rebasebot/rebase-bot-oadp-1.4
   - [`3dbaacc8867a`](https://github.com/openshift/velero/commit/3dbaacc8867a64d1e4155ae3953fb3e47c8a4464) Fix CI workflows: MinIO image, Go version, linter action, and typos
@@ -214,6 +249,11 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`157d637b88cb`](https://github.com/openshift/velero/commit/157d637b88cb1d6fb381c6ddafaf84d7e246b759) Replace inaccessible gcr.io/velero-gcp/busybox with busybox:1.37.0
   - [`41a1a07bd8ba`](https://github.com/openshift/velero/commit/41a1a07bd8ba07da40937a8abfbaebd9d2429745) Bump GitHub Actions to latest major versions
   - [`c291ff770dcf`](https://github.com/openshift/velero/commit/c291ff770dcf2cb070c2fc25d20ae4f4fe4b3ef5) Merge pull request #556 from Joeavaikath/fix-ci-workflows
+  - [`4c673d985b77`](https://github.com/openshift/velero/commit/4c673d985b773720e552a2c42ec6422ca24272c6) UPSTREAM: <drop>: Updating go modules
+  - [`0015a545a605`](https://github.com/openshift/velero/commit/0015a545a605d29c5c85d812365fa9dad6ef25db) Fix crds-verify-kind: use go-version-file and checkout first
+  - [`21173224722e`](https://github.com/openshift/velero/commit/21173224722e04e9ea7aaddbe7ce47349ae73210) Merge pull request #553 from oadp-rebasebot/rebase-bot-oadp-1.4
+  - [`2e2297d2f86f`](https://github.com/openshift/velero/commit/2e2297d2f86f88ad5fe6ab6340bc80c87b6f8a91) Fix CVE-2026-34986
+  - [`abbc6c9095c9`](https://github.com/openshift/velero/commit/abbc6c9095c95cc4eadcb061955fc0fa4c88c4e1) Merge pull request #543 from oadp-rebasebot/cve-fix/oadp-1.4/20260713-1
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.4): `3b709ad463d9` → `8c9b4fe2502c`
   - [`c68a5451291a`](https://github.com/migtools/kopia/commit/c68a5451291a90c21d41a9c18b7ead8642bdf9d2) build(deps-dev): bump electron from 26.1.0 to 26.2.1 in /app (#3320)
   - [`ce15e98a4b5a`](https://github.com/migtools/kopia/commit/ce15e98a4b5a5049d506d78d6bc59c1bab8b0ab0) build(deps): bump github/codeql-action from 2.21.5 to 2.21.7 (#3325)
@@ -453,7 +493,7 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`8c9b4fe2502c`](https://github.com/migtools/kopia/commit/8c9b4fe2502cec69be6a36117adf819e67c20c1f) Merge pull request #42 from oadp-rebasebot/rebase-bot-oadp-1.4
 
 **oadp-cli**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `21da6ab34f9e` → `c291ff770dcf`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `21da6ab34f9e` → `abbc6c9095c9`
   - [`3dbaacc8867a`](https://github.com/openshift/velero/commit/3dbaacc8867a64d1e4155ae3953fb3e47c8a4464) Fix CI workflows: MinIO image, Go version, linter action, and typos
   - [`b62aabefd8d6`](https://github.com/openshift/velero/commit/b62aabefd8d623b3dd0e17911f16caa0ef694658) Regenerate CRDs and RBAC for controller-gen v0.16.5
   - [`04207216cc7d`](https://github.com/openshift/velero/commit/04207216cc7d52047344fd6cf0e12cda9ad455e6) Remove changelog check workflow from oadp-1.4
@@ -461,6 +501,11 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`157d637b88cb`](https://github.com/openshift/velero/commit/157d637b88cb1d6fb381c6ddafaf84d7e246b759) Replace inaccessible gcr.io/velero-gcp/busybox with busybox:1.37.0
   - [`41a1a07bd8ba`](https://github.com/openshift/velero/commit/41a1a07bd8ba07da40937a8abfbaebd9d2429745) Bump GitHub Actions to latest major versions
   - [`c291ff770dcf`](https://github.com/openshift/velero/commit/c291ff770dcf2cb070c2fc25d20ae4f4fe4b3ef5) Merge pull request #556 from Joeavaikath/fix-ci-workflows
+  - [`4c673d985b77`](https://github.com/openshift/velero/commit/4c673d985b773720e552a2c42ec6422ca24272c6) UPSTREAM: <drop>: Updating go modules
+  - [`0015a545a605`](https://github.com/openshift/velero/commit/0015a545a605d29c5c85d812365fa9dad6ef25db) Fix crds-verify-kind: use go-version-file and checkout first
+  - [`21173224722e`](https://github.com/openshift/velero/commit/21173224722e04e9ea7aaddbe7ce47349ae73210) Merge pull request #553 from oadp-rebasebot/rebase-bot-oadp-1.4
+  - [`2e2297d2f86f`](https://github.com/openshift/velero/commit/2e2297d2f86f88ad5fe6ab6340bc80c87b6f8a91) Fix CVE-2026-34986
+  - [`abbc6c9095c9`](https://github.com/openshift/velero/commit/abbc6c9095c95cc4eadcb061955fc0fa4c88c4e1) Merge pull request #543 from oadp-rebasebot/cve-fix/oadp-1.4/20260713-1
 - :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.4): `c10a22a15a36` → `17801ccb5250`
   - [`6e9b9a318b4b`](https://github.com/openshift/oadp-operator/commit/6e9b9a318b4bf29d5816474c0eba47740d3991ad) Add joeavaikath to OWNERS
   - [`86d0d3045e26`](https://github.com/openshift/oadp-operator/commit/86d0d3045e26bd8ae9408f89c73bac501b957c68) Merge pull request #2269 from Joeavaikath/owners-add-joeavaikath-oadp-1.4
