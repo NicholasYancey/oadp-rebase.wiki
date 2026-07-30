@@ -108,7 +108,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.4#shield-open-cve-fix-prs-1)
 
-> Latest PR: [openshift-velero-plugin #455](https://github.com/openshift/openshift-velero-plugin/pull/455) Wave 4 · **today**
+> Latest PR: [openshift-velero-plugin #455](https://github.com/openshift/openshift-velero-plugin/pull/455) Wave 4 · **1 day ago**
 
 - :construction: [Wave 3 — Plugins and Operator (0/6)](Rebase-Status-oadp-1.4#construction-wave-3--plugins-and-operator-06)
 - :construction: [Wave 4 — Downstream Controllers (0/1)](Rebase-Status-oadp-1.4#construction-wave-4--downstream-controllers-01)
