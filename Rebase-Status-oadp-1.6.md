@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-07-29 22:57 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-07-30 00:00 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **3/18 repos ready (16%)** | 15 errors
 
@@ -451,9 +451,35 @@ _Generated 2026-07-29 22:57 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`6eaceb8ae162`](https://github.com/openshift/velero/commit/6eaceb8ae162be4386a8ac25d09cd3225ecc6930) Merge pull request #545 from PrasadJoshi12/oadp-1.6-velero-v1.18.2-rc.2
 
 **kubevirt-datamover-plugin**
-- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-1.6): `423ea904f183` → `61f8add93545`
+- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-1.6): `423ea904f183` → `cdd4c659ee2e`
+  - [`50bba63681a3`](https://github.com/migtools/kubevirt-datamover-controller/commit/50bba63681a3319e8be1b32975fe6a56fbe4dd70) Bump GitHub Actions to node24 runtime versions
   - [`782a46a1d534`](https://github.com/migtools/kubevirt-datamover-controller/commit/782a46a1d534be8792dfe1181732d840fe72a2ef) feat: implement downloader runtime for VM restore (issue #73 Phase 2)
   - [`61f8add93545`](https://github.com/migtools/kubevirt-datamover-controller/commit/61f8add935456f28c143b83da657e036c2f0e4a2) Merge pull request #148 from openshift-cherrypick-robot/cherry-pick-115-to-oadp-1.6
+  - [`763bcf2f538e`](https://github.com/migtools/kubevirt-datamover-controller/commit/763bcf2f538eff1cb78b41ffd4da901dd8934d9b) feat: add AzureObjectStore implementation and tests
+  - [`601cab28e6b1`](https://github.com/migtools/kubevirt-datamover-controller/commit/601cab28e6b1f52bf30f2ae5911f93f4b84f74d1) Updated to fix ai-generated code
+  - [`e9eaf93cd00f`](https://github.com/migtools/kubevirt-datamover-controller/commit/e9eaf93cd00fe256789b1431e87c935fd7d6724d) fix: update Azure storage account key environment variables
+  - [`c23b879bdfb1`](https://github.com/migtools/kubevirt-datamover-controller/commit/c23b879bdfb165e6cafadfa4a3715b96c8bd4015) refactor: use Velero's azure.NewStorageClient in AzureObjectStore
+  - [`87a3364725e2`](https://github.com/migtools/kubevirt-datamover-controller/commit/87a3364725e246c34536442298cd231044e682e7) style: remove trailing whitespace in azure_objectstore.go
+  - [`b609d2f7dd86`](https://github.com/migtools/kubevirt-datamover-controller/commit/b609d2f7dd86a7e76f24ab953fcbbc55de5d0608) fix: populate required Azure storage config for Velero client
+  - [`d9d195bf73e7`](https://github.com/migtools/kubevirt-datamover-controller/commit/d9d195bf73e7d449f978a87beacef5e902cf43aa) go mod tidy
+  - [`1afb733f5dfa`](https://github.com/migtools/kubevirt-datamover-controller/commit/1afb733f5dfa69ea30cbcacd268aa8eb063f73fb) fix: set AZURE_CREDENTIALS_FILE env var and add newline to test data
+  - [`642fe463e90f`](https://github.com/migtools/kubevirt-datamover-controller/commit/642fe463e90fc985c692f2bcb6f190604e74fb56) feat: add Azure-specific config fields to BSL and Uploader configs
+  - [`1e6924813926`](https://github.com/migtools/kubevirt-datamover-controller/commit/1e69248139268b9032974b43a137f50a0fd17dc3) feat: add Azure-specific environment variables and pod config fields
+  - [`2f3057ccce08`](https://github.com/migtools/kubevirt-datamover-controller/commit/2f3057ccce08f4c23f11bc410260e5bdcf35b204) style: fix indentation in evaluateVMBackupStatus
+  - [`2bf9a94a5ab8`](https://github.com/migtools/kubevirt-datamover-controller/commit/2bf9a94a5ab8c682ccc00804b2f732429906792c) feat: add BSLStorageAccountKeyEnvVar to Azure config
+  - [`5ff485694880`](https://github.com/migtools/kubevirt-datamover-controller/commit/5ff485694880a5dae98583041413a2feed287bfc) test: update Azure object store tests for new config fields
+  - [`9f603ea40676`](https://github.com/migtools/kubevirt-datamover-controller/commit/9f603ea40676078f5d8e57cd3ac212da7249924b) removed unnecessary block
+  - [`811462516fc4`](https://github.com/migtools/kubevirt-datamover-controller/commit/811462516fc4c8be09e40926b2cd0fabc79cd074) fixed tests
+  - [`ac3413787e13`](https://github.com/migtools/kubevirt-datamover-controller/commit/ac3413787e1351e46169a49442f690a5beb05554) feat: add storageAccountURI and activeDirectoryAuthorityURI to Azure config
+  - [`21a1dec3430f`](https://github.com/migtools/kubevirt-datamover-controller/commit/21a1dec3430f8a4c6ad24efbd91c9897e02ba6a6) removed unneeded code block
+  - [`e0957ecbe71b`](https://github.com/migtools/kubevirt-datamover-controller/commit/e0957ecbe71b379b96949fc83eaabff8aa0643d1) fix: resolve make lint errors in azure objectstore
+  - [`e3886d8a2a9b`](https://github.com/migtools/kubevirt-datamover-controller/commit/e3886d8a2a9bbfc55d5e467ab67a6ceb52868233) style: fix lint errors for goconst and long lines
+  - [`23189c148f29`](https://github.com/migtools/kubevirt-datamover-controller/commit/23189c148f29bb5ea1ea03e202923a0081717183) fix: resolve remaining lint errors in azure objectstore
+  - [`3d154ded56a5`](https://github.com/migtools/kubevirt-datamover-controller/commit/3d154ded56a558fe48257cb69962fa0dc43df342) post-rebase fixes
+  - [`cd6696614bc3`](https://github.com/migtools/kubevirt-datamover-controller/commit/cd6696614bc3703d7a0120555999f15bcb154c54) [oadp-1.6] Fix lint for golangci-lint v2.12.2
+  - [`f7e901db3a27`](https://github.com/migtools/kubevirt-datamover-controller/commit/f7e901db3a27d45956e8188aab3783f67d90d17b) Merge pull request #143 from redhat-chai-bot/bump-gha-node20-oadp-1.6
+  - [`55cdd9950a8f`](https://github.com/migtools/kubevirt-datamover-controller/commit/55cdd9950a8f4e2ad54fa66e9b7ab35b50541b9b) Merge pull request #150 from openshift-cherrypick-robot/cherry-pick-131-to-oadp-1.6
+  - [`cdd4c659ee2e`](https://github.com/migtools/kubevirt-datamover-controller/commit/cdd4c659ee2e8190797edaad319dc614e4e62ce4) Merge pull request #151 from shubham-pampattiwar/fix-lint-workflow-oadp-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `b7b4cdc9cc18` → `6eaceb8ae162`
   - [`b198a352f167`](https://github.com/openshift/velero/commit/b198a352f1672f0aeac751f905e5a15759dbcb9b) Bump velero version to v1.18.2-rc.2-OADP in konflux.Dockerfile
   - [`6eaceb8ae162`](https://github.com/openshift/velero/commit/6eaceb8ae162be4386a8ac25d09cd3225ecc6930) Merge pull request #545 from PrasadJoshi12/oadp-1.6-velero-v1.18.2-rc.2
