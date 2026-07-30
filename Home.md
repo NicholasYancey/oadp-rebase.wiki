@@ -53,7 +53,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.5#shield-open-cve-fix-prs-1)
 
-> Latest PR: [oadp-operator #2330](https://github.com/openshift/oadp-operator/pull/2330) Wave 3 · **today**
+> Latest PR: [oadp-operator #2330](https://github.com/openshift/oadp-operator/pull/2330) Wave 3 · **1 day ago**
 
 - :construction: [Wave 3 — Plugins and Operator (1/7)](Rebase-Status-oadp-1.5#construction-wave-3--plugins-and-operator-17)
 - :construction: [Wave 4 — Downstream Controllers (0/2)](Rebase-Status-oadp-1.5#construction-wave-4--downstream-controllers-02)
