@@ -1,8 +1,8 @@
 # OADP Rebase Status: oadp-1.4
 
-_Generated 2026-07-31 15:59 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-07-31 17:44 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
-**3/11 repos ready (27%)** | 8 errors
+**2/11 repos ready (18%)** | 9 errors
 
 ### :white_check_mark: Velero Tag Alignment
 
@@ -59,7 +59,7 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
 | [velero-plugin-for-gcp](https://github.com/openshift/velero-plugin-for-gcp/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.10.1](https://github.com/velero-io/velero-plugin-for-gcp/tree/v1.10.1) | [![oadp-1.4](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-plugin-for-gcp-oadp-1-4)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-plugin-for-gcp-oadp-1-4) | [#152](https://github.com/openshift/velero-plugin-for-gcp/pull/152) | [✅](https://github.com/oadp-rebasebot/velero-plugin-for-gcp/tree/rebase-bot-oadp-1.4) | [1.25.0](https://github.com/openshift/velero-plugin-for-gcp/blob/oadp-1.4/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero-plugin-for-gcp) | 0/1 | ✅ | [2026-07-31](https://quay.io/repository/konveyor/velero-plugin-for-gcp?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/velero-plugin-for-gcp/blob/oadp-1.4/konflux.Dockerfile) |
 
 **kubevirt-velero-plugin**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `21da6ab34f9e` → `abbc6c9095c9`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `21da6ab34f9e` → `787b83d5efeb`
   - [`3dbaacc8867a`](https://github.com/openshift/velero/commit/3dbaacc8867a64d1e4155ae3953fb3e47c8a4464) Fix CI workflows: MinIO image, Go version, linter action, and typos
   - [`b62aabefd8d6`](https://github.com/openshift/velero/commit/b62aabefd8d623b3dd0e17911f16caa0ef694658) Regenerate CRDs and RBAC for controller-gen v0.16.5
   - [`04207216cc7d`](https://github.com/openshift/velero/commit/04207216cc7d52047344fd6cf0e12cda9ad455e6) Remove changelog check workflow from oadp-1.4
@@ -72,17 +72,21 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`21173224722e`](https://github.com/openshift/velero/commit/21173224722e04e9ea7aaddbe7ce47349ae73210) Merge pull request #553 from oadp-rebasebot/rebase-bot-oadp-1.4
   - [`2e2297d2f86f`](https://github.com/openshift/velero/commit/2e2297d2f86f88ad5fe6ab6340bc80c87b6f8a91) Fix CVE-2026-34986
   - [`abbc6c9095c9`](https://github.com/openshift/velero/commit/abbc6c9095c95cc4eadcb061955fc0fa4c88c4e1) Merge pull request #543 from oadp-rebasebot/cve-fix/oadp-1.4/20260713-1
+  - [`71494fd9f415`](https://github.com/openshift/velero/commit/71494fd9f41582d175c2d59da2ccfacb4cdd66b5) Remove inactive users from OWNERS
+  - [`787b83d5efeb`](https://github.com/openshift/velero/commit/787b83d5efeb8c5cf1bdbfb9cd2c136da863e1c1) Merge pull request #560 from redhat-chai-bot/remove-inactive-owners-oadp-1.4
 
 **oadp-operator**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `c291ff770dcf` → `abbc6c9095c9`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `c291ff770dcf` → `787b83d5efeb`
   - [`4c673d985b77`](https://github.com/openshift/velero/commit/4c673d985b773720e552a2c42ec6422ca24272c6) UPSTREAM: <drop>: Updating go modules
   - [`0015a545a605`](https://github.com/openshift/velero/commit/0015a545a605d29c5c85d812365fa9dad6ef25db) Fix crds-verify-kind: use go-version-file and checkout first
   - [`21173224722e`](https://github.com/openshift/velero/commit/21173224722e04e9ea7aaddbe7ce47349ae73210) Merge pull request #553 from oadp-rebasebot/rebase-bot-oadp-1.4
   - [`2e2297d2f86f`](https://github.com/openshift/velero/commit/2e2297d2f86f88ad5fe6ab6340bc80c87b6f8a91) Fix CVE-2026-34986
   - [`abbc6c9095c9`](https://github.com/openshift/velero/commit/abbc6c9095c95cc4eadcb061955fc0fa4c88c4e1) Merge pull request #543 from oadp-rebasebot/cve-fix/oadp-1.4/20260713-1
+  - [`71494fd9f415`](https://github.com/openshift/velero/commit/71494fd9f41582d175c2d59da2ccfacb4cdd66b5) Remove inactive users from OWNERS
+  - [`787b83d5efeb`](https://github.com/openshift/velero/commit/787b83d5efeb8c5cf1bdbfb9cd2c136da863e1c1) Merge pull request #560 from redhat-chai-bot/remove-inactive-owners-oadp-1.4
 
 **velero-plugin-for-aws**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `d2360cc9d557` → `abbc6c9095c9`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `d2360cc9d557` → `787b83d5efeb`
   - [`12cc772534c0`](https://github.com/openshift/velero/commit/12cc772534c0ac50849505f653ad9d6477fc9f40) UPSTREAM: <drop>: Updating go modules
   - [`21da6ab34f9e`](https://github.com/openshift/velero/commit/21da6ab34f9ef07312c2275ef1b2e0b461191728) Merge pull request #540 from oadp-rebasebot/rebase-bot-oadp-1.4
   - [`3dbaacc8867a`](https://github.com/openshift/velero/commit/3dbaacc8867a64d1e4155ae3953fb3e47c8a4464) Fix CI workflows: MinIO image, Go version, linter action, and typos
@@ -97,9 +101,11 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`21173224722e`](https://github.com/openshift/velero/commit/21173224722e04e9ea7aaddbe7ce47349ae73210) Merge pull request #553 from oadp-rebasebot/rebase-bot-oadp-1.4
   - [`2e2297d2f86f`](https://github.com/openshift/velero/commit/2e2297d2f86f88ad5fe6ab6340bc80c87b6f8a91) Fix CVE-2026-34986
   - [`abbc6c9095c9`](https://github.com/openshift/velero/commit/abbc6c9095c95cc4eadcb061955fc0fa4c88c4e1) Merge pull request #543 from oadp-rebasebot/cve-fix/oadp-1.4/20260713-1
+  - [`71494fd9f415`](https://github.com/openshift/velero/commit/71494fd9f41582d175c2d59da2ccfacb4cdd66b5) Remove inactive users from OWNERS
+  - [`787b83d5efeb`](https://github.com/openshift/velero/commit/787b83d5efeb8c5cf1bdbfb9cd2c136da863e1c1) Merge pull request #560 from redhat-chai-bot/remove-inactive-owners-oadp-1.4
 
 **velero-plugin-for-legacy-aws**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `21da6ab34f9e` → `abbc6c9095c9`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `21da6ab34f9e` → `787b83d5efeb`
   - [`3dbaacc8867a`](https://github.com/openshift/velero/commit/3dbaacc8867a64d1e4155ae3953fb3e47c8a4464) Fix CI workflows: MinIO image, Go version, linter action, and typos
   - [`b62aabefd8d6`](https://github.com/openshift/velero/commit/b62aabefd8d623b3dd0e17911f16caa0ef694658) Regenerate CRDs and RBAC for controller-gen v0.16.5
   - [`04207216cc7d`](https://github.com/openshift/velero/commit/04207216cc7d52047344fd6cf0e12cda9ad455e6) Remove changelog check workflow from oadp-1.4
@@ -112,9 +118,11 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`21173224722e`](https://github.com/openshift/velero/commit/21173224722e04e9ea7aaddbe7ce47349ae73210) Merge pull request #553 from oadp-rebasebot/rebase-bot-oadp-1.4
   - [`2e2297d2f86f`](https://github.com/openshift/velero/commit/2e2297d2f86f88ad5fe6ab6340bc80c87b6f8a91) Fix CVE-2026-34986
   - [`abbc6c9095c9`](https://github.com/openshift/velero/commit/abbc6c9095c95cc4eadcb061955fc0fa4c88c4e1) Merge pull request #543 from oadp-rebasebot/cve-fix/oadp-1.4/20260713-1
+  - [`71494fd9f415`](https://github.com/openshift/velero/commit/71494fd9f41582d175c2d59da2ccfacb4cdd66b5) Remove inactive users from OWNERS
+  - [`787b83d5efeb`](https://github.com/openshift/velero/commit/787b83d5efeb8c5cf1bdbfb9cd2c136da863e1c1) Merge pull request #560 from redhat-chai-bot/remove-inactive-owners-oadp-1.4
 
 **velero-plugin-for-microsoft-azure**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `21da6ab34f9e` → `abbc6c9095c9`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `21da6ab34f9e` → `787b83d5efeb`
   - [`3dbaacc8867a`](https://github.com/openshift/velero/commit/3dbaacc8867a64d1e4155ae3953fb3e47c8a4464) Fix CI workflows: MinIO image, Go version, linter action, and typos
   - [`b62aabefd8d6`](https://github.com/openshift/velero/commit/b62aabefd8d623b3dd0e17911f16caa0ef694658) Regenerate CRDs and RBAC for controller-gen v0.16.5
   - [`04207216cc7d`](https://github.com/openshift/velero/commit/04207216cc7d52047344fd6cf0e12cda9ad455e6) Remove changelog check workflow from oadp-1.4
@@ -127,9 +135,11 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`21173224722e`](https://github.com/openshift/velero/commit/21173224722e04e9ea7aaddbe7ce47349ae73210) Merge pull request #553 from oadp-rebasebot/rebase-bot-oadp-1.4
   - [`2e2297d2f86f`](https://github.com/openshift/velero/commit/2e2297d2f86f88ad5fe6ab6340bc80c87b6f8a91) Fix CVE-2026-34986
   - [`abbc6c9095c9`](https://github.com/openshift/velero/commit/abbc6c9095c95cc4eadcb061955fc0fa4c88c4e1) Merge pull request #543 from oadp-rebasebot/cve-fix/oadp-1.4/20260713-1
+  - [`71494fd9f415`](https://github.com/openshift/velero/commit/71494fd9f41582d175c2d59da2ccfacb4cdd66b5) Remove inactive users from OWNERS
+  - [`787b83d5efeb`](https://github.com/openshift/velero/commit/787b83d5efeb8c5cf1bdbfb9cd2c136da863e1c1) Merge pull request #560 from redhat-chai-bot/remove-inactive-owners-oadp-1.4
 
 **velero-plugin-for-gcp**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `d2360cc9d557` → `abbc6c9095c9`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `d2360cc9d557` → `787b83d5efeb`
   - [`12cc772534c0`](https://github.com/openshift/velero/commit/12cc772534c0ac50849505f653ad9d6477fc9f40) UPSTREAM: <drop>: Updating go modules
   - [`21da6ab34f9e`](https://github.com/openshift/velero/commit/21da6ab34f9ef07312c2275ef1b2e0b461191728) Merge pull request #540 from oadp-rebasebot/rebase-bot-oadp-1.4
   - [`3dbaacc8867a`](https://github.com/openshift/velero/commit/3dbaacc8867a64d1e4155ae3953fb3e47c8a4464) Fix CI workflows: MinIO image, Go version, linter action, and typos
@@ -144,12 +154,19 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`21173224722e`](https://github.com/openshift/velero/commit/21173224722e04e9ea7aaddbe7ce47349ae73210) Merge pull request #553 from oadp-rebasebot/rebase-bot-oadp-1.4
   - [`2e2297d2f86f`](https://github.com/openshift/velero/commit/2e2297d2f86f88ad5fe6ab6340bc80c87b6f8a91) Fix CVE-2026-34986
   - [`abbc6c9095c9`](https://github.com/openshift/velero/commit/abbc6c9095c95cc4eadcb061955fc0fa4c88c4e1) Merge pull request #543 from oadp-rebasebot/cve-fix/oadp-1.4/20260713-1
+  - [`71494fd9f415`](https://github.com/openshift/velero/commit/71494fd9f41582d175c2d59da2ccfacb4cdd66b5) Remove inactive users from OWNERS
+  - [`787b83d5efeb`](https://github.com/openshift/velero/commit/787b83d5efeb8c5cf1bdbfb9cd2c136da863e1c1) Merge pull request #560 from redhat-chai-bot/remove-inactive-owners-oadp-1.4
 
-## :white_check_mark: Wave 4 — Downstream Controllers (1/1)
+## :construction: Wave 4 — Downstream Controllers (0/1)
 
 | Component | Upstream | Rebase CI | PR | Rebase | Go | CI | Deps | Drift | Quay | Konflux |
 | --- | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.4](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-4)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-4) | — | [✅](https://github.com/oadp-rebasebot/openshift-velero-plugin/tree/rebase-bot-oadp-1.4) | [1.25.0](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.4/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/openshift-velero-plugin) | 1/1 | — | [2026-07-31](https://quay.io/repository/konveyor/openshift-velero-plugin?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.4/konflux.Dockerfile) |
+| [openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.4](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-4)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-4) | — | [✅](https://github.com/oadp-rebasebot/openshift-velero-plugin/tree/rebase-bot-oadp-1.4) | [1.25.0](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.4/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/openshift-velero-plugin) | 0/1 | — | [2026-07-31](https://quay.io/repository/konveyor/openshift-velero-plugin?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.4/konflux.Dockerfile) |
+
+**openshift-velero-plugin**
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `abbc6c9095c9` → `787b83d5efeb`
+  - [`71494fd9f415`](https://github.com/openshift/velero/commit/71494fd9f41582d175c2d59da2ccfacb4cdd66b5) Remove inactive users from OWNERS
+  - [`787b83d5efeb`](https://github.com/openshift/velero/commit/787b83d5efeb8c5cf1bdbfb9cd2c136da863e1c1) Merge pull request #560 from redhat-chai-bot/remove-inactive-owners-oadp-1.4
 
 ## :construction: Wave 5 — Final Dependents (0/2)
 
@@ -189,7 +206,7 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`39f7d6bd93de`](https://github.com/openshift/oadp-operator/commit/39f7d6bd93de8459647adeb70e5e3263b94d666b) UPSTREAM: <drop>: update Velero CRDs @ oadp-1.4
   - [`b471b47daec6`](https://github.com/openshift/oadp-operator/commit/b471b47daec6f708fd4ddee49edc13cd96e69f86) UPSTREAM: <drop>: make bundle update
   - [`0a38a4bfd039`](https://github.com/openshift/oadp-operator/commit/0a38a4bfd03920301f81e33b0cd7fa9e522f38ed) Merge pull request #2302 from oadp-rebasebot/rebase-bot-oadp-1.4
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `d2360cc9d557` → `abbc6c9095c9`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `d2360cc9d557` → `787b83d5efeb`
   - [`12cc772534c0`](https://github.com/openshift/velero/commit/12cc772534c0ac50849505f653ad9d6477fc9f40) UPSTREAM: <drop>: Updating go modules
   - [`21da6ab34f9e`](https://github.com/openshift/velero/commit/21da6ab34f9ef07312c2275ef1b2e0b461191728) Merge pull request #540 from oadp-rebasebot/rebase-bot-oadp-1.4
   - [`3dbaacc8867a`](https://github.com/openshift/velero/commit/3dbaacc8867a64d1e4155ae3953fb3e47c8a4464) Fix CI workflows: MinIO image, Go version, linter action, and typos
@@ -204,6 +221,8 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`21173224722e`](https://github.com/openshift/velero/commit/21173224722e04e9ea7aaddbe7ce47349ae73210) Merge pull request #553 from oadp-rebasebot/rebase-bot-oadp-1.4
   - [`2e2297d2f86f`](https://github.com/openshift/velero/commit/2e2297d2f86f88ad5fe6ab6340bc80c87b6f8a91) Fix CVE-2026-34986
   - [`abbc6c9095c9`](https://github.com/openshift/velero/commit/abbc6c9095c95cc4eadcb061955fc0fa4c88c4e1) Merge pull request #543 from oadp-rebasebot/cve-fix/oadp-1.4/20260713-1
+  - [`71494fd9f415`](https://github.com/openshift/velero/commit/71494fd9f41582d175c2d59da2ccfacb4cdd66b5) Remove inactive users from OWNERS
+  - [`787b83d5efeb`](https://github.com/openshift/velero/commit/787b83d5efeb8c5cf1bdbfb9cd2c136da863e1c1) Merge pull request #560 from redhat-chai-bot/remove-inactive-owners-oadp-1.4
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.4): `e07d5b7de567` → `8c9b4fe2502c`
   - [`4f06d71a97b7`](https://github.com/migtools/kopia/commit/4f06d71a97b7fec994cc87171796acbe8aa8c667) fix(deps): OADP-7565,OADP-7569,OADP-7572: bump Go toolchain to 1.25.8 and update dependencies
   - [`8cb74ddf8617`](https://github.com/migtools/kopia/commit/8cb74ddf8617538dde0df13967860063a237ebc5) Merge pull request #12 from kaovilai/oadp-1.4-go1.25.8
@@ -217,7 +236,7 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`12ea8f4281bd`](https://github.com/migtools/kopia/commit/12ea8f4281bd746bbbb83c4b69ec61e943350105) UPSTREAM: <drop>: reconcile go.mod versions with upstream
   - [`932d7eb3581f`](https://github.com/migtools/kopia/commit/932d7eb3581f32b550fdf97e87379d50ea085044) UPSTREAM: <drop>: Updating go modules
   - [`8c9b4fe2502c`](https://github.com/migtools/kopia/commit/8c9b4fe2502cec69be6a36117adf819e67c20c1f) Merge pull request #42 from oadp-rebasebot/rebase-bot-oadp-1.4
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `d2360cc9d557` → `abbc6c9095c9`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `d2360cc9d557` → `787b83d5efeb`
   - [`12cc772534c0`](https://github.com/openshift/velero/commit/12cc772534c0ac50849505f653ad9d6477fc9f40) UPSTREAM: <drop>: Updating go modules
   - [`21da6ab34f9e`](https://github.com/openshift/velero/commit/21da6ab34f9ef07312c2275ef1b2e0b461191728) Merge pull request #540 from oadp-rebasebot/rebase-bot-oadp-1.4
   - [`3dbaacc8867a`](https://github.com/openshift/velero/commit/3dbaacc8867a64d1e4155ae3953fb3e47c8a4464) Fix CI workflows: MinIO image, Go version, linter action, and typos
@@ -232,6 +251,8 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`21173224722e`](https://github.com/openshift/velero/commit/21173224722e04e9ea7aaddbe7ce47349ae73210) Merge pull request #553 from oadp-rebasebot/rebase-bot-oadp-1.4
   - [`2e2297d2f86f`](https://github.com/openshift/velero/commit/2e2297d2f86f88ad5fe6ab6340bc80c87b6f8a91) Fix CVE-2026-34986
   - [`abbc6c9095c9`](https://github.com/openshift/velero/commit/abbc6c9095c95cc4eadcb061955fc0fa4c88c4e1) Merge pull request #543 from oadp-rebasebot/cve-fix/oadp-1.4/20260713-1
+  - [`71494fd9f415`](https://github.com/openshift/velero/commit/71494fd9f41582d175c2d59da2ccfacb4cdd66b5) Remove inactive users from OWNERS
+  - [`787b83d5efeb`](https://github.com/openshift/velero/commit/787b83d5efeb8c5cf1bdbfb9cd2c136da863e1c1) Merge pull request #560 from redhat-chai-bot/remove-inactive-owners-oadp-1.4
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.4): `3b709ad463d9` → `8c9b4fe2502c`
   - [`c68a5451291a`](https://github.com/migtools/kopia/commit/c68a5451291a90c21d41a9c18b7ead8642bdf9d2) build(deps-dev): bump electron from 26.1.0 to 26.2.1 in /app (#3320)
   - [`ce15e98a4b5a`](https://github.com/migtools/kopia/commit/ce15e98a4b5a5049d506d78d6bc59c1bab8b0ab0) build(deps): bump github/codeql-action from 2.21.5 to 2.21.7 (#3325)
@@ -471,7 +492,7 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`8c9b4fe2502c`](https://github.com/migtools/kopia/commit/8c9b4fe2502cec69be6a36117adf819e67c20c1f) Merge pull request #42 from oadp-rebasebot/rebase-bot-oadp-1.4
 
 **oadp-cli**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `21da6ab34f9e` → `abbc6c9095c9`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `21da6ab34f9e` → `787b83d5efeb`
   - [`3dbaacc8867a`](https://github.com/openshift/velero/commit/3dbaacc8867a64d1e4155ae3953fb3e47c8a4464) Fix CI workflows: MinIO image, Go version, linter action, and typos
   - [`b62aabefd8d6`](https://github.com/openshift/velero/commit/b62aabefd8d623b3dd0e17911f16caa0ef694658) Regenerate CRDs and RBAC for controller-gen v0.16.5
   - [`04207216cc7d`](https://github.com/openshift/velero/commit/04207216cc7d52047344fd6cf0e12cda9ad455e6) Remove changelog check workflow from oadp-1.4
@@ -484,6 +505,8 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`21173224722e`](https://github.com/openshift/velero/commit/21173224722e04e9ea7aaddbe7ce47349ae73210) Merge pull request #553 from oadp-rebasebot/rebase-bot-oadp-1.4
   - [`2e2297d2f86f`](https://github.com/openshift/velero/commit/2e2297d2f86f88ad5fe6ab6340bc80c87b6f8a91) Fix CVE-2026-34986
   - [`abbc6c9095c9`](https://github.com/openshift/velero/commit/abbc6c9095c95cc4eadcb061955fc0fa4c88c4e1) Merge pull request #543 from oadp-rebasebot/cve-fix/oadp-1.4/20260713-1
+  - [`71494fd9f415`](https://github.com/openshift/velero/commit/71494fd9f41582d175c2d59da2ccfacb4cdd66b5) Remove inactive users from OWNERS
+  - [`787b83d5efeb`](https://github.com/openshift/velero/commit/787b83d5efeb8c5cf1bdbfb9cd2c136da863e1c1) Merge pull request #560 from redhat-chai-bot/remove-inactive-owners-oadp-1.4
 - :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.4): `c10a22a15a36` → `0a38a4bfd039`
   - [`6e9b9a318b4b`](https://github.com/openshift/oadp-operator/commit/6e9b9a318b4bf29d5816474c0eba47740d3991ad) Add joeavaikath to OWNERS
   - [`86d0d3045e26`](https://github.com/openshift/oadp-operator/commit/86d0d3045e26bd8ae9408f89c73bac501b957c68) Merge pull request #2269 from Joeavaikath/owners-add-joeavaikath-oadp-1.4
