@@ -104,7 +104,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.4#shield-open-cve-fix-prs-1)
 
-> Latest PR: [oadp-cli #242](https://github.com/migtools/oadp-cli/pull/242) Wave 5 · **2 days ago**
+> Latest PR: [velero-plugin-for-microsoft-azure #158](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/158) Wave 3 · **2 days ago**
 
 - :construction: [Wave 3 — Plugins and Operator (0/6)](Rebase-Status-oadp-1.4#construction-wave-3--plugins-and-operator-06)
 - :construction: [Wave 4 — Downstream Controllers (0/1)](Rebase-Status-oadp-1.4#construction-wave-4--downstream-controllers-01)
@@ -119,7 +119,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 - [velero-plugin-for-microsoft-azure #158](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/158) — Wave 3 (2026-07-29)
 - [velero-plugin-for-gcp #152](https://github.com/openshift/velero-plugin-for-gcp/pull/152) — Wave 3 (2026-07-08)
 - [oadp-must-gather #134](https://github.com/openshift/oadp-must-gather/pull/134) — Wave 5 (2026-07-07)
-- [oadp-cli #242](https://github.com/migtools/oadp-cli/pull/242) — Wave 5 (2026-07-29)
 
 <details>
 <summary>Copy</summary>
@@ -152,8 +151,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
     https://github.com/openshift/velero-plugin-for-gcp/pull/152
   • oadp-must-gather #134 — Wave 5 (2026-07-07)
     https://github.com/openshift/oadp-must-gather/pull/134
-  • oadp-cli #242 — Wave 5 (2026-07-29)
-    https://github.com/migtools/oadp-cli/pull/242
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.4
 ```
