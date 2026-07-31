@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-07-31 17:44 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-07-31 19:17 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **3/18 repos ready (16%)** | 15 errors
 
@@ -477,7 +477,7 @@ _Generated 2026-07-31 17:44 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba5857ce97e53e1d229ca4c79258281b) Merge pull request #558 from redhat-chai-bot/remove-inactive-owners-oadp-1.6
 
 **kubevirt-datamover-plugin**
-- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-1.6): `37185892c605` → `cdd4c659ee2e`
+- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-1.6): `37185892c605` → `cf83872176c7`
   - [`61c7dd73350f`](https://github.com/migtools/kubevirt-datamover-controller/commit/61c7dd73350fba204c959acd75f76d0511174e1b) UPSTREAM: <drop>: Updating go modules
   - [`5aa68a3b0bae`](https://github.com/migtools/kubevirt-datamover-controller/commit/5aa68a3b0bae2341f6c340a7aee0de791cc191ed) Merge pull request #36 from oadp-rebasebot/rebase-bot-oadp-1.6
   - [`b6c57ed1ba22`](https://github.com/migtools/kubevirt-datamover-controller/commit/b6c57ed1ba22c12c983d883874e1113a06138d2b) first pass at konflux.dockerfile
@@ -618,6 +618,8 @@ _Generated 2026-07-31 17:44 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`f7e901db3a27`](https://github.com/migtools/kubevirt-datamover-controller/commit/f7e901db3a27d45956e8188aab3783f67d90d17b) Merge pull request #143 from redhat-chai-bot/bump-gha-node20-oadp-1.6
   - [`55cdd9950a8f`](https://github.com/migtools/kubevirt-datamover-controller/commit/55cdd9950a8f4e2ad54fa66e9b7ab35b50541b9b) Merge pull request #150 from openshift-cherrypick-robot/cherry-pick-131-to-oadp-1.6
   - [`cdd4c659ee2e`](https://github.com/migtools/kubevirt-datamover-controller/commit/cdd4c659ee2e8190797edaad319dc614e4e62ce4) Merge pull request #151 from shubham-pampattiwar/fix-lint-workflow-oadp-1.6
+  - [`3717b62b4acf`](https://github.com/migtools/kubevirt-datamover-controller/commit/3717b62b4acf9ea329c3299ed9ddc40af464f8fd) Remove inactive users from OWNERS
+  - [`cf83872176c7`](https://github.com/migtools/kubevirt-datamover-controller/commit/cf83872176c733060079af2e0a086d829d77dc39) Merge pull request #157 from redhat-chai-bot/remove-inactive-owners-oadp-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `b7b4cdc9cc18` → `9bb8423aba58`
   - [`b198a352f167`](https://github.com/openshift/velero/commit/b198a352f1672f0aeac751f905e5a15759dbcb9b) Bump velero version to v1.18.2-rc.2-OADP in konflux.Dockerfile
   - [`6eaceb8ae162`](https://github.com/openshift/velero/commit/6eaceb8ae162be4386a8ac25d09cd3225ecc6930) Merge pull request #545 from PrasadJoshi12/oadp-1.6-velero-v1.18.2-rc.2
