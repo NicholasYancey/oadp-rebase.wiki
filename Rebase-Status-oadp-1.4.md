@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.4
 
-_Generated 2026-08-03 20:24 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-08-03 22:04 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **4/11 repos ready (36%)** | 7 errors
 
@@ -35,7 +35,7 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
 
 | Component | Upstream | Rebase CI | PR | Rebase | Go | CI | Deps | Drift | Quay | Konflux |
 | --- | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [velero](https://github.com/openshift/velero/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.14.0](https://github.com/velero-io/velero/tree/v1.14.0) | [![oadp-1.4](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-4)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-4) | — | [✅](https://github.com/oadp-rebasebot/velero/tree/rebase-bot-oadp-1.4) | [1.25.0](https://github.com/openshift/velero/blob/oadp-1.4/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero) | 2/2 | ✅ | [2026-08-03](https://quay.io/repository/konveyor/velero-restore-helper?tab=tags) [(2/2)](#images-velero) | [rhel_9_golang_1.25](https://github.com/openshift/velero/blob/oadp-1.4/konflux.Dockerfile) |
+| [velero](https://github.com/openshift/velero/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.14.0](https://github.com/velero-io/velero/tree/v1.14.0) | [![oadp-1.4](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-4)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-4) | — | [✅](https://github.com/oadp-rebasebot/velero/tree/rebase-bot-oadp-1.4) | [1.25.0](https://github.com/openshift/velero/blob/oadp-1.4/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero) | 2/2 | ✅ | [2026-08-03](https://quay.io/repository/konveyor/velero?tab=tags) [(2/2)](#images-velero) | [rhel_9_golang_1.25](https://github.com/openshift/velero/blob/oadp-1.4/konflux.Dockerfile) |
 
 **velero**
 
@@ -157,12 +157,14 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
 | [oadp-cli](https://github.com/migtools/oadp-cli/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.4](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-cli-oadp-1-4)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-cli-oadp-1-4) | — | [✅](https://github.com/oadp-rebasebot/oadp-cli/tree/rebase-bot-oadp-1.4) | [1.25.0](https://github.com/migtools/oadp-cli/blob/oadp-1.4/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-cli) | 2/3 | — | [2026-08-03](https://quay.io/repository/konveyor/oadp-cli-binaries?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-cli/blob/oadp-1.4/konflux.Dockerfile) |
 
 **oadp-must-gather**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.4): `0a38a4bfd039` → `b5dc3075fb48`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.4): `0a38a4bfd039` → `ed460aaf1cef`
+  - [`b72e8144fdd6`](https://github.com/openshift/oadp-operator/commit/b72e8144fdd67401452a52bae8f3cdec572bbd02) Remove inactive users from OWNERS
   - [`1991a6ebc0f2`](https://github.com/openshift/oadp-operator/commit/1991a6ebc0f24b8dbf2564533505102fcd19b3ff) UPSTREAM: <drop>: Updating go modules
   - [`b5dc3075fb48`](https://github.com/openshift/oadp-operator/commit/b5dc3075fb48dfd6820c188e085dce2be7b76673) Merge pull request #2348 from oadp-rebasebot/rebase-bot-oadp-1.4
+  - [`ed460aaf1cef`](https://github.com/openshift/oadp-operator/commit/ed460aaf1cef503211dffd4fb5358c072588707b) Merge pull request #2340 from redhat-chai-bot/remove-inactive-owners-oadp-1.4
 
 **oadp-cli**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.4): `c10a22a15a36` → `b5dc3075fb48`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.4): `c10a22a15a36` → `ed460aaf1cef`
   - [`6e9b9a318b4b`](https://github.com/openshift/oadp-operator/commit/6e9b9a318b4bf29d5816474c0eba47740d3991ad) Add joeavaikath to OWNERS
   - [`86d0d3045e26`](https://github.com/openshift/oadp-operator/commit/86d0d3045e26bd8ae9408f89c73bac501b957c68) Merge pull request #2269 from Joeavaikath/owners-add-joeavaikath-oadp-1.4
   - [`5ef1f8628469`](https://github.com/openshift/oadp-operator/commit/5ef1f8628469356dc292b2f30ce9c4a5b8f9ca8b) Remove duplicate legacy controller-gen variable and target
@@ -196,8 +198,10 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`39f7d6bd93de`](https://github.com/openshift/oadp-operator/commit/39f7d6bd93de8459647adeb70e5e3263b94d666b) UPSTREAM: <drop>: update Velero CRDs @ oadp-1.4
   - [`b471b47daec6`](https://github.com/openshift/oadp-operator/commit/b471b47daec6f708fd4ddee49edc13cd96e69f86) UPSTREAM: <drop>: make bundle update
   - [`0a38a4bfd039`](https://github.com/openshift/oadp-operator/commit/0a38a4bfd03920301f81e33b0cd7fa9e522f38ed) Merge pull request #2302 from oadp-rebasebot/rebase-bot-oadp-1.4
+  - [`b72e8144fdd6`](https://github.com/openshift/oadp-operator/commit/b72e8144fdd67401452a52bae8f3cdec572bbd02) Remove inactive users from OWNERS
   - [`1991a6ebc0f2`](https://github.com/openshift/oadp-operator/commit/1991a6ebc0f24b8dbf2564533505102fcd19b3ff) UPSTREAM: <drop>: Updating go modules
   - [`b5dc3075fb48`](https://github.com/openshift/oadp-operator/commit/b5dc3075fb48dfd6820c188e085dce2be7b76673) Merge pull request #2348 from oadp-rebasebot/rebase-bot-oadp-1.4
+  - [`ed460aaf1cef`](https://github.com/openshift/oadp-operator/commit/ed460aaf1cef503211dffd4fb5358c072588707b) Merge pull request #2340 from redhat-chai-bot/remove-inactive-owners-oadp-1.4
 
 ---
 
