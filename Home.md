@@ -10,7 +10,7 @@
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [velero #551](https://github.com/openshift/velero/pull/551) Wave 2 · **17 days ago**
+> Latest PR: [velero #551](https://github.com/openshift/velero/pull/551) Wave 2 · **19 days ago**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.6#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-07)
@@ -53,7 +53,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.5#shield-open-cve-fix-prs-1)
 
-> Latest PR: [oadp-operator #2295](https://github.com/openshift/oadp-operator/pull/2295) Wave 3 · **18 days ago**
+> Latest PR: [oadp-operator #2295](https://github.com/openshift/oadp-operator/pull/2295) Wave 3 · **20 days ago**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.5#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.5#construction-wave-3--plugins-and-operator-07)
@@ -104,7 +104,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.4#shield-open-cve-fix-prs-1)
 
-> Latest PR: [velero-plugin-for-microsoft-azure #158](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/158) Wave 3 · **2 days ago**
+> Latest PR: [velero-plugin-for-microsoft-azure #158](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/158) Wave 3 · **4 days ago**
 
 - :construction: [Wave 3 — Plugins and Operator (0/6)](Rebase-Status-oadp-1.4#construction-wave-3--plugins-and-operator-06)
 - :construction: [Wave 4 — Downstream Controllers (0/1)](Rebase-Status-oadp-1.4#construction-wave-4--downstream-controllers-01)
