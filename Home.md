@@ -53,7 +53,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.5#shield-open-cve-fix-prs-1)
 
-> Latest PR: [oadp-operator #2295](https://github.com/openshift/oadp-operator/pull/2295) Wave 3 · **22 days ago**
+> Latest PR: [oadp-operator #2355](https://github.com/openshift/oadp-operator/pull/2355) Wave 3 · **today**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.5#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.5#construction-wave-3--plugins-and-operator-07)
@@ -63,7 +63,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 **Open rebase PRs:**
 
 - [hypershift-oadp-plugin #283](https://github.com/openshift/hypershift-oadp-plugin/pull/283) — Wave 3 (2026-06-30)
-- [oadp-operator #2295](https://github.com/openshift/oadp-operator/pull/2295) — Wave 3 (2026-07-13)
+- [oadp-operator #2355](https://github.com/openshift/oadp-operator/pull/2355) — Wave 3 (2026-08-05)
 - [oadp-non-admin #355](https://github.com/migtools/oadp-non-admin/pull/355) — Wave 4 (2026-06-30)
 
 <details>
@@ -86,8 +86,8 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 :memo: Open rebase PRs:
   • hypershift-oadp-plugin #283 — Wave 3 (2026-06-30)
     https://github.com/openshift/hypershift-oadp-plugin/pull/283
-  • oadp-operator #2295 — Wave 3 (2026-07-13)
-    https://github.com/openshift/oadp-operator/pull/2295
+  • oadp-operator #2355 — Wave 3 (2026-08-05)
+    https://github.com/openshift/oadp-operator/pull/2355
   • oadp-non-admin #355 — Wave 4 (2026-06-30)
     https://github.com/migtools/oadp-non-admin/pull/355
 
