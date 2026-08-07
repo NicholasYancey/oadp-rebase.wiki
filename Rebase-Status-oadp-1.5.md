@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.5
 
-_Generated 2026-08-07 11:42 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-08-07 12:52 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **1/13 repos ready (7%)** | 12 errors
 
@@ -386,14 +386,6 @@ All 10 repos pinned at or after `v1.16.2` (`a60808256d36`)
   - [`afb201fb788d`](https://github.com/openshift/velero/commit/afb201fb788d994214183f0bd06d2a4db4ac3c48) Merge pull request #555 from sseago/oadp-1.5-tempdir
   - [`8460055b1b9f`](https://github.com/openshift/velero/commit/8460055b1b9f4336b9fa0a75d611578ec8303a60) Remove inactive users from OWNERS
   - [`7c457d695c37`](https://github.com/openshift/velero/commit/7c457d695c372a8e33c9741fdefbeb31921aa292) Merge pull request #561 from redhat-chai-bot/remove-inactive-owners-oadp-1.5
-- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.5): `84facc5965e3` → `6a146e0425c7`
-  - [`1936bbada264`](https://github.com/migtools/kopia/commit/1936bbada2646896a8203b1a048016ad0df6c83e) fix cve's for 1.5.8
-  - [`0b8e2ce6467d`](https://github.com/migtools/kopia/commit/0b8e2ce6467d41fbb48cb7510769038f5d7523bf) screw ur checks
-  - [`a89770bdd70e`](https://github.com/migtools/kopia/commit/a89770bdd70e4b8070a54b7f9ebd56e6fc313990) Merge pull request #25 from migtools/oadp158cve
-  - [`2cea3fc27241`](https://github.com/migtools/kopia/commit/2cea3fc2724170eb808b4292c5e6c3b4f757c901) fix(general): `tempfile.Create` on Linux (x64/arm64) (#4504)
-  - [`37718798c4a1`](https://github.com/migtools/kopia/commit/37718798c4a1ba4d2e7c8a37f558e4ceae0e3f6b) Merge pull request #44 from sseago/tmpdir-1.5
-  - [`20b9b159e9bf`](https://github.com/migtools/kopia/commit/20b9b159e9bfaa514c84d77cbe581b5639d404ae) Remove inactive users from OWNERS
-  - [`6a146e0425c7`](https://github.com/migtools/kopia/commit/6a146e0425c7a571470069bda21f692c82fa5959) Merge pull request #46 from redhat-chai-bot/remove-inactive-owners-oadp-1.5
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `d673230b813e` → `7c457d695c37`
   - [`8afc61b4cf35`](https://github.com/openshift/velero/commit/8afc61b4cf352f141d27291c23190684062bf26e) UPSTREAM: <drop>: Updating go modules
   - [`d5e66c7ed438`](https://github.com/openshift/velero/commit/d5e66c7ed438af4914a5c21bc681e19a41ce4309) UPSTREAM: <drop>: update restic @ 34ec6f236 (branch oadp-1.5)
@@ -404,6 +396,14 @@ All 10 repos pinned at or after `v1.16.2` (`a60808256d36`)
   - [`afb201fb788d`](https://github.com/openshift/velero/commit/afb201fb788d994214183f0bd06d2a4db4ac3c48) Merge pull request #555 from sseago/oadp-1.5-tempdir
   - [`8460055b1b9f`](https://github.com/openshift/velero/commit/8460055b1b9f4336b9fa0a75d611578ec8303a60) Remove inactive users from OWNERS
   - [`7c457d695c37`](https://github.com/openshift/velero/commit/7c457d695c372a8e33c9741fdefbeb31921aa292) Merge pull request #561 from redhat-chai-bot/remove-inactive-owners-oadp-1.5
+- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.5): `84facc5965e3` → `6a146e0425c7`
+  - [`1936bbada264`](https://github.com/migtools/kopia/commit/1936bbada2646896a8203b1a048016ad0df6c83e) fix cve's for 1.5.8
+  - [`0b8e2ce6467d`](https://github.com/migtools/kopia/commit/0b8e2ce6467d41fbb48cb7510769038f5d7523bf) screw ur checks
+  - [`a89770bdd70e`](https://github.com/migtools/kopia/commit/a89770bdd70e4b8070a54b7f9ebd56e6fc313990) Merge pull request #25 from migtools/oadp158cve
+  - [`2cea3fc27241`](https://github.com/migtools/kopia/commit/2cea3fc2724170eb808b4292c5e6c3b4f757c901) fix(general): `tempfile.Create` on Linux (x64/arm64) (#4504)
+  - [`37718798c4a1`](https://github.com/migtools/kopia/commit/37718798c4a1ba4d2e7c8a37f558e4ceae0e3f6b) Merge pull request #44 from sseago/tmpdir-1.5
+  - [`20b9b159e9bf`](https://github.com/migtools/kopia/commit/20b9b159e9bfaa514c84d77cbe581b5639d404ae) Remove inactive users from OWNERS
+  - [`6a146e0425c7`](https://github.com/migtools/kopia/commit/6a146e0425c7a571470069bda21f692c82fa5959) Merge pull request #46 from redhat-chai-bot/remove-inactive-owners-oadp-1.5
 
 **oadp-cli**
 - :zap: [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin/tree/oadp-1.5): `aad3132759e1` → `dccbd51f6a00`
