@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-08-11 01:17 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-08-11 03:39 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **3/18 repos ready (16%)** | 15 errors
 
@@ -117,10 +117,10 @@ _Generated 2026-08-11 01:17 UTC_ | [Rebase Repository](https://github.com/oadp-r
 | [oadp-non-admin](https://github.com/migtools/oadp-non-admin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/oadp-non-admin/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/migtools/oadp-non-admin/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-non-admin) | 0/2 | — | [2026-08-11](https://quay.io/repository/konveyor/oadp-non-admin?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-non-admin/blob/oadp-1.6/konflux.Dockerfile) |
 | [openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/openshift-velero-plugin/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/openshift-velero-plugin) | 0/1 | — | [2026-08-11](https://quay.io/repository/konveyor/openshift-velero-plugin?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.6/konflux.Dockerfile) |
 | [kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-controller-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-controller-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/kubevirt-datamover-controller/tree/rebase-bot-oadp-1.6) | [1.26.0](https://github.com/migtools/kubevirt-datamover-controller/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/kubevirt-datamover-controller) | 0/1 | — | [2026-08-11](https://quay.io/repository/konveyor/kubevirt-datamover-controller?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/kubevirt-datamover-controller/blob/oadp-1.6/konflux.Dockerfile) |
-| [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 0/1 | — | [2026-08-11](https://quay.io/repository/konveyor/oadp-vmfr-access?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/konflux.Dockerfile) |
+| [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 0/1 | — | [2026-08-11](https://quay.io/repository/konveyor/oadp-vm-file-restore?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/konflux.Dockerfile) |
 
 **oadp-non-admin**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `cefcbc39372b` → `e6790c7ecb86`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `cefcbc39372b` → `6b551aecebfc`
   - [`7f8b0d7c56ee`](https://github.com/openshift/oadp-operator/commit/7f8b0d7c56ee38537157a0b79985e2db380fcdc2) fix(gcp): use errors.Is/As for GCS bucket not-found checks
   - [`d30031f450d1`](https://github.com/openshift/oadp-operator/commit/d30031f450d15936b27f61ee1846c4f22cc1f81c) Update e2e and kubevirt-dm design to use custom volume policy
   - [`368a16c5bdce`](https://github.com/openshift/oadp-operator/commit/368a16c5bdce1e42caa35a4bc68904c08d2b43f6) add readiness probes to CLI and VMDP
@@ -148,8 +148,12 @@ _Generated 2026-08-11 01:17 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`f230e1d72446`](https://github.com/openshift/oadp-operator/commit/f230e1d72446943df368f79e9676cb407fbe4cf7) Merge pull request #2328 from openshift-cherrypick-robot/cherry-pick-2313-to-oadp-1.6
   - [`81f6fb533e36`](https://github.com/openshift/oadp-operator/commit/81f6fb533e367be554fe157c3536a7ed1c798d73) Merge pull request #2359 from openshift-cherrypick-robot/cherry-pick-2349-to-oadp-1.6
   - [`828d9bdcc890`](https://github.com/openshift/oadp-operator/commit/828d9bdcc890f643e532b8c490bc79b33d123c44) Merge pull request #2356 from openshift-cherrypick-robot/cherry-pick-2353-to-oadp-1.6
+  - [`32d3dfb68062`](https://github.com/openshift/oadp-operator/commit/32d3dfb68062907832b3e4a3f010686811920743) add additive extraArgs for Velero server and node-agent (#2209)
+  - [`02b36427ecfc`](https://github.com/openshift/oadp-operator/commit/02b36427ecfcad71d2ab9200f5b4d85957eda354) address PR review: fix sensitive data logging, add key validation, document precedence
+  - [`8f3badb4ff18`](https://github.com/openshift/oadp-operator/commit/8f3badb4ff1800e74af71ea8530f51b5b9c3316b) Add CRD-level key validation for ExtraArgs (CodeRabbit)
   - [`561e02dc2601`](https://github.com/openshift/oadp-operator/commit/561e02dc2601690bb02a9f1951efab855caddad8) feat: add Azure Workload Identity support to kubevirt-datamover controller
   - [`e6790c7ecb86`](https://github.com/openshift/oadp-operator/commit/e6790c7ecb86eef4e0e056a3fb315d83a0bb1c16) Merge pull request #2369 from openshift-cherrypick-robot/cherry-pick-2362-to-oadp-1.6
+  - [`6b551aecebfc`](https://github.com/openshift/oadp-operator/commit/6b551aecebfc76eb24e42f4bce0c4af9c9c8a4b6) Merge pull request #2364 from openshift-cherrypick-robot/cherry-pick-2230-to-oadp-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `b7b4cdc9cc18` → `9bb8423aba58`
   - [`b198a352f167`](https://github.com/openshift/velero/commit/b198a352f1672f0aeac751f905e5a15759dbcb9b) Bump velero version to v1.18.2-rc.2-OADP in konflux.Dockerfile
   - [`6eaceb8ae162`](https://github.com/openshift/velero/commit/6eaceb8ae162be4386a8ac25d09cd3225ecc6930) Merge pull request #545 from PrasadJoshi12/oadp-1.6-velero-v1.18.2-rc.2
@@ -440,7 +444,7 @@ _Generated 2026-08-11 01:17 UTC_ | [Rebase Repository](https://github.com/oadp-r
 - :zap: [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin/tree/oadp-1.6): `a512175613de` → `b85b84a03536`
   - [`a4338d1693ae`](https://github.com/migtools/oadp-non-admin/commit/a4338d1693ae5fa83d0bc18d1a7fa413beed7f45) Remove inactive users from OWNERS
   - [`b85b84a03536`](https://github.com/migtools/oadp-non-admin/commit/b85b84a03536990ef3c91482f7df12b6444a10a3) Merge pull request #371 from redhat-chai-bot/remove-inactive-owners-oadp-1.6
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `cefcbc39372b` → `e6790c7ecb86`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `cefcbc39372b` → `6b551aecebfc`
   - [`7f8b0d7c56ee`](https://github.com/openshift/oadp-operator/commit/7f8b0d7c56ee38537157a0b79985e2db380fcdc2) fix(gcp): use errors.Is/As for GCS bucket not-found checks
   - [`d30031f450d1`](https://github.com/openshift/oadp-operator/commit/d30031f450d15936b27f61ee1846c4f22cc1f81c) Update e2e and kubevirt-dm design to use custom volume policy
   - [`368a16c5bdce`](https://github.com/openshift/oadp-operator/commit/368a16c5bdce1e42caa35a4bc68904c08d2b43f6) add readiness probes to CLI and VMDP
@@ -468,8 +472,12 @@ _Generated 2026-08-11 01:17 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`f230e1d72446`](https://github.com/openshift/oadp-operator/commit/f230e1d72446943df368f79e9676cb407fbe4cf7) Merge pull request #2328 from openshift-cherrypick-robot/cherry-pick-2313-to-oadp-1.6
   - [`81f6fb533e36`](https://github.com/openshift/oadp-operator/commit/81f6fb533e367be554fe157c3536a7ed1c798d73) Merge pull request #2359 from openshift-cherrypick-robot/cherry-pick-2349-to-oadp-1.6
   - [`828d9bdcc890`](https://github.com/openshift/oadp-operator/commit/828d9bdcc890f643e532b8c490bc79b33d123c44) Merge pull request #2356 from openshift-cherrypick-robot/cherry-pick-2353-to-oadp-1.6
+  - [`32d3dfb68062`](https://github.com/openshift/oadp-operator/commit/32d3dfb68062907832b3e4a3f010686811920743) add additive extraArgs for Velero server and node-agent (#2209)
+  - [`02b36427ecfc`](https://github.com/openshift/oadp-operator/commit/02b36427ecfcad71d2ab9200f5b4d85957eda354) address PR review: fix sensitive data logging, add key validation, document precedence
+  - [`8f3badb4ff18`](https://github.com/openshift/oadp-operator/commit/8f3badb4ff1800e74af71ea8530f51b5b9c3316b) Add CRD-level key validation for ExtraArgs (CodeRabbit)
   - [`561e02dc2601`](https://github.com/openshift/oadp-operator/commit/561e02dc2601690bb02a9f1951efab855caddad8) feat: add Azure Workload Identity support to kubevirt-datamover controller
   - [`e6790c7ecb86`](https://github.com/openshift/oadp-operator/commit/e6790c7ecb86eef4e0e056a3fb315d83a0bb1c16) Merge pull request #2369 from openshift-cherrypick-robot/cherry-pick-2362-to-oadp-1.6
+  - [`6b551aecebfc`](https://github.com/openshift/oadp-operator/commit/6b551aecebfc76eb24e42f4bce0c4af9c9c8a4b6) Merge pull request #2364 from openshift-cherrypick-robot/cherry-pick-2230-to-oadp-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `b7b4cdc9cc18` → `9bb8423aba58`
   - [`b198a352f167`](https://github.com/openshift/velero/commit/b198a352f1672f0aeac751f905e5a15759dbcb9b) Bump velero version to v1.18.2-rc.2-OADP in konflux.Dockerfile
   - [`6eaceb8ae162`](https://github.com/openshift/velero/commit/6eaceb8ae162be4386a8ac25d09cd3225ecc6930) Merge pull request #545 from PrasadJoshi12/oadp-1.6-velero-v1.18.2-rc.2
@@ -485,7 +493,7 @@ _Generated 2026-08-11 01:17 UTC_ | [Rebase Repository](https://github.com/oadp-r
 - :zap: [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin/tree/oadp-1.6): `a512175613de` → `b85b84a03536`
   - [`a4338d1693ae`](https://github.com/migtools/oadp-non-admin/commit/a4338d1693ae5fa83d0bc18d1a7fa413beed7f45) Remove inactive users from OWNERS
   - [`b85b84a03536`](https://github.com/migtools/oadp-non-admin/commit/b85b84a03536990ef3c91482f7df12b6444a10a3) Merge pull request #371 from redhat-chai-bot/remove-inactive-owners-oadp-1.6
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `cefcbc39372b` → `e6790c7ecb86`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `cefcbc39372b` → `6b551aecebfc`
   - [`7f8b0d7c56ee`](https://github.com/openshift/oadp-operator/commit/7f8b0d7c56ee38537157a0b79985e2db380fcdc2) fix(gcp): use errors.Is/As for GCS bucket not-found checks
   - [`d30031f450d1`](https://github.com/openshift/oadp-operator/commit/d30031f450d15936b27f61ee1846c4f22cc1f81c) Update e2e and kubevirt-dm design to use custom volume policy
   - [`368a16c5bdce`](https://github.com/openshift/oadp-operator/commit/368a16c5bdce1e42caa35a4bc68904c08d2b43f6) add readiness probes to CLI and VMDP
@@ -513,8 +521,12 @@ _Generated 2026-08-11 01:17 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`f230e1d72446`](https://github.com/openshift/oadp-operator/commit/f230e1d72446943df368f79e9676cb407fbe4cf7) Merge pull request #2328 from openshift-cherrypick-robot/cherry-pick-2313-to-oadp-1.6
   - [`81f6fb533e36`](https://github.com/openshift/oadp-operator/commit/81f6fb533e367be554fe157c3536a7ed1c798d73) Merge pull request #2359 from openshift-cherrypick-robot/cherry-pick-2349-to-oadp-1.6
   - [`828d9bdcc890`](https://github.com/openshift/oadp-operator/commit/828d9bdcc890f643e532b8c490bc79b33d123c44) Merge pull request #2356 from openshift-cherrypick-robot/cherry-pick-2353-to-oadp-1.6
+  - [`32d3dfb68062`](https://github.com/openshift/oadp-operator/commit/32d3dfb68062907832b3e4a3f010686811920743) add additive extraArgs for Velero server and node-agent (#2209)
+  - [`02b36427ecfc`](https://github.com/openshift/oadp-operator/commit/02b36427ecfcad71d2ab9200f5b4d85957eda354) address PR review: fix sensitive data logging, add key validation, document precedence
+  - [`8f3badb4ff18`](https://github.com/openshift/oadp-operator/commit/8f3badb4ff1800e74af71ea8530f51b5b9c3316b) Add CRD-level key validation for ExtraArgs (CodeRabbit)
   - [`561e02dc2601`](https://github.com/openshift/oadp-operator/commit/561e02dc2601690bb02a9f1951efab855caddad8) feat: add Azure Workload Identity support to kubevirt-datamover controller
   - [`e6790c7ecb86`](https://github.com/openshift/oadp-operator/commit/e6790c7ecb86eef4e0e056a3fb315d83a0bb1c16) Merge pull request #2369 from openshift-cherrypick-robot/cherry-pick-2362-to-oadp-1.6
+  - [`6b551aecebfc`](https://github.com/openshift/oadp-operator/commit/6b551aecebfc76eb24e42f4bce0c4af9c9c8a4b6) Merge pull request #2364 from openshift-cherrypick-robot/cherry-pick-2230-to-oadp-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `b7b4cdc9cc18` → `9bb8423aba58`
   - [`b198a352f167`](https://github.com/openshift/velero/commit/b198a352f1672f0aeac751f905e5a15759dbcb9b) Bump velero version to v1.18.2-rc.2-OADP in konflux.Dockerfile
   - [`6eaceb8ae162`](https://github.com/openshift/velero/commit/6eaceb8ae162be4386a8ac25d09cd3225ecc6930) Merge pull request #545 from PrasadJoshi12/oadp-1.6-velero-v1.18.2-rc.2
