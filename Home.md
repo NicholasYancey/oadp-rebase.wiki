@@ -8,7 +8,7 @@
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [kubevirt-datamover-controller #147](https://github.com/migtools/kubevirt-datamover-controller/pull/147) Wave 4 · **14 days ago**
+> Latest PR: [kubevirt-datamover-controller #147](https://github.com/migtools/kubevirt-datamover-controller/pull/147) Wave 4 · **15 days ago**
 
 - :construction: [Wave 1 — Independent Dependencies (3/4)](Rebase-Status-oadp-dev#construction-wave-1--independent-dependencies-34)
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-dev#construction-wave-2--velero-integration-01)
@@ -73,7 +73,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [velero #551](https://github.com/openshift/velero/pull/551) Wave 2 · **28 days ago**
+> Latest PR: [velero #551](https://github.com/openshift/velero/pull/551) Wave 2 · **29 days ago**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.6#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-07)
@@ -110,7 +110,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.5](Rebase-Status-oadp-1.5)
 
-1/13 repos ready (7%) | 12 error(s) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
+1/13 repos ready (7%) | 13 error(s) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
 
 :white_check_mark: Velero `v1.16.2` — all 10 repos aligned
 
@@ -134,7 +134,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.5*
-1/13 repos ready (7%) | 12 error(s) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
+1/13 repos ready (7%) | 13 error(s) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
 :white_check_mark: Velero v1.16.2 — all 10 repos aligned
 :shield: 1 open CVE fix PR(s)
   • openshift/oadp-operator #2295 — Fix CVE-2026-34986
