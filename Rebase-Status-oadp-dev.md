@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-dev
 
-_Generated 2026-08-12 17:54 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-08-12 18:55 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **4/19 repos ready (21%)** | 17 errors | 1 warnings
 
@@ -18,10 +18,10 @@ _Generated 2026-08-12 17:54 UTC_ | [Rebase Repository](https://github.com/oadp-r
 | [oadp-vmdp](https://github.com/migtools/oadp-vmdp/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [oadp-dev](https://github.com/migtools/kopia/tree/oadp-dev) | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vmdp-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vmdp-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/oadp-vmdp/tree/rebase-bot-oadp-dev) | [1.25.8](https://github.com/migtools/oadp-vmdp/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vmdp) | ✅ | ✅ | [2026-08-12](https://quay.io/repository/konveyor/oadp-vmdp-binaries?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vmdp/blob/oadp-dev/konflux.Dockerfile) |
 
 **filebrowser**
-- :chart_with_downwards_trend: `golang.org/x/image`: `v0.43.0` → `v0.44.0`
-- :chart_with_downwards_trend: `github.com/asticode/go-astisub`: `v0.41.0` → `v0.42.0`
 - :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.53.0` → `v0.54.0`
+- :chart_with_downwards_trend: `golang.org/x/image`: `v0.43.0` → `v0.44.0`
 - :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.40.0`
+- :chart_with_downwards_trend: `github.com/asticode/go-astisub`: `v0.41.0` → `v0.42.0`
 - :x: 4 direct deps downgraded vs upstream
 
 ## :construction: Wave 2 — Velero Integration (0/1)
@@ -1239,7 +1239,7 @@ _Generated 2026-08-12 17:54 UTC_ | [Rebase Repository](https://github.com/oadp-r
 | [oadp-non-admin](https://github.com/migtools/oadp-non-admin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/oadp-non-admin/tree/rebase-bot-oadp-dev) | [1.26.0](https://github.com/migtools/oadp-non-admin/blob/oadp-dev/go.mod) | ❌ | 0/2 | — | [2026-08-12](https://quay.io/repository/konveyor/oadp-non-admin?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-non-admin/blob/oadp-dev/konflux.Dockerfile) |
 | [openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/openshift-velero-plugin/tree/rebase-bot-oadp-dev) | [1.26.0](https://github.com/openshift/openshift-velero-plugin/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/openshift-velero-plugin) | 0/1 | — | [2026-08-12](https://quay.io/repository/konveyor/openshift-velero-plugin?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/openshift-velero-plugin/blob/oadp-dev/konflux.Dockerfile) |
 | [kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-controller-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-controller-oadp-dev) | [#147](https://github.com/migtools/kubevirt-datamover-controller/pull/147) | [✅](https://github.com/oadp-rebasebot/kubevirt-datamover-controller/tree/rebase-bot-oadp-dev) | [1.26.0](https://github.com/migtools/kubevirt-datamover-controller/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/kubevirt-datamover-controller) | 0/1 | — | [2026-08-12](https://quay.io/repository/konveyor/kubevirt-datamover-controller?tab=tags) | — |
-| [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-dev) | [1.26.0](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 0/1 | — | [2026-08-12](https://quay.io/repository/konveyor/oadp-vmfr-access?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-dev/konflux.Dockerfile) |
+| [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-dev) | [1.26.0](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 0/1 | — | [2026-08-12](https://quay.io/repository/konveyor/oadp-vm-file-restore?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-dev/konflux.Dockerfile) |
 
 **oadp-non-admin**
 - :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `5e9c79ae4b09` → `110aad0fbb45`
@@ -2839,7 +2839,7 @@ _Generated 2026-08-12 17:54 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`8961a5c645c9`](https://github.com/migtools/kopia/commit/8961a5c645c9978ebfcc47b7d363de697a59966c) Merge pull request #45 from redhat-chai-bot/remove-inactive-owners-kopia
 
 **kubevirt-datamover-plugin**
-- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-dev): `922d19d3b4ba` → `565eb55b24e5`
+- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-dev): `922d19d3b4ba` → `0c61a64b5a96`
   - [`4c636bcf5a8e`](https://github.com/migtools/kubevirt-datamover-controller/commit/4c636bcf5a8e11fbe1a7c0e3fbe3057628e4b322) Bump GitHub Actions to node24 runtime versions
   - [`91c05ffd25f4`](https://github.com/migtools/kubevirt-datamover-controller/commit/91c05ffd25f4199e47c29affd331da11f614bd7e) Bump golangci-lint to v2.12.2 to match CI and support go 1.26
   - [`aa84edf68fd0`](https://github.com/migtools/kubevirt-datamover-controller/commit/aa84edf68fd0f5238aecd5b217e7bb9a6833ec61) feat: implement downloader runtime for VM restore (issue #73 Phase 2)
@@ -2897,6 +2897,10 @@ _Generated 2026-08-12 17:54 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`5438d47ccb43`](https://github.com/migtools/kubevirt-datamover-controller/commit/5438d47ccb43d2ffd714657c0555829f3c663b67) test: strengthen TestInitWithNamedProfile to prove profile precedence
   - [`bb4dbfbf38ae`](https://github.com/migtools/kubevirt-datamover-controller/commit/bb4dbfbf38aecc07ae5e6eaacba309a45da9c52d) Merge pull request #180 from kaovilai/worktree-issue-179-bsl-profile
   - [`565eb55b24e5`](https://github.com/migtools/kubevirt-datamover-controller/commit/565eb55b24e50c80eaeb2f4ff5c4b50fca176f1f) Merge pull request #138 from migtools/dependabot/go_modules/github.com/google/cel-go-0.29.0
+  - [`772698fa04a4`](https://github.com/migtools/kubevirt-datamover-controller/commit/772698fa04a47624ceb838af46e8ec94ef07d844) feat: add staleness check for per-VM DataUpload serialization
+  - [`86f1c28d96dc`](https://github.com/migtools/kubevirt-datamover-controller/commit/86f1c28d96dcc37bb722a0e89e3044e30d081c26) fix: set checksum options on S3 client to match velero-plugin-for-aws
+  - [`55735d1ed7c0`](https://github.com/migtools/kubevirt-datamover-controller/commit/55735d1ed7c05bf71eca446844ad64f58c490a79) fix: resolve lint failures (gofmt, lll)
+  - [`0c61a64b5a96`](https://github.com/migtools/kubevirt-datamover-controller/commit/0c61a64b5a969db966ec4bc5e4e34736c72922fa) Merge pull request #172 from shubham-pampattiwar/fix/stale-du-threshold
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `e2178e7e7c29` → `2091b09b93bb`
   - [`302bfbaaac98`](https://github.com/openshift/velero/commit/302bfbaaac98fd889aefbabe0573946fe2b10b44) Add design for server default restore resource modifier
   - [`89dc9b06b26b`](https://github.com/openshift/velero/commit/89dc9b06b26b9bb62e703963c2d9177ddff98f4a) Add changelog for PR #9921
