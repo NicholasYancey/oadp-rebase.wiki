@@ -3,7 +3,7 @@
     "reset_at": "2026-08-06T13:55:15.983387373Z"
   },
   "oadp-1.4": {
-    "reset_at": "2026-08-13T15:55:45.999581339Z",
+    "reset_at": "2026-08-13T23:37:22.834912798Z",
     "history": [
       {
         "date": "2026-08-10",
@@ -11,6 +11,13 @@
         "triggered": 0,
         "opened": 3,
         "merged": 9
+      },
+      {
+        "date": "2026-08-13",
+        "score": "11/11 repos ready (100%)",
+        "triggered": 0,
+        "opened": 1,
+        "merged": 1
       }
     ]
   },
