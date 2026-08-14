@@ -8,7 +8,7 @@
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [oadp-vm-file-restore #98](https://github.com/migtools/oadp-vm-file-restore/pull/98) Wave 4 · **today**
+> Latest PR: [oadp-vm-file-restore #98](https://github.com/migtools/oadp-vm-file-restore/pull/98) Wave 4 · **1 day ago**
 
 - :construction: [Wave 1 — Independent Dependencies (3/4)](Rebase-Status-oadp-dev#construction-wave-1--independent-dependencies-34)
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-dev#construction-wave-2--velero-integration-01)
