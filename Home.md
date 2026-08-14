@@ -4,7 +4,7 @@
 
 ## [oadp-dev](Rebase-Status-oadp-dev)
 
-4/19 repos ready (21%) | 16 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 0 times, 4 opened prs, 1 merged prs
+4/19 repos ready (21%) | 16 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 0 times, 4 opened prs, 2 merged prs
 
 :white_check_mark: No open CVE fix PRs
 
@@ -28,14 +28,13 @@
 - [oadp-vm-file-restore #98](https://github.com/migtools/oadp-vm-file-restore/pull/98) — Wave 4 (2026-08-13)
 - [oadp-must-gather #81](https://github.com/openshift/oadp-must-gather/pull/81) — Wave 5 (2026-03-10)
 - [oadp-cli #234](https://github.com/migtools/oadp-cli/pull/234) — Wave 5 (2026-07-16)
-- [kubevirt-datamover-plugin #33](https://github.com/migtools/kubevirt-datamover-plugin/pull/33) — Wave 5 (2026-07-17)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-dev*
-4/19 repos ready (21%) | 16 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 0 times, 4 opened prs, 1 merged prs
+4/19 repos ready (21%) | 16 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 0 times, 4 opened prs, 2 merged prs
 :white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
@@ -66,8 +65,6 @@
     https://github.com/openshift/oadp-must-gather/pull/81
   • oadp-cli #234 — Wave 5 (2026-07-16)
     https://github.com/migtools/oadp-cli/pull/234
-  • kubevirt-datamover-plugin #33 — Wave 5 (2026-07-17)
-    https://github.com/migtools/kubevirt-datamover-plugin/pull/33
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-dev
 ```
