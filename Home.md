@@ -4,7 +4,7 @@
 
 ## [oadp-dev](Rebase-Status-oadp-dev)
 
-4/19 repos ready (21%) | 16 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 0 times, 4 opened prs, 0 merged prs
+4/19 repos ready (21%) | 16 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 0 times, 4 opened prs, 1 merged prs
 
 :white_check_mark: No open CVE fix PRs
 
@@ -19,7 +19,6 @@
 **Open rebase PRs:**
 
 - [hypershift-oadp-plugin #298](https://github.com/openshift/hypershift-oadp-plugin/pull/298) — Wave 3 (2026-07-21)
-- [oadp-operator #2114](https://github.com/openshift/oadp-operator/pull/2114) — Wave 3 (2026-03-10)
 - [velero-plugin-for-aws #157](https://github.com/openshift/velero-plugin-for-aws/pull/157) — Wave 3 (2026-07-28)
 - [velero-plugin-for-legacy-aws #68](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/68) — Wave 3 (2026-07-16)
 - [velero-plugin-for-gcp #163](https://github.com/openshift/velero-plugin-for-gcp/pull/163) — Wave 3 (2026-08-13)
@@ -36,7 +35,7 @@
 
 ```
 *OADP Rebase Status: oadp-dev*
-4/19 repos ready (21%) | 16 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 0 times, 4 opened prs, 0 merged prs
+4/19 repos ready (21%) | 16 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 0 times, 4 opened prs, 1 merged prs
 :white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
@@ -49,8 +48,6 @@
 :memo: Open rebase PRs:
   • hypershift-oadp-plugin #298 — Wave 3 (2026-07-21)
     https://github.com/openshift/hypershift-oadp-plugin/pull/298
-  • oadp-operator #2114 — Wave 3 (2026-03-10)
-    https://github.com/openshift/oadp-operator/pull/2114
   • velero-plugin-for-aws #157 — Wave 3 (2026-07-28)
     https://github.com/openshift/velero-plugin-for-aws/pull/157
   • velero-plugin-for-legacy-aws #68 — Wave 3 (2026-07-16)
