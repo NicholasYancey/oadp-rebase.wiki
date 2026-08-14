@@ -122,11 +122,11 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.5](Rebase-Status-oadp-1.5)
 
-1/13 repos ready (7%) | 12 error(s) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
+1/13 repos ready (7%) | 12 error(s) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 1 merged prs
 
 :white_check_mark: Velero `v1.16.2` — all 10 repos aligned
 
-:shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.5#shield-open-cve-fix-prs-1)
+:white_check_mark: No open CVE fix PRs
 
 > Latest PR: [oadp-operator #2355](https://github.com/openshift/oadp-operator/pull/2355) Wave 3 · **9 days ago**
 
@@ -146,11 +146,9 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.5*
-1/13 repos ready (7%) | 12 error(s) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
+1/13 repos ready (7%) | 12 error(s) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 1 merged prs
 :white_check_mark: Velero v1.16.2 — all 10 repos aligned
-:shield: 1 open CVE fix PR(s)
-  • openshift/oadp-operator #2295 — Fix CVE-2026-34986
-    https://github.com/openshift/oadp-operator/pull/2295
+:white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
   • Wave 2 — Velero Integration (0/1)
@@ -173,35 +171,21 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.4](Rebase-Status-oadp-1.4)
 
-10/11 repos ready (90%) | 1 error(s) | :mailbox_with_mail: bot triggered 0 times, 1 opened prs, 0 merged prs
+11/11 repos ready (100%) | :mailbox_with_mail: bot triggered 0 times, 1 opened prs, 1 merged prs
 
 :white_check_mark: Velero `v1.14.0` — all 9 repos aligned
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [oadp-must-gather #161](https://github.com/openshift/oadp-must-gather/pull/161) Wave 5 · **today**
-
-- :construction: [Wave 5 — Final Dependents (1/2)](Rebase-Status-oadp-1.4#construction-wave-5--final-dependents-12)
-
-**Open rebase PRs:**
-
-- [oadp-must-gather #161](https://github.com/openshift/oadp-must-gather/pull/161) — Wave 5 (2026-08-14)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.4*
-10/11 repos ready (90%) | 1 error(s) | :mailbox_with_mail: bot triggered 0 times, 1 opened prs, 0 merged prs
+11/11 repos ready (100%) | :mailbox_with_mail: bot triggered 0 times, 1 opened prs, 1 merged prs
 :white_check_mark: Velero v1.14.0 — all 9 repos aligned
 :white_check_mark: No open CVE fix PRs
-
-:construction: Waves needing attention:
-  • Wave 5 — Final Dependents (1/2)
-
-:memo: Open rebase PRs:
-  • oadp-must-gather #161 — Wave 5 (2026-08-14)
-    https://github.com/openshift/oadp-must-gather/pull/161
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.4
 ```
@@ -247,6 +231,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 | Date | Score | Triggered | Opened | Merged |
 |------|-------|-----------|--------|--------|
+| 2026-08-14 | 11/11 repos ready (100%) | 0 | 1 | 1 |
 | 2026-08-13 | 11/11 repos ready (100%) | 0 | 1 | 1 |
 | 2026-08-10 | 11/11 repos ready (100%) | 0 | 3 | 9 |
 
