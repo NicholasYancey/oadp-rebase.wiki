@@ -128,7 +128,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.5#shield-open-cve-fix-prs-1)
 
-> Latest PR: [oadp-operator #2355](https://github.com/openshift/oadp-operator/pull/2355) Wave 3 · **8 days ago**
+> Latest PR: [oadp-operator #2355](https://github.com/openshift/oadp-operator/pull/2355) Wave 3 · **9 days ago**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.5#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.5#construction-wave-3--plugins-and-operator-07)

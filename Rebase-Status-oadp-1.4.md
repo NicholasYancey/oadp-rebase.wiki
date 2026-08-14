@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.4
 
-_Generated 2026-08-14 01:26 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-08-14 04:03 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **10/11 repos ready (90%)** | 1 errors
 
@@ -68,9 +68,12 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
 | [oadp-cli](https://github.com/migtools/oadp-cli/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.4](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-cli-oadp-1-4)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-cli-oadp-1-4) | — | [✅](https://github.com/oadp-rebasebot/oadp-cli/tree/rebase-bot-oadp-1.4) | [1.25.0](https://github.com/migtools/oadp-cli/blob/oadp-1.4/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-cli) | 2/2 | — | [2026-08-14](https://quay.io/repository/konveyor/oadp-cli-binaries?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-cli/blob/oadp-1.4/konflux.Dockerfile) |
 
 **oadp-must-gather**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.4): `bc29ba50b2f9` → `45a8cb9998a7`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.4): `bc29ba50b2f9` → `9744818c8909`
+  - [`76e2439a190d`](https://github.com/openshift/oadp-operator/commit/76e2439a190d41dd3e938ed5805bf5115de1de85) fix: use MergeFrom patch for DPA status update to avoid conflicts
+  - [`b91f0749f7aa`](https://github.com/openshift/oadp-operator/commit/b91f0749f7aa0f9703297f85b4f9c76dd32750f4) fix: correct comment on why MergeFrom patch avoids status conflicts
   - [`fd0ff4adc347`](https://github.com/openshift/oadp-operator/commit/fd0ff4adc347650a29967003c70e51adaa80b538) fix: check errors.IsNotFound before failing DaemonSet delete in NodeAgent reconcile
   - [`45a8cb9998a7`](https://github.com/openshift/oadp-operator/commit/45a8cb9998a7a00112fae33c36e1b0e75db4fbfd) Merge pull request #2376 from kaovilai/fix-nodeagent-daemonset-notfound-1.4
+  - [`9744818c8909`](https://github.com/openshift/oadp-operator/commit/9744818c890912fcf269cea51ea4b0771e434405) Merge pull request #2358 from redhat-chai-bot/cherry-pick-2353-oadp-1.4
 
 ---
 
