@@ -8,7 +8,7 @@
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [oadp-vm-file-restore #98](https://github.com/migtools/oadp-vm-file-restore/pull/98) Wave 4 · **1 day ago**
+> Latest PR: [oadp-vm-file-restore #98](https://github.com/migtools/oadp-vm-file-restore/pull/98) Wave 4 · **3 days ago**
 
 - :construction: [Wave 1 — Independent Dependencies (3/4)](Rebase-Status-oadp-dev#construction-wave-1--independent-dependencies-34)
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-dev#construction-wave-2--velero-integration-01)
@@ -79,7 +79,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [velero #551](https://github.com/openshift/velero/pull/551) Wave 2 · **31 days ago**
+> Latest PR: [velero #551](https://github.com/openshift/velero/pull/551) Wave 2 · **33 days ago**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.6#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-07)
@@ -122,7 +122,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [oadp-operator #2355](https://github.com/openshift/oadp-operator/pull/2355) Wave 3 · **9 days ago**
+> Latest PR: [oadp-operator #2355](https://github.com/openshift/oadp-operator/pull/2355) Wave 3 · **11 days ago**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.5#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.5#construction-wave-3--plugins-and-operator-07)
