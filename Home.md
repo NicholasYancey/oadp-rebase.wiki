@@ -122,7 +122,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [oadp-operator #2355](https://github.com/openshift/oadp-operator/pull/2355) Wave 3 · **11 days ago**
+> Latest PR: [oadp-operator #2355](https://github.com/openshift/oadp-operator/pull/2355) Wave 3 · **12 days ago**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.5#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.5#construction-wave-3--plugins-and-operator-07)
