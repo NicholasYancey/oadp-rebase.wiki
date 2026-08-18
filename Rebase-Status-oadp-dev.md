@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-dev
 
-_Generated 2026-08-18 16:24 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-08-18 17:21 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **4/19 repos ready (21%)** | 17 errors | 1 warnings
 
@@ -20,8 +20,8 @@ _Generated 2026-08-18 16:24 UTC_ | [Rebase Repository](https://github.com/oadp-r
 **filebrowser**
 - :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.53.0` → `v0.54.0`
 - :chart_with_downwards_trend: `golang.org/x/image`: `v0.43.0` → `v0.44.0`
-- :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.40.0`
 - :chart_with_downwards_trend: `github.com/asticode/go-astisub`: `v0.41.0` → `v0.42.0`
+- :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.40.0`
 - :x: 4 direct deps downgraded vs upstream
 
 ## :construction: Wave 2 — Velero Integration (0/1)
@@ -4272,9 +4272,11 @@ _Generated 2026-08-18 16:24 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`8961a5c645c9`](https://github.com/migtools/kopia/commit/8961a5c645c9978ebfcc47b7d363de697a59966c) Merge pull request #45 from redhat-chai-bot/remove-inactive-owners-kopia
 
 **kubevirt-datamover-plugin**
-- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-dev): `d1bbb9d5d32f` → `630a96768a1a`
+- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-dev): `d1bbb9d5d32f` → `7be7383026c9`
   - [`4beb943fd890`](https://github.com/migtools/kubevirt-datamover-controller/commit/4beb943fd8908a4e69f0a337b54288599e7ddac8) fix: correct S3 checkpoint index when backup type mismatch detected
   - [`630a96768a1a`](https://github.com/migtools/kubevirt-datamover-controller/commit/630a96768a1a5c7da2a699de3e602500d073d458) Merge pull request #182 from kaovilai/worktree-issue88-checkpoint-index-fix
+  - [`9b8546543204`](https://github.com/migtools/kubevirt-datamover-controller/commit/9b8546543204a36859dd764631c55b5b8ac005b2) feat: Phase 4 - multi-disk isolation test + scratch PVC provisioning hardening
+  - [`7be7383026c9`](https://github.com/migtools/kubevirt-datamover-controller/commit/7be7383026c9b71b03400950105659af02412031) Merge pull request #186 from kaovilai/issue-73-phase4-multidisk-pvc-hardening
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `2091b09b93bb` → `9835db7cd88f`
   - [`6ea95548d69e`](https://github.com/openshift/velero/commit/6ea95548d69e41744467ed69c634ba7ba8f30ad5) Remove BackupLastSuccessfulTimestampCount, use Metrics() in test
   - [`bfeccba0a849`](https://github.com/openshift/velero/commit/bfeccba0a84958943aae709766c663f73950160d) Move metric reset inside List success block
