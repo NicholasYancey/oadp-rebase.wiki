@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-08-18 17:22 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-08-18 18:30 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **3/18 repos ready (16%)** | 15 errors
 
@@ -546,7 +546,7 @@ _Generated 2026-08-18 17:22 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba5857ce97e53e1d229ca4c79258281b) Merge pull request #558 from redhat-chai-bot/remove-inactive-owners-oadp-1.6
 
 **kubevirt-datamover-plugin**
-- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-1.6): `37185892c605` → `8cdebf7a56a8`
+- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-1.6): `37185892c605` → `0a4a58467f67`
   - [`61c7dd73350f`](https://github.com/migtools/kubevirt-datamover-controller/commit/61c7dd73350fba204c959acd75f76d0511174e1b) UPSTREAM: <drop>: Updating go modules
   - [`5aa68a3b0bae`](https://github.com/migtools/kubevirt-datamover-controller/commit/5aa68a3b0bae2341f6c340a7aee0de791cc191ed) Merge pull request #36 from oadp-rebasebot/rebase-bot-oadp-1.6
   - [`b6c57ed1ba22`](https://github.com/migtools/kubevirt-datamover-controller/commit/b6c57ed1ba22c12c983d883874e1113a06138d2b) first pass at konflux.dockerfile
@@ -744,6 +744,8 @@ _Generated 2026-08-18 17:22 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`9216a6ab34c0`](https://github.com/migtools/kubevirt-datamover-controller/commit/9216a6ab34c05b945c57d844482610a41d3924cd) Merge pull request #185 from openshift-cherrypick-robot/cherry-pick-124-to-oadp-1.6
   - [`51c09e9da5d4`](https://github.com/migtools/kubevirt-datamover-controller/commit/51c09e9da5d42405b74ed022331806d23c6ee588) fix: correct S3 checkpoint index when backup type mismatch detected
   - [`8cdebf7a56a8`](https://github.com/migtools/kubevirt-datamover-controller/commit/8cdebf7a56a8b13b1765647a20b73c7c8a6ef715) Merge pull request #188 from openshift-cherrypick-robot/cherry-pick-182-to-oadp-1.6
+  - [`d33d27787fc0`](https://github.com/migtools/kubevirt-datamover-controller/commit/d33d27787fc026b156c90a3a31a76b29bd557967) feat: Phase 4 - multi-disk isolation test + scratch PVC provisioning hardening
+  - [`0a4a58467f67`](https://github.com/migtools/kubevirt-datamover-controller/commit/0a4a58467f6743b745d8ff28de88b60ddfa0066f) Merge pull request #189 from openshift-cherrypick-robot/cherry-pick-186-to-oadp-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `b7b4cdc9cc18` → `9bb8423aba58`
   - [`b198a352f167`](https://github.com/openshift/velero/commit/b198a352f1672f0aeac751f905e5a15759dbcb9b) Bump velero version to v1.18.2-rc.2-OADP in konflux.Dockerfile
   - [`6eaceb8ae162`](https://github.com/openshift/velero/commit/6eaceb8ae162be4386a8ac25d09cd3225ecc6930) Merge pull request #545 from PrasadJoshi12/oadp-1.6-velero-v1.18.2-rc.2
