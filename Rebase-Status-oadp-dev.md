@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-dev
 
-_Generated 2026-08-20 17:23 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-08-20 18:31 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **4/19 repos ready (21%)** | 17 errors | 1 warnings
 
@@ -19,9 +19,9 @@ _Generated 2026-08-20 17:23 UTC_ | [Rebase Repository](https://github.com/oadp-r
 
 **filebrowser**
 - :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.53.0` → `v0.54.0`
-- :chart_with_downwards_trend: `golang.org/x/image`: `v0.43.0` → `v0.44.0`
-- :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.40.0`
 - :chart_with_downwards_trend: `github.com/asticode/go-astisub`: `v0.41.0` → `v0.42.0`
+- :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.40.0`
+- :chart_with_downwards_trend: `golang.org/x/image`: `v0.43.0` → `v0.44.0`
 - :x: 4 direct deps downgraded vs upstream
 
 ## :construction: Wave 2 — Velero Integration (0/1)
@@ -1774,7 +1774,7 @@ _Generated 2026-08-20 17:23 UTC_ | [Rebase Repository](https://github.com/oadp-r
 | [oadp-non-admin](https://github.com/migtools/oadp-non-admin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-dev) | [#374](https://github.com/migtools/oadp-non-admin/pull/374) | [✅](https://github.com/oadp-rebasebot/oadp-non-admin/tree/rebase-bot-oadp-dev) | [1.26.0](https://github.com/migtools/oadp-non-admin/blob/oadp-dev/go.mod) | ❌ | 0/2 | — | [2026-08-20](https://quay.io/repository/konveyor/oadp-non-admin?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-non-admin/blob/oadp-dev/konflux.Dockerfile) |
 | [openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-dev) | [#463](https://github.com/openshift/openshift-velero-plugin/pull/463) | [✅](https://github.com/oadp-rebasebot/openshift-velero-plugin/tree/rebase-bot-oadp-dev) | [1.26.0](https://github.com/openshift/openshift-velero-plugin/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/openshift-velero-plugin) | 0/1 | — | [2026-08-20](https://quay.io/repository/konveyor/openshift-velero-plugin?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/openshift-velero-plugin/blob/oadp-dev/konflux.Dockerfile) |
 | [kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-controller-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-controller-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/kubevirt-datamover-controller/tree/rebase-bot-oadp-dev) | [1.26.0](https://github.com/migtools/kubevirt-datamover-controller/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/kubevirt-datamover-controller) | 0/1 | — | [2026-08-20](https://quay.io/repository/konveyor/kubevirt-datamover-controller?tab=tags) | [rhel_9_golang_1.26](https://github.com/migtools/kubevirt-datamover-controller/blob/oadp-dev/konflux.Dockerfile) |
-| [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-dev) | [#98](https://github.com/migtools/oadp-vm-file-restore/pull/98) | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-dev) | [1.26.0](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 0/1 | — | [2026-08-20](https://quay.io/repository/konveyor/oadp-vmfr-access?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-dev/konflux.Dockerfile) |
+| [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-dev) | [1.26.0](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 0/1 | — | [2026-08-20](https://quay.io/repository/konveyor/oadp-vmfr-access-sshd?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-dev/konflux.Dockerfile) |
 
 **oadp-non-admin**
 - :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `5e9c79ae4b09` → `77319d2c3f12`
@@ -2629,7 +2629,10 @@ _Generated 2026-08-20 17:23 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`9835db7cd88f`](https://github.com/openshift/velero/commit/9835db7cd88f1edee71881250111e6742fcc5c4e) Merge pull request #562 from oadp-rebasebot/rebase-bot-oadp-dev
 
 **oadp-vm-file-restore**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `37c17dda0586` → `9835db7cd88f`
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `2091b09b93bb` → `9835db7cd88f`
+  - [`6ea95548d69e`](https://github.com/openshift/velero/commit/6ea95548d69e41744467ed69c634ba7ba8f30ad5) Remove BackupLastSuccessfulTimestampCount, use Metrics() in test
+  - [`bfeccba0a849`](https://github.com/openshift/velero/commit/bfeccba0a84958943aae709766c663f73950160d) Move metric reset inside List success block
+  - [`b9d9dcfc3855`](https://github.com/openshift/velero/commit/b9d9dcfc385583d98fec0f7c1722344168c25327) Add integration test for updateTotalBackupMetric resync
   - [`4ea38216f5d1`](https://github.com/openshift/velero/commit/4ea38216f5d1e09a400c30e3e5977ba0dfb76346) Address review feedback: use DeleteLabelValues, extract resync method
   - [`911cc9eb9e8e`](https://github.com/openshift/velero/commit/911cc9eb9e8ed5aadbb7a85c6acfd8ca2ff38bd9) Fix gofmt alignment in backupReconciler struct
   - [`0f01b534c314`](https://github.com/openshift/velero/commit/0f01b534c314dbdd2378df5dfff93c7e3888f8d2) Remove unused collectGaugeCount, assert surviving label values
@@ -2695,8 +2698,6 @@ _Generated 2026-08-20 17:23 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`950e4adc73fe`](https://github.com/openshift/velero/commit/950e4adc73fe9a8ee67457466069ffb33245c4a8) Merge branch 'main' into fix/hook-exec-timeout-and-leak
   - [`f0797c91048d`](https://github.com/openshift/velero/commit/f0797c91048d6d8c149fe407e6d7a9b53b55a461) Use "" as parentSnapshot for DU when BackupType is incremental.
   - [`70478f437748`](https://github.com/openshift/velero/commit/70478f43774891d01895b3f5da9a644fb4f991e2) Merge pull request #10126 from blackpiglet/jxun/parent_snapshot
-  - [`ce59fad96230`](https://github.com/openshift/velero/commit/ce59fad96230d371447a843c8b4c6d25e6bca6eb) Remove inactive users from OWNERS
-  - [`dad0b5522325`](https://github.com/openshift/velero/commit/dad0b5522325b92c2104fee305dd5c5f5d8cc612) Merge pull request #557 from redhat-chai-bot/remove-inactive-owners
   - [`c9f784ef66d0`](https://github.com/openshift/velero/commit/c9f784ef66d0401ae6d27040bf97cf1e8024abc6) Bump actions/checkout from 6 to 7
   - [`2685a5dd1d01`](https://github.com/openshift/velero/commit/2685a5dd1d01975898d5537954ecab542f43e6f2) Bump docker/setup-buildx-action from 3 to 4
   - [`8ec4b2249686`](https://github.com/openshift/velero/commit/8ec4b224968693eba686cffb305781a802051f34) fix: return errors correctly in block restore validation and BatchForget
@@ -2752,7 +2753,6 @@ _Generated 2026-08-20 17:23 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`cf6202be46bb`](https://github.com/openshift/velero/commit/cf6202be46bb57424844e6ddc37868f0204f424f) docs: document ownership loss on mount-constant filesystems (#10044) (#10147)
   - [`ca72c2e7e2cc`](https://github.com/openshift/velero/commit/ca72c2e7e2cc448fb071d2df756fd44f0295ce4e) Fix missing `gcFailureBSLUnavailable` label during garbage collection (#10154)
   - [`02bff1e77116`](https://github.com/openshift/velero/commit/02bff1e771169d30d3a4e29755027e9951366b02) Merge pull request #10141 from chlins/fix/pin-e2e-third-party-sources
-  - [`2091b09b93bb`](https://github.com/openshift/velero/commit/2091b09b93bb2a4b058cc2c57646fb3c6b106fe3) Merge pull request #517 from sseago/vss-oadp-dev
   - [`f73888abbd28`](https://github.com/openshift/velero/commit/f73888abbd28f9733d3be8b15fabd9fb3f2e13dc) Add snapshotClass parameter to volume policy snapshot action (#10070)
   - [`3c49bbec7525`](https://github.com/openshift/velero/commit/3c49bbec752556e295f7f3f48573ea9c21564717) Add dynamic resource autocompletion to Velero CLI
   - [`80440f5d5a26`](https://github.com/openshift/velero/commit/80440f5d5a26009ce22a1c0cb1b1193024a16060) Apply suggestions from code review

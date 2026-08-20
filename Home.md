@@ -4,11 +4,11 @@
 
 ## [oadp-dev](Rebase-Status-oadp-dev)
 
-4/19 repos ready (21%) | 17 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 0 times, 4 opened prs, 3 merged prs
+4/19 repos ready (21%) | 17 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 0 times, 4 opened prs, 4 merged prs
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [oadp-vm-file-restore #98](https://github.com/migtools/oadp-vm-file-restore/pull/98) Wave 4 · **6 days ago**
+> Latest PR: [openshift-velero-plugin #463](https://github.com/openshift/openshift-velero-plugin/pull/463) Wave 4 · **6 days ago**
 
 - :construction: [Wave 1 — Independent Dependencies (3/4)](Rebase-Status-oadp-dev#construction-wave-1--independent-dependencies-34)
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-dev#construction-wave-2--velero-integration-01)
@@ -24,7 +24,6 @@
 - [velero-plugin-for-gcp #163](https://github.com/openshift/velero-plugin-for-gcp/pull/163) — Wave 3 (2026-08-13)
 - [oadp-non-admin #374](https://github.com/migtools/oadp-non-admin/pull/374) — Wave 4 (2026-08-13)
 - [openshift-velero-plugin #463](https://github.com/openshift/openshift-velero-plugin/pull/463) — Wave 4 (2026-08-13)
-- [oadp-vm-file-restore #98](https://github.com/migtools/oadp-vm-file-restore/pull/98) — Wave 4 (2026-08-13)
 - [oadp-must-gather #81](https://github.com/openshift/oadp-must-gather/pull/81) — Wave 5 (2026-03-10)
 - [oadp-cli #234](https://github.com/migtools/oadp-cli/pull/234) — Wave 5 (2026-07-16)
 
@@ -33,7 +32,7 @@
 
 ```
 *OADP Rebase Status: oadp-dev*
-4/19 repos ready (21%) | 17 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 0 times, 4 opened prs, 3 merged prs
+4/19 repos ready (21%) | 17 error(s) | 1 warning(s) | :mailbox_with_mail: bot triggered 0 times, 4 opened prs, 4 merged prs
 :white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
@@ -56,8 +55,6 @@
     https://github.com/migtools/oadp-non-admin/pull/374
   • openshift-velero-plugin #463 — Wave 4 (2026-08-13)
     https://github.com/openshift/openshift-velero-plugin/pull/463
-  • oadp-vm-file-restore #98 — Wave 4 (2026-08-13)
-    https://github.com/migtools/oadp-vm-file-restore/pull/98
   • oadp-must-gather #81 — Wave 5 (2026-03-10)
     https://github.com/openshift/oadp-must-gather/pull/81
   • oadp-cli #234 — Wave 5 (2026-07-16)
