@@ -141,7 +141,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :white_check_mark: Velero `v1.16.2` — all 10 repos aligned
 
-:white_check_mark: No open CVE fix PRs
+:shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.5#shield-open-cve-fix-prs-1)
 
 > Latest PR: [openshift-velero-plugin #464](https://github.com/openshift/openshift-velero-plugin/pull/464) Wave 4 · **3 days ago**
 
@@ -168,7 +168,9 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 *OADP Rebase Status: oadp-1.5*
 3/13 repos ready (23%) | 10 error(s) | :mailbox_with_mail: bot triggered 0 times, 8 opened prs, 4 merged prs
 :white_check_mark: Velero v1.16.2 — all 10 repos aligned
-:white_check_mark: No open CVE fix PRs
+:shield: 1 open CVE fix PR(s)
+  • openshift/restic #64 — fix multiple CVE's
+    https://github.com/openshift/restic/pull/64
 
 :construction: Waves needing attention:
   • Wave 2 — Velero Integration (0/1)
