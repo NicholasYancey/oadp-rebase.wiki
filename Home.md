@@ -64,7 +64,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [kubevirt-datamover-plugin #49](https://github.com/migtools/kubevirt-datamover-plugin/pull/49) Wave 5 · **2 days ago**
+> Latest PR: [kubevirt-datamover-plugin #49](https://github.com/migtools/kubevirt-datamover-plugin/pull/49) Wave 5 · **3 days ago**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.6#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (1/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-17)

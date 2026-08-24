@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.5
 
-_Generated 2026-08-24 16:30 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-08-24 17:26 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **3/13 repos ready (23%)** | 10 errors
 
@@ -407,6 +407,9 @@ All 10 repos pinned at or after `v1.16.2` (`a60808256d36`)
   - [`afb201fb788d`](https://github.com/openshift/velero/commit/afb201fb788d994214183f0bd06d2a4db4ac3c48) Merge pull request #555 from sseago/oadp-1.5-tempdir
   - [`8460055b1b9f`](https://github.com/openshift/velero/commit/8460055b1b9f4336b9fa0a75d611578ec8303a60) Remove inactive users from OWNERS
   - [`7c457d695c37`](https://github.com/openshift/velero/commit/7c457d695c372a8e33c9741fdefbeb31921aa292) Merge pull request #561 from redhat-chai-bot/remove-inactive-owners-oadp-1.5
+- :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.5): `34ec6f2369c0` → `6eb5e211e771`
+  - [`b48b643cb6c9`](https://github.com/openshift/restic/commit/b48b643cb6c981765f514942281c52e594586a22) fix multiple CVE's
+  - [`6eb5e211e771`](https://github.com/openshift/restic/commit/6eb5e211e771112f43d389dd757bd4418b217eeb) Merge pull request #64 from weshayutin/oadp15cve
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.5): `84facc5965e3` → `6a146e0425c7`
   - [`1936bbada264`](https://github.com/migtools/kopia/commit/1936bbada2646896a8203b1a048016ad0df6c83e) fix cve's for 1.5.8
   - [`0b8e2ce6467d`](https://github.com/migtools/kopia/commit/0b8e2ce6467d41fbb48cb7510769038f5d7523bf) screw ur checks
@@ -425,9 +428,6 @@ All 10 repos pinned at or after `v1.16.2` (`a60808256d36`)
   - [`afb201fb788d`](https://github.com/openshift/velero/commit/afb201fb788d994214183f0bd06d2a4db4ac3c48) Merge pull request #555 from sseago/oadp-1.5-tempdir
   - [`8460055b1b9f`](https://github.com/openshift/velero/commit/8460055b1b9f4336b9fa0a75d611578ec8303a60) Remove inactive users from OWNERS
   - [`7c457d695c37`](https://github.com/openshift/velero/commit/7c457d695c372a8e33c9741fdefbeb31921aa292) Merge pull request #561 from redhat-chai-bot/remove-inactive-owners-oadp-1.5
-- :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.5): `34ec6f2369c0` → `6eb5e211e771`
-  - [`b48b643cb6c9`](https://github.com/openshift/restic/commit/b48b643cb6c981765f514942281c52e594586a22) fix multiple CVE's
-  - [`6eb5e211e771`](https://github.com/openshift/restic/commit/6eb5e211e771112f43d389dd757bd4418b217eeb) Merge pull request #64 from weshayutin/oadp15cve
 
 **oadp-cli**
 - :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.5): `6138d9b5f589` → `de8c590f5f98`
