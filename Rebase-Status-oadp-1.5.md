@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.5
 
-_Generated 2026-08-24 22:21 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-08-24 23:18 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **3/13 repos ready (23%)** | 10 errors
 
@@ -407,6 +407,16 @@ All 10 repos pinned at or after `v1.16.2` (`a60808256d36`)
   - [`afb201fb788d`](https://github.com/openshift/velero/commit/afb201fb788d994214183f0bd06d2a4db4ac3c48) Merge pull request #555 from sseago/oadp-1.5-tempdir
   - [`8460055b1b9f`](https://github.com/openshift/velero/commit/8460055b1b9f4336b9fa0a75d611578ec8303a60) Remove inactive users from OWNERS
   - [`7c457d695c37`](https://github.com/openshift/velero/commit/7c457d695c372a8e33c9741fdefbeb31921aa292) Merge pull request #561 from redhat-chai-bot/remove-inactive-owners-oadp-1.5
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `d673230b813e` → `7c457d695c37`
+  - [`8afc61b4cf35`](https://github.com/openshift/velero/commit/8afc61b4cf352f141d27291c23190684062bf26e) UPSTREAM: <drop>: Updating go modules
+  - [`d5e66c7ed438`](https://github.com/openshift/velero/commit/d5e66c7ed438af4914a5c21bc681e19a41ce4309) UPSTREAM: <drop>: update restic @ 34ec6f236 (branch oadp-1.5)
+  - [`04e8f00c613a`](https://github.com/openshift/velero/commit/04e8f00c613a79a3e808f90bfdfb8589c3d6ef1f) Merge pull request #541 from oadp-rebasebot/rebase-bot-oadp-1.5
+  - [`98482fdb5175`](https://github.com/openshift/velero/commit/98482fdb5175b176377819233254239a51aa6e0f) Fix CVE-2026-34986
+  - [`c9cfd6421c45`](https://github.com/openshift/velero/commit/c9cfd6421c452aefd3c69d8171db0fc4382a964b) Merge pull request #544 from oadp-rebasebot/cve-fix/oadp-1.5/20260713-1
+  - [`8acbc327962b`](https://github.com/openshift/velero/commit/8acbc327962baae335466b1bb8396e1b87b21df9) Updated kopia dep to pull in tempdir fix
+  - [`afb201fb788d`](https://github.com/openshift/velero/commit/afb201fb788d994214183f0bd06d2a4db4ac3c48) Merge pull request #555 from sseago/oadp-1.5-tempdir
+  - [`8460055b1b9f`](https://github.com/openshift/velero/commit/8460055b1b9f4336b9fa0a75d611578ec8303a60) Remove inactive users from OWNERS
+  - [`7c457d695c37`](https://github.com/openshift/velero/commit/7c457d695c372a8e33c9741fdefbeb31921aa292) Merge pull request #561 from redhat-chai-bot/remove-inactive-owners-oadp-1.5
 - :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.5): `34ec6f2369c0` → `6eb5e211e771`
   - [`b48b643cb6c9`](https://github.com/openshift/restic/commit/b48b643cb6c981765f514942281c52e594586a22) fix multiple CVE's
   - [`6eb5e211e771`](https://github.com/openshift/restic/commit/6eb5e211e771112f43d389dd757bd4418b217eeb) Merge pull request #64 from weshayutin/oadp15cve
@@ -418,16 +428,6 @@ All 10 repos pinned at or after `v1.16.2` (`a60808256d36`)
   - [`37718798c4a1`](https://github.com/migtools/kopia/commit/37718798c4a1ba4d2e7c8a37f558e4ceae0e3f6b) Merge pull request #44 from sseago/tmpdir-1.5
   - [`20b9b159e9bf`](https://github.com/migtools/kopia/commit/20b9b159e9bfaa514c84d77cbe581b5639d404ae) Remove inactive users from OWNERS
   - [`6a146e0425c7`](https://github.com/migtools/kopia/commit/6a146e0425c7a571470069bda21f692c82fa5959) Merge pull request #46 from redhat-chai-bot/remove-inactive-owners-oadp-1.5
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `d673230b813e` → `7c457d695c37`
-  - [`8afc61b4cf35`](https://github.com/openshift/velero/commit/8afc61b4cf352f141d27291c23190684062bf26e) UPSTREAM: <drop>: Updating go modules
-  - [`d5e66c7ed438`](https://github.com/openshift/velero/commit/d5e66c7ed438af4914a5c21bc681e19a41ce4309) UPSTREAM: <drop>: update restic @ 34ec6f236 (branch oadp-1.5)
-  - [`04e8f00c613a`](https://github.com/openshift/velero/commit/04e8f00c613a79a3e808f90bfdfb8589c3d6ef1f) Merge pull request #541 from oadp-rebasebot/rebase-bot-oadp-1.5
-  - [`98482fdb5175`](https://github.com/openshift/velero/commit/98482fdb5175b176377819233254239a51aa6e0f) Fix CVE-2026-34986
-  - [`c9cfd6421c45`](https://github.com/openshift/velero/commit/c9cfd6421c452aefd3c69d8171db0fc4382a964b) Merge pull request #544 from oadp-rebasebot/cve-fix/oadp-1.5/20260713-1
-  - [`8acbc327962b`](https://github.com/openshift/velero/commit/8acbc327962baae335466b1bb8396e1b87b21df9) Updated kopia dep to pull in tempdir fix
-  - [`afb201fb788d`](https://github.com/openshift/velero/commit/afb201fb788d994214183f0bd06d2a4db4ac3c48) Merge pull request #555 from sseago/oadp-1.5-tempdir
-  - [`8460055b1b9f`](https://github.com/openshift/velero/commit/8460055b1b9f4336b9fa0a75d611578ec8303a60) Remove inactive users from OWNERS
-  - [`7c457d695c37`](https://github.com/openshift/velero/commit/7c457d695c372a8e33c9741fdefbeb31921aa292) Merge pull request #561 from redhat-chai-bot/remove-inactive-owners-oadp-1.5
 
 **oadp-cli**
 - :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.5): `6138d9b5f589` → `de8c590f5f98`
