@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-dev
 
-_Generated 2026-08-24 21:23 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-08-24 22:20 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **4/19 repos ready (21%)** | 17 errors | 1 warnings
 
@@ -18,8 +18,8 @@ _Generated 2026-08-24 21:23 UTC_ | [Rebase Repository](https://github.com/oadp-r
 | [oadp-vmdp](https://github.com/migtools/oadp-vmdp/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [oadp-dev](https://github.com/migtools/kopia/tree/oadp-dev) | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vmdp-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vmdp-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/oadp-vmdp/tree/rebase-bot-oadp-dev) | [1.25.8](https://github.com/migtools/oadp-vmdp/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vmdp) | ✅ | ✅ | [2026-08-24](https://quay.io/repository/konveyor/oadp-vmdp-binaries?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vmdp/blob/oadp-dev/konflux.Dockerfile) |
 
 **filebrowser**
-- :chart_with_downwards_trend: `golang.org/x/image`: `v0.43.0` → `v0.44.0`
 - :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.53.0` → `v0.54.0`
+- :chart_with_downwards_trend: `golang.org/x/image`: `v0.43.0` → `v0.44.0`
 - :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.40.0`
 - :chart_with_downwards_trend: `github.com/asticode/go-astisub`: `v0.41.0` → `v0.42.0`
 - :x: 4 direct deps downgraded vs upstream
@@ -4326,7 +4326,7 @@ _Generated 2026-08-24 21:23 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`8961a5c645c9`](https://github.com/migtools/kopia/commit/8961a5c645c9978ebfcc47b7d363de697a59966c) Merge pull request #45 from redhat-chai-bot/remove-inactive-owners-kopia
 
 **kubevirt-datamover-plugin**
-- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-dev): `d1bbb9d5d32f` → `1cf3fa233555`
+- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-dev): `d1bbb9d5d32f` → `e460a5a26e50`
   - [`1d37459b6203`](https://github.com/migtools/kubevirt-datamover-controller/commit/1d37459b620341292dc9f54546475e406f4af297) first pass at konflux.dockerfile
   - [`4beb943fd890`](https://github.com/migtools/kubevirt-datamover-controller/commit/4beb943fd8908a4e69f0a337b54288599e7ddac8) fix: correct S3 checkpoint index when backup type mismatch detected
   - [`c0a3ff23cd66`](https://github.com/migtools/kubevirt-datamover-controller/commit/c0a3ff23cd66d234099f8c8dea978bb218a4f5ff) UPSTREAM: <drop>: Updating go modules
@@ -4339,6 +4339,8 @@ _Generated 2026-08-24 21:23 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`fc25a027b910`](https://github.com/migtools/kubevirt-datamover-controller/commit/fc25a027b910e62a91626470439630bf2e5cb2f7) Update Go builder image to version 1.26
   - [`3cbba4608e40`](https://github.com/migtools/kubevirt-datamover-controller/commit/3cbba4608e409f1fd91a215090153eb040e0a528) Merge pull request #40 from openshift-cherrypick-robot/cherry-pick-37-to-oadp-dev
   - [`1cf3fa233555`](https://github.com/migtools/kubevirt-datamover-controller/commit/1cf3fa233555d03e2b8d2b2db6e311d574978ce2) Merge pull request #147 from oadp-rebasebot/rebase-bot-oadp-dev
+  - [`267907292914`](https://github.com/migtools/kubevirt-datamover-controller/commit/267907292914696bb60ef844cbc8af3178a117e0) test: pin that a same-restore-name incomplete sibling still blocks the VM flip
+  - [`e460a5a26e50`](https://github.com/migtools/kubevirt-datamover-controller/commit/e460a5a26e502e508d9efb9537c37d2453e73024) Merge pull request #200 from kaovilai/test-restore-sibling-same-restore-name-blocks
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `2091b09b93bb` → `9835db7cd88f`
   - [`6ea95548d69e`](https://github.com/openshift/velero/commit/6ea95548d69e41744467ed69c634ba7ba8f30ad5) Remove BackupLastSuccessfulTimestampCount, use Metrics() in test
   - [`bfeccba0a849`](https://github.com/openshift/velero/commit/bfeccba0a84958943aae709766c663f73950160d) Move metric reset inside List success block
