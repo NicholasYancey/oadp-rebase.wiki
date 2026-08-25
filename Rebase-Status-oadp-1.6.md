@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-08-25 21:22 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-08-25 22:21 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **9/18 repos ready (50%)** | 9 errors
 
@@ -402,11 +402,14 @@ _Generated 2026-08-25 21:22 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`6322b058336b`](https://github.com/openshift/oadp-operator/commit/6322b058336b66d7b9948229617b1630fe6c28d7) Merge pull request #2409 from kaovilai/issue-2407-claude-ai-helpers-migration-1.6
 
 **kubevirt-datamover-plugin**
-- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-1.6): `7af7b5bbf269` → `cddaecb15486`
+- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-1.6): `7af7b5bbf269` → `a1a1d3e3a6c4`
+  - [`3e6da257d7da`](https://github.com/migtools/kubevirt-datamover-controller/commit/3e6da257d7daa0c87edc42c775ec8e209305c8f7) fix: work PVC must be ReadWriteOnce, not the target's AccessModes
+  - [`2568352099be`](https://github.com/migtools/kubevirt-datamover-controller/commit/2568352099be72a25e4b212f85c2d3f79ea5265a) test: pin ensureWorkPVC forcing ReadWriteOnce regardless of target AccessModes
   - [`cdcbb668c879`](https://github.com/migtools/kubevirt-datamover-controller/commit/cdcbb668c87977377471cd4015bc5f6d76592ba2) test: pin that a same-restore-name incomplete sibling still blocks the VM flip
   - [`3fd10b9a5802`](https://github.com/migtools/kubevirt-datamover-controller/commit/3fd10b9a5802881a9fbbef7d38bfa4c7d926515d) fix: honor matchLabels selector on restore target PVC instead of failing
   - [`252c5673bdb2`](https://github.com/migtools/kubevirt-datamover-controller/commit/252c5673bdb2c69dd12157ed43b92940d238a3ea) Merge pull request #203 from openshift-cherrypick-robot/cherry-pick-200-to-oadp-1.6
   - [`cddaecb15486`](https://github.com/migtools/kubevirt-datamover-controller/commit/cddaecb1548675f8289f7097a77a45b7329bc8bf) Merge pull request #204 from openshift-cherrypick-robot/cherry-pick-199-to-oadp-1.6
+  - [`a1a1d3e3a6c4`](https://github.com/migtools/kubevirt-datamover-controller/commit/a1a1d3e3a6c4b22f2cac03d86baff3621aaffd56) Merge pull request #202 from openshift-cherrypick-robot/cherry-pick-197-to-oadp-1.6
 
 ---
 
