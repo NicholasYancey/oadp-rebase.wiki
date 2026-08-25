@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.5
 
-_Generated 2026-08-25 00:58 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-08-25 02:19 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **3/13 repos ready (23%)** | 10 errors
 
@@ -13,9 +13,9 @@ All 10 repos pinned at or after `v1.16.2` (`a60808256d36`)
 | [migtools/oadp-cli](https://github.com/migtools/oadp-cli) | [`7c457d695c37`](https://github.com/openshift/velero/commit/7c457d695c37) | :white_check_mark: |
 | [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin) | [`04e8f00c613a`](https://github.com/openshift/velero/commit/04e8f00c613a) | :white_check_mark: |
 | [openshift/hypershift-oadp-plugin](https://github.com/openshift/hypershift-oadp-plugin) | [`afb201fb788d`](https://github.com/openshift/velero/commit/afb201fb788d) | :white_check_mark: |
-| [openshift/oadp-must-gather](https://github.com/openshift/oadp-must-gather) | [`d673230b813e`](https://github.com/openshift/velero/commit/d673230b813e) | :white_check_mark: |
+| [openshift/oadp-must-gather](https://github.com/openshift/oadp-must-gather) | [`7c457d695c37`](https://github.com/openshift/velero/commit/7c457d695c37) | :white_check_mark: |
 | [openshift/oadp-operator](https://github.com/openshift/oadp-operator) | [`7c457d695c37`](https://github.com/openshift/velero/commit/7c457d695c37) | :white_check_mark: |
-| [openshift/openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin) | [`d673230b813e`](https://github.com/openshift/velero/commit/d673230b813e) | :white_check_mark: |
+| [openshift/openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin) | [`7c457d695c37`](https://github.com/openshift/velero/commit/7c457d695c37) | :white_check_mark: |
 | [openshift/velero-plugin-for-aws](https://github.com/openshift/velero-plugin-for-aws) | [`7c457d695c37`](https://github.com/openshift/velero/commit/7c457d695c37) | :white_check_mark: |
 | [openshift/velero-plugin-for-gcp](https://github.com/openshift/velero-plugin-for-gcp) | [`d673230b813e`](https://github.com/openshift/velero/commit/d673230b813e) | :white_check_mark: |
 | [openshift/velero-plugin-for-legacy-aws](https://github.com/openshift/velero-plugin-for-legacy-aws) | [`d673230b813e`](https://github.com/openshift/velero/commit/d673230b813e) | :white_check_mark: |
@@ -107,7 +107,7 @@ All 10 repos pinned at or after `v1.16.2` (`a60808256d36`)
 | Component | Upstream | Rebase CI | PR | Rebase | Go | CI | Deps | Drift | Quay | Konflux |
 | --- | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | [oadp-non-admin](https://github.com/migtools/oadp-non-admin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.5](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-1-5)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-1-5) | [#355](https://github.com/migtools/oadp-non-admin/pull/355) | [✅](https://github.com/oadp-rebasebot/oadp-non-admin/tree/rebase-bot-oadp-1.5) | [1.25.0 (tc 1.25.8)](https://github.com/migtools/oadp-non-admin/blob/oadp-1.5/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-non-admin) | 0/2 | — | [2026-08-25](https://quay.io/repository/konveyor/oadp-non-admin?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-non-admin/blob/oadp-1.5/konflux.Dockerfile) |
-| [openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.5](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-5)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-5) | [#464](https://github.com/openshift/openshift-velero-plugin/pull/464) | [✅](https://github.com/oadp-rebasebot/openshift-velero-plugin/tree/rebase-bot-oadp-1.5) | [1.25.0](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.5/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/openshift-velero-plugin) | 0/2 | — | [2026-08-25](https://quay.io/repository/konveyor/openshift-velero-plugin?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.5/konflux.Dockerfile) |
+| [openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.5](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-5)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-5) | — | [✅](https://github.com/oadp-rebasebot/openshift-velero-plugin/tree/rebase-bot-oadp-1.5) | [1.25.0](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.5/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/openshift-velero-plugin) | 1/2 | — | [2026-08-25](https://quay.io/repository/konveyor/openshift-velero-plugin?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.5/konflux.Dockerfile) |
 
 **oadp-non-admin**
 - :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.5): `d5a424bd6488` → `de8c590f5f98`
@@ -337,94 +337,20 @@ All 10 repos pinned at or after `v1.16.2` (`a60808256d36`)
   - [`980b912ca86d`](https://github.com/openshift/oadp-operator/commit/980b912ca86d21fd7cf7fc4e87904b42078a414e) UPSTREAM: <drop>: Updating go modules
   - [`4be7d5970a4d`](https://github.com/openshift/oadp-operator/commit/4be7d5970a4d76f3c4f33e28ef3a7294d8779212) Merge pull request #2355 from oadp-rebasebot/rebase-bot-oadp-1.5
   - [`de8c590f5f98`](https://github.com/openshift/oadp-operator/commit/de8c590f5f983926597e101cfffadbb949aad93d) Merge pull request #2375 from kaovilai/fix-nodeagent-daemonset-notfound-1.5
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `d673230b813e` → `7c457d695c37`
-  - [`8afc61b4cf35`](https://github.com/openshift/velero/commit/8afc61b4cf352f141d27291c23190684062bf26e) UPSTREAM: <drop>: Updating go modules
-  - [`d5e66c7ed438`](https://github.com/openshift/velero/commit/d5e66c7ed438af4914a5c21bc681e19a41ce4309) UPSTREAM: <drop>: update restic @ 34ec6f236 (branch oadp-1.5)
-  - [`04e8f00c613a`](https://github.com/openshift/velero/commit/04e8f00c613a79a3e808f90bfdfb8589c3d6ef1f) Merge pull request #541 from oadp-rebasebot/rebase-bot-oadp-1.5
-  - [`98482fdb5175`](https://github.com/openshift/velero/commit/98482fdb5175b176377819233254239a51aa6e0f) Fix CVE-2026-34986
-  - [`c9cfd6421c45`](https://github.com/openshift/velero/commit/c9cfd6421c452aefd3c69d8171db0fc4382a964b) Merge pull request #544 from oadp-rebasebot/cve-fix/oadp-1.5/20260713-1
-  - [`8acbc327962b`](https://github.com/openshift/velero/commit/8acbc327962baae335466b1bb8396e1b87b21df9) Updated kopia dep to pull in tempdir fix
-  - [`afb201fb788d`](https://github.com/openshift/velero/commit/afb201fb788d994214183f0bd06d2a4db4ac3c48) Merge pull request #555 from sseago/oadp-1.5-tempdir
-  - [`8460055b1b9f`](https://github.com/openshift/velero/commit/8460055b1b9f4336b9fa0a75d611578ec8303a60) Remove inactive users from OWNERS
-  - [`7c457d695c37`](https://github.com/openshift/velero/commit/7c457d695c372a8e33c9741fdefbeb31921aa292) Merge pull request #561 from redhat-chai-bot/remove-inactive-owners-oadp-1.5
 
 ## :construction: Wave 5 — Final Dependents (0/2)
 
 | Component | Upstream | Rebase CI | PR | Rebase | Go | CI | Deps | Drift | Quay | Konflux |
 | --- | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [oadp-must-gather](https://github.com/openshift/oadp-must-gather/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.5](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-oadp-must-gather-oadp-1-5)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-oadp-must-gather-oadp-1-5) | [#162](https://github.com/openshift/oadp-must-gather/pull/162) | [✅](https://github.com/oadp-rebasebot/oadp-must-gather/tree/rebase-bot-oadp-1.5) | [1.25.0](https://github.com/openshift/oadp-must-gather/blob/oadp-1.5/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/oadp-must-gather) | 0/6 | — | [2026-08-25](https://quay.io/repository/konveyor/oadp-must-gather?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/oadp-must-gather/blob/oadp-1.5/konflux.Dockerfile) |
+| [oadp-must-gather](https://github.com/openshift/oadp-must-gather/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.5](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-oadp-must-gather-oadp-1-5)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-oadp-must-gather-oadp-1-5) | — | [✅](https://github.com/oadp-rebasebot/oadp-must-gather/tree/rebase-bot-oadp-1.5) | [1.25.0](https://github.com/openshift/oadp-must-gather/blob/oadp-1.5/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/oadp-must-gather) | 4/6 | — | [2026-08-25](https://quay.io/repository/konveyor/oadp-must-gather?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/oadp-must-gather/blob/oadp-1.5/konflux.Dockerfile) |
 | [oadp-cli](https://github.com/migtools/oadp-cli/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.5](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-cli-oadp-1-5)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-cli-oadp-1-5) | — | [✅](https://github.com/oadp-rebasebot/oadp-cli/tree/rebase-bot-oadp-1.5) | [1.25.0](https://github.com/migtools/oadp-cli/blob/oadp-1.5/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-cli) | 3/4 | — | [2026-08-25](https://quay.io/repository/konveyor/oadp-cli-binaries?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-cli/blob/oadp-1.5/konflux.Dockerfile) |
 
 **oadp-must-gather**
-- :zap: [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin/tree/oadp-1.5): `aad3132759e1` → `dccbd51f6a00`
-  - [`6c71b05dc9e2`](https://github.com/migtools/oadp-non-admin/commit/6c71b05dc9e2b4e5efc401b7694ef10f413c6923) [oadp-1.5] Fix VolumeGroupSnapshotLabelKey test panic in TestValidateBackupSpecEnforcedFields
-  - [`a06296ddf94f`](https://github.com/migtools/oadp-non-admin/commit/a06296ddf94fb329db5482a5c0618b6e967d5016) [oadp-1.5] Align velero dependency with oadp-operator oadp-1.5
-  - [`073d737b4b14`](https://github.com/migtools/oadp-non-admin/commit/073d737b4b1426d3765f652a77c1f260e4b967dd) Fix golang-check CI failure from Go toolchain version mismatch
-  - [`40f877bfb277`](https://github.com/migtools/oadp-non-admin/commit/40f877bfb2770b439f2a08a87612b2181910139c) Update setup-envtest to fix GCS 401 Unauthorized error
-  - [`8c755c0d078c`](https://github.com/migtools/oadp-non-admin/commit/8c755c0d078c2d02d6dba3572cabb9ffd63718ee) Update velero replace directive to match oadp-operator oadp-1.5
-  - [`107e645e8f2b`](https://github.com/migtools/oadp-non-admin/commit/107e645e8f2b8bd9ec91fc0ea5e8c35ab3094a1b) Remove restricted IncludedClusterScopedResources from wildcard exclusion test
-  - [`8146c6f00857`](https://github.com/migtools/oadp-non-admin/commit/8146c6f008574d883a5a74eac2711859fe3c4562) Merge pull request #359 from Joeavaikath/fix-vgs-label-key-test
-  - [`efcc6b3b02fe`](https://github.com/migtools/oadp-non-admin/commit/efcc6b3b02fe2504ebd283cb2a98369560ca4044) Remove inactive users from OWNERS
-  - [`dccbd51f6a00`](https://github.com/migtools/oadp-non-admin/commit/dccbd51f6a00e0763c81a2137a9b096f739cf08c) Merge pull request #370 from redhat-chai-bot/remove-inactive-owners-oadp-1.5
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.5): `8b31db9e5f3f` → `de8c590f5f98`
-  - [`f0e0b45e0bd6`](https://github.com/openshift/oadp-operator/commit/f0e0b45e0bd684d882e7ae4e9b1b50a3db729ad1) Fix CVE-2026-34986
-  - [`66579d63076d`](https://github.com/openshift/oadp-operator/commit/66579d63076dfe0a0a96230267eda25bc2af4952) UPSTREAM: <drop>: Updating go modules
-  - [`02c34c5b9b5e`](https://github.com/openshift/oadp-operator/commit/02c34c5b9b5e60ad1739168a328b0631c00e06ce) Merge pull request #2301 from oadp-rebasebot/rebase-bot-oadp-1.5
-  - [`2d949793c167`](https://github.com/openshift/oadp-operator/commit/2d949793c16791da360fd5a13773d3323c24a671) add readiness probes to CLI download server
-  - [`09cf1b765f08`](https://github.com/openshift/oadp-operator/commit/09cf1b765f0861c7ea032131f895fe0392596f04) Added service accounts for CLI download server
-  - [`1112f45e2dbd`](https://github.com/openshift/oadp-operator/commit/1112f45e2dbd353c6fcf6b5e896cc8eb7c3ae884) Potential fix for pull request finding
-  - [`b79512097838`](https://github.com/openshift/oadp-operator/commit/b79512097838767f921f9a11bd5d774caa4c319a) pin CLI server fallback image to oadp-1.5 tag
-  - [`641634153bc3`](https://github.com/openshift/oadp-operator/commit/641634153bc3e55028a74196b7e47acf74d90164) Merge pull request #2309 from NicholasYancey/backport-probes-sa-1.5
-  - [`179fac9be8ea`](https://github.com/openshift/oadp-operator/commit/179fac9be8ea2c1e81cc70454f8609a6d2650dfd) reconciling the ServiceAccount
-  - [`527bcea7e93e`](https://github.com/openshift/oadp-operator/commit/527bcea7e93e060f8e01eac7c8a697ba960d15a6) Merge pull request #2321 from NicholasYancey/backport-service-account-reconcile-1.5
-  - [`c2110c0a570e`](https://github.com/openshift/oadp-operator/commit/c2110c0a570e2725fbf7c096f5d66919a8b86d53) added service probe
-  - [`a9247ea8a7e0`](https://github.com/openshift/oadp-operator/commit/a9247ea8a7e0e8b44c4ffa31486ead586e8ba863) Merge pull request #2324 from NicholasYancey/add-startup-probe-1.5-only
-  - [`a1f9b91c2893`](https://github.com/openshift/oadp-operator/commit/a1f9b91c2893f0b6a1c1b7b783f83d0c49bab853) Add e2e test for ImageStream backup with stale cross-namespace tag reference
-  - [`e7c6c28e9c3c`](https://github.com/openshift/oadp-operator/commit/e7c6c28e9c3c361827ca4c74408d33256077f60c) UPSTREAM: <drop>: Updating go modules
-  - [`7aea11616f11`](https://github.com/openshift/oadp-operator/commit/7aea11616f11303f71869db5bda7579a8d9f00e8) Remove inactive users from OWNERS
-  - [`72c9bde133db`](https://github.com/openshift/oadp-operator/commit/72c9bde133dbf93d0f9cbdaa7438a6675428d77e) Merge pull request #2330 from oadp-rebasebot/rebase-bot-oadp-1.5
-  - [`17e49cdb5cce`](https://github.com/openshift/oadp-operator/commit/17e49cdb5ccebb7972150fc39f9f848343b667fa) Merge pull request #2341 from redhat-chai-bot/remove-inactive-owners-oadp-1.5
-  - [`6c2d0725c858`](https://github.com/openshift/oadp-operator/commit/6c2d0725c858ab8a1b48feaa9d3c409316d4a4ec) Merge pull request #2329 from openshift-cherrypick-robot/cherry-pick-2313-to-oadp-1.5
-  - [`b203a3bbcee9`](https://github.com/openshift/oadp-operator/commit/b203a3bbcee9da7af279d5f31e237945e2f192a0) fix: use MergeFrom patch for DPA status update to avoid conflicts
-  - [`67c6be5520b8`](https://github.com/openshift/oadp-operator/commit/67c6be5520b8574b653c579e55972a5ece7d54bd) fix: correct comment on why MergeFrom patch avoids status conflicts
-  - [`9085aa3b2267`](https://github.com/openshift/oadp-operator/commit/9085aa3b2267c8429c21e6e77aace991b15ef9f6) add additive extraArgs for Velero server and node-agent (#2209)
-  - [`a054e6215c07`](https://github.com/openshift/oadp-operator/commit/a054e6215c07e2c39338d81970ffeb69a562fb24) address PR review: fix sensitive data logging, add key validation, document precedence
-  - [`f10cc3555728`](https://github.com/openshift/oadp-operator/commit/f10cc35557286f93f27b715b1207607cab362a04) Add CRD-level key validation for ExtraArgs (CodeRabbit)
-  - [`9f1d11fecb39`](https://github.com/openshift/oadp-operator/commit/9f1d11fecb39c2cf2a88d78e1a11b2b8e1bb6b78) Merge pull request #2363 from openshift-cherrypick-robot/cherry-pick-2230-to-oadp-1.5
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.5): `6138d9b5f589` → `de8c590f5f98`
   - [`2ac837317f77`](https://github.com/openshift/oadp-operator/commit/2ac837317f777b9d31cfde293c74c86322b13a8a) fix: check errors.IsNotFound before failing DaemonSet delete in NodeAgent reconcile
-  - [`b6e2a35fedb1`](https://github.com/openshift/oadp-operator/commit/b6e2a35fedb1203c5de5be53721a45f072028741) Merge pull request #2357 from redhat-chai-bot/cherry-pick-2353-oadp-1.5
-  - [`6138d9b5f589`](https://github.com/openshift/oadp-operator/commit/6138d9b5f589060dda6c08fa2ebcb682bc4f6837) Merge pull request #2295 from oadp-rebasebot/cve-fix/oadp-1.5/20260713-1
   - [`980b912ca86d`](https://github.com/openshift/oadp-operator/commit/980b912ca86d21fd7cf7fc4e87904b42078a414e) UPSTREAM: <drop>: Updating go modules
   - [`4be7d5970a4d`](https://github.com/openshift/oadp-operator/commit/4be7d5970a4d76f3c4f33e28ef3a7294d8779212) Merge pull request #2355 from oadp-rebasebot/rebase-bot-oadp-1.5
   - [`de8c590f5f98`](https://github.com/openshift/oadp-operator/commit/de8c590f5f983926597e101cfffadbb949aad93d) Merge pull request #2375 from kaovilai/fix-nodeagent-daemonset-notfound-1.5
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `d673230b813e` → `7c457d695c37`
-  - [`8afc61b4cf35`](https://github.com/openshift/velero/commit/8afc61b4cf352f141d27291c23190684062bf26e) UPSTREAM: <drop>: Updating go modules
-  - [`d5e66c7ed438`](https://github.com/openshift/velero/commit/d5e66c7ed438af4914a5c21bc681e19a41ce4309) UPSTREAM: <drop>: update restic @ 34ec6f236 (branch oadp-1.5)
-  - [`04e8f00c613a`](https://github.com/openshift/velero/commit/04e8f00c613a79a3e808f90bfdfb8589c3d6ef1f) Merge pull request #541 from oadp-rebasebot/rebase-bot-oadp-1.5
-  - [`98482fdb5175`](https://github.com/openshift/velero/commit/98482fdb5175b176377819233254239a51aa6e0f) Fix CVE-2026-34986
-  - [`c9cfd6421c45`](https://github.com/openshift/velero/commit/c9cfd6421c452aefd3c69d8171db0fc4382a964b) Merge pull request #544 from oadp-rebasebot/cve-fix/oadp-1.5/20260713-1
-  - [`8acbc327962b`](https://github.com/openshift/velero/commit/8acbc327962baae335466b1bb8396e1b87b21df9) Updated kopia dep to pull in tempdir fix
-  - [`afb201fb788d`](https://github.com/openshift/velero/commit/afb201fb788d994214183f0bd06d2a4db4ac3c48) Merge pull request #555 from sseago/oadp-1.5-tempdir
-  - [`8460055b1b9f`](https://github.com/openshift/velero/commit/8460055b1b9f4336b9fa0a75d611578ec8303a60) Remove inactive users from OWNERS
-  - [`7c457d695c37`](https://github.com/openshift/velero/commit/7c457d695c372a8e33c9741fdefbeb31921aa292) Merge pull request #561 from redhat-chai-bot/remove-inactive-owners-oadp-1.5
-- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.5): `84facc5965e3` → `6a146e0425c7`
-  - [`1936bbada264`](https://github.com/migtools/kopia/commit/1936bbada2646896a8203b1a048016ad0df6c83e) fix cve's for 1.5.8
-  - [`0b8e2ce6467d`](https://github.com/migtools/kopia/commit/0b8e2ce6467d41fbb48cb7510769038f5d7523bf) screw ur checks
-  - [`a89770bdd70e`](https://github.com/migtools/kopia/commit/a89770bdd70e4b8070a54b7f9ebd56e6fc313990) Merge pull request #25 from migtools/oadp158cve
-  - [`2cea3fc27241`](https://github.com/migtools/kopia/commit/2cea3fc2724170eb808b4292c5e6c3b4f757c901) fix(general): `tempfile.Create` on Linux (x64/arm64) (#4504)
-  - [`37718798c4a1`](https://github.com/migtools/kopia/commit/37718798c4a1ba4d2e7c8a37f558e4ceae0e3f6b) Merge pull request #44 from sseago/tmpdir-1.5
-  - [`20b9b159e9bf`](https://github.com/migtools/kopia/commit/20b9b159e9bfaa514c84d77cbe581b5639d404ae) Remove inactive users from OWNERS
-  - [`6a146e0425c7`](https://github.com/migtools/kopia/commit/6a146e0425c7a571470069bda21f692c82fa5959) Merge pull request #46 from redhat-chai-bot/remove-inactive-owners-oadp-1.5
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.5): `d673230b813e` → `7c457d695c37`
-  - [`8afc61b4cf35`](https://github.com/openshift/velero/commit/8afc61b4cf352f141d27291c23190684062bf26e) UPSTREAM: <drop>: Updating go modules
-  - [`d5e66c7ed438`](https://github.com/openshift/velero/commit/d5e66c7ed438af4914a5c21bc681e19a41ce4309) UPSTREAM: <drop>: update restic @ 34ec6f236 (branch oadp-1.5)
-  - [`04e8f00c613a`](https://github.com/openshift/velero/commit/04e8f00c613a79a3e808f90bfdfb8589c3d6ef1f) Merge pull request #541 from oadp-rebasebot/rebase-bot-oadp-1.5
-  - [`98482fdb5175`](https://github.com/openshift/velero/commit/98482fdb5175b176377819233254239a51aa6e0f) Fix CVE-2026-34986
-  - [`c9cfd6421c45`](https://github.com/openshift/velero/commit/c9cfd6421c452aefd3c69d8171db0fc4382a964b) Merge pull request #544 from oadp-rebasebot/cve-fix/oadp-1.5/20260713-1
-  - [`8acbc327962b`](https://github.com/openshift/velero/commit/8acbc327962baae335466b1bb8396e1b87b21df9) Updated kopia dep to pull in tempdir fix
-  - [`afb201fb788d`](https://github.com/openshift/velero/commit/afb201fb788d994214183f0bd06d2a4db4ac3c48) Merge pull request #555 from sseago/oadp-1.5-tempdir
-  - [`8460055b1b9f`](https://github.com/openshift/velero/commit/8460055b1b9f4336b9fa0a75d611578ec8303a60) Remove inactive users from OWNERS
-  - [`7c457d695c37`](https://github.com/openshift/velero/commit/7c457d695c372a8e33c9741fdefbeb31921aa292) Merge pull request #561 from redhat-chai-bot/remove-inactive-owners-oadp-1.5
 - :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-1.5): `34ec6f2369c0` → `6eb5e211e771`
   - [`b48b643cb6c9`](https://github.com/openshift/restic/commit/b48b643cb6c981765f514942281c52e594586a22) fix multiple CVE's
   - [`6eb5e211e771`](https://github.com/openshift/restic/commit/6eb5e211e771112f43d389dd757bd4418b217eeb) Merge pull request #64 from weshayutin/oadp15cve
