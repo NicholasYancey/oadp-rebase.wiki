@@ -1,8 +1,8 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-08-25 02:18 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-08-25 03:43 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
-**7/18 repos ready (38%)** | 11 errors
+**9/18 repos ready (50%)** | 9 errors
 
 ### :construction: Velero Tag Alignment
 
@@ -11,15 +11,15 @@ _Generated 2026-08-25 02:18 UTC_ | [Rebase Repository](https://github.com/oadp-r
 | Repo | Pinned Commit | Status |
 | --- | --- | :---: |
 | [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller) | [`e2178e7e7c29`](https://github.com/openshift/velero/commit/e2178e7e7c29) | :x: |
-| [migtools/kubevirt-datamover-plugin](https://github.com/migtools/kubevirt-datamover-plugin) | [`b7b4cdc9cc18`](https://github.com/openshift/velero/commit/b7b4cdc9cc18) | :white_check_mark: |
+| [migtools/kubevirt-datamover-plugin](https://github.com/migtools/kubevirt-datamover-plugin) | [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba58) | :white_check_mark: |
 | [migtools/kubevirt-velero-plugin](https://github.com/migtools/kubevirt-velero-plugin) | [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba58) | :white_check_mark: |
 | [migtools/oadp-cli](https://github.com/migtools/oadp-cli) | [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba58) | :white_check_mark: |
-| [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin) | [`b7b4cdc9cc18`](https://github.com/openshift/velero/commit/b7b4cdc9cc18) | :white_check_mark: |
+| [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin) | [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba58) | :white_check_mark: |
 | [migtools/oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore) | [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba58) | :white_check_mark: |
 | [openshift/hypershift-oadp-plugin](https://github.com/openshift/hypershift-oadp-plugin) | [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba58) | :white_check_mark: |
 | [openshift/oadp-must-gather](https://github.com/openshift/oadp-must-gather) | [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba58) | :white_check_mark: |
 | [openshift/oadp-operator](https://github.com/openshift/oadp-operator) | [`b7b4cdc9cc18`](https://github.com/openshift/velero/commit/b7b4cdc9cc18) | :white_check_mark: |
-| [openshift/openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin) | [`b7b4cdc9cc18`](https://github.com/openshift/velero/commit/b7b4cdc9cc18) | :white_check_mark: |
+| [openshift/openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin) | [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba58) | :white_check_mark: |
 | [openshift/velero-plugin-for-aws](https://github.com/openshift/velero-plugin-for-aws) | [`b7b4cdc9cc18`](https://github.com/openshift/velero/commit/b7b4cdc9cc18) | :white_check_mark: |
 | [openshift/velero-plugin-for-gcp](https://github.com/openshift/velero-plugin-for-gcp) | [`b7b4cdc9cc18`](https://github.com/openshift/velero/commit/b7b4cdc9cc18) | :white_check_mark: |
 | [openshift/velero-plugin-for-legacy-aws](https://github.com/openshift/velero-plugin-for-legacy-aws) | [`b7b4cdc9cc18`](https://github.com/openshift/velero/commit/b7b4cdc9cc18) | :white_check_mark: |
@@ -89,110 +89,21 @@ _Generated 2026-08-25 02:18 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`03fc5aa51e53`](https://github.com/openshift/velero/commit/03fc5aa51e53e830df6b93b70ad8192a9b89e1da) Remove inactive users from OWNERS
   - [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba5857ce97e53e1d229ca4c79258281b) Merge pull request #558 from redhat-chai-bot/remove-inactive-owners-oadp-1.6
 
-## :construction: Wave 4 — Downstream Controllers (1/4)
+## :construction: Wave 4 — Downstream Controllers (2/4)
 
 | Component | Upstream | Rebase CI | PR | Rebase | Go | CI | Deps | Drift | Quay | Konflux |
 | --- | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [oadp-non-admin](https://github.com/migtools/oadp-non-admin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-1-6) | [#375](https://github.com/migtools/oadp-non-admin/pull/375) | [✅](https://github.com/oadp-rebasebot/oadp-non-admin/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/migtools/oadp-non-admin/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-non-admin) | 0/2 | — | [2026-08-25](https://quay.io/repository/konveyor/oadp-non-admin?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-non-admin/blob/oadp-1.6/konflux.Dockerfile) |
-| [openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-6) | [#465](https://github.com/openshift/openshift-velero-plugin/pull/465) | [✅](https://github.com/oadp-rebasebot/openshift-velero-plugin/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/openshift-velero-plugin) | 0/1 | — | [2026-08-25](https://quay.io/repository/konveyor/openshift-velero-plugin?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.6/konflux.Dockerfile) |
+| [oadp-non-admin](https://github.com/migtools/oadp-non-admin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/oadp-non-admin/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/migtools/oadp-non-admin/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-non-admin) | 1/2 | — | [2026-08-25](https://quay.io/repository/konveyor/oadp-non-admin?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-non-admin/blob/oadp-1.6/konflux.Dockerfile) |
+| [openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/openshift-velero-plugin/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/openshift-velero-plugin) | 1/1 | — | [2026-08-25](https://quay.io/repository/konveyor/openshift-velero-plugin?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.6/konflux.Dockerfile) |
 | [kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-controller-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-controller-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/kubevirt-datamover-controller/tree/rebase-bot-oadp-1.6) | [1.26.0](https://github.com/migtools/kubevirt-datamover-controller/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/kubevirt-datamover-controller) | 0/1 | — | [2026-08-25](https://quay.io/repository/konveyor/kubevirt-datamover-controller?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/kubevirt-datamover-controller/blob/oadp-1.6/konflux.Dockerfile) |
-| [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 1/1 | — | [2026-08-25](https://quay.io/repository/konveyor/oadp-vmfr-access?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/konflux.Dockerfile) |
+| [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 1/1 | — | [2026-08-25](https://quay.io/repository/konveyor/oadp-vm-file-restore?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/konflux.Dockerfile) |
 
 **oadp-non-admin**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `cefcbc39372b` → `16f3955743b1`
-  - [`4fed427d8e29`](https://github.com/openshift/oadp-operator/commit/4fed427d8e29fcf8d7ecae793fc858641c83b8be) OADP-7943: Fix DPA annotation changes not triggering reconciliation
-  - [`7f8b0d7c56ee`](https://github.com/openshift/oadp-operator/commit/7f8b0d7c56ee38537157a0b79985e2db380fcdc2) fix(gcp): use errors.Is/As for GCS bucket not-found checks
-  - [`d30031f450d1`](https://github.com/openshift/oadp-operator/commit/d30031f450d15936b27f61ee1846c4f22cc1f81c) Update e2e and kubevirt-dm design to use custom volume policy
-  - [`368a16c5bdce`](https://github.com/openshift/oadp-operator/commit/368a16c5bdce1e42caa35a4bc68904c08d2b43f6) add readiness probes to CLI and VMDP
-  - [`e4c7155f5fef`](https://github.com/openshift/oadp-operator/commit/e4c7155f5fef9dfd80804228b0565771dd1159be) Add pods/log RBAC for kubevirt datamover controller
-  - [`7957ae93b1bc`](https://github.com/openshift/oadp-operator/commit/7957ae93b1bceb4cd27172923e5c8d3759f3c78c) Merge pull request #2307 from openshift-cherrypick-robot/cherry-pick-2306-to-oadp-1.6
-  - [`ca1b83e8a788`](https://github.com/openshift/oadp-operator/commit/ca1b83e8a7886d9837935dd2d1b03d42916c01a5) Merge pull request #2308 from openshift-cherrypick-robot/cherry-pick-2297-to-oadp-1.6
-  - [`38eeab7c38d2`](https://github.com/openshift/oadp-operator/commit/38eeab7c38d24bc6ce4169ea1cee6d72f933f653) Merge pull request #2256 from openshift-cherrypick-robot/cherry-pick-2233-to-oadp-1.6
-  - [`f4211ec5ffea`](https://github.com/openshift/oadp-operator/commit/f4211ec5ffea0eba46c7a918aa7936b9e6e3b918) added service account to dev branch
-  - [`667173a91807`](https://github.com/openshift/oadp-operator/commit/667173a91807fc0b7f63f817a74e1a7f86d41b85) AutomountServiceAccountToken independently of ServiceAccountName
-  - [`21ca652b3ae5`](https://github.com/openshift/oadp-operator/commit/21ca652b3ae576f326aff9b3a3a9cfb71d664d99) Reconciled the ServiceAccount object
-  - [`4c768e7b5e8e`](https://github.com/openshift/oadp-operator/commit/4c768e7b5e8ed09f137a0a9d87c7cf8360bb73d5) CodeRabbit feedback implemented
-  - [`44ea2ee1bcc9`](https://github.com/openshift/oadp-operator/commit/44ea2ee1bcc94c6c6618b6ec0e81460c2a80b813) Merge pull request #2320 from openshift-cherrypick-robot/cherry-pick-2318-to-oadp-1.6
-  - [`b44e22d41cbf`](https://github.com/openshift/oadp-operator/commit/b44e22d41cbf5e5ab1b555980ea851f73883c921) Add startup probe to CLI and VMDP download servers
-  - [`da882c3fb37c`](https://github.com/openshift/oadp-operator/commit/da882c3fb37c21cd89de4ecf9e5ee08bd9c3477c) Fix import shadowing lint error in CLI download controller tests
-  - [`e2587845ec4b`](https://github.com/openshift/oadp-operator/commit/e2587845ec4b1754a3d213d0a964fcdc5e7fc563) Merge pull request #2327 from NicholasYancey/add-startup-probe-1.6
-  - [`b20f052a4c79`](https://github.com/openshift/oadp-operator/commit/b20f052a4c796721e4c435ea3ba94de6629ad838) Add e2e test for ImageStream backup with stale cross-namespace tag reference
-  - [`36d387321447`](https://github.com/openshift/oadp-operator/commit/36d387321447f1d703448748b1fd22813e9dfaaf) Merge pull request #2258 from openshift-cherrypick-robot/cherry-pick-2254-to-oadp-1.6
-  - [`f309cf668117`](https://github.com/openshift/oadp-operator/commit/f309cf66811739b209b7e9915237759f12a763ec) Remove inactive users from OWNERS
-  - [`fec1b2143c4b`](https://github.com/openshift/oadp-operator/commit/fec1b2143c4b9f44d390c7056ca4cfe6842f7258) Merge pull request #2342 from redhat-chai-bot/remove-inactive-owners-oadp-1.6
-  - [`645fbc598da9`](https://github.com/openshift/oadp-operator/commit/645fbc598da937c672d27a9bce2a0e73d06c7ffc) Add datadownloads RBAC to kubevirt-datamover ClusterRole
-  - [`76d29d4a5a9d`](https://github.com/openshift/oadp-operator/commit/76d29d4a5a9d4664f01f13303432119c5eee2470) fix: use MergeFrom patch for DPA status update to avoid conflicts
-  - [`c18c5cee8dc8`](https://github.com/openshift/oadp-operator/commit/c18c5cee8dc82eb1135a19a0e5257a8bd9011b40) fix: correct comment on why MergeFrom patch avoids status conflicts
-  - [`8d303c25bf0f`](https://github.com/openshift/oadp-operator/commit/8d303c25bf0f0788ae2bdf0dab4a24a70faefb12) Merge pull request #2354 from openshift-cherrypick-robot/cherry-pick-2352-to-oadp-1.6
-  - [`9fd5f0ad0e00`](https://github.com/openshift/oadp-operator/commit/9fd5f0ad0e00b1d3319506cab93ba5e40a9aeb74) feat: use velero SA and add bound-sa-token volume for KDM controller
-  - [`f230e1d72446`](https://github.com/openshift/oadp-operator/commit/f230e1d72446943df368f79e9676cb407fbe4cf7) Merge pull request #2328 from openshift-cherrypick-robot/cherry-pick-2313-to-oadp-1.6
-  - [`81f6fb533e36`](https://github.com/openshift/oadp-operator/commit/81f6fb533e367be554fe157c3536a7ed1c798d73) Merge pull request #2359 from openshift-cherrypick-robot/cherry-pick-2349-to-oadp-1.6
-  - [`828d9bdcc890`](https://github.com/openshift/oadp-operator/commit/828d9bdcc890f643e532b8c490bc79b33d123c44) Merge pull request #2356 from openshift-cherrypick-robot/cherry-pick-2353-to-oadp-1.6
-  - [`32d3dfb68062`](https://github.com/openshift/oadp-operator/commit/32d3dfb68062907832b3e4a3f010686811920743) add additive extraArgs for Velero server and node-agent (#2209)
-  - [`02b36427ecfc`](https://github.com/openshift/oadp-operator/commit/02b36427ecfcad71d2ab9200f5b4d85957eda354) address PR review: fix sensitive data logging, add key validation, document precedence
-  - [`8f3badb4ff18`](https://github.com/openshift/oadp-operator/commit/8f3badb4ff1800e74af71ea8530f51b5b9c3316b) Add CRD-level key validation for ExtraArgs (CodeRabbit)
-  - [`561e02dc2601`](https://github.com/openshift/oadp-operator/commit/561e02dc2601690bb02a9f1951efab855caddad8) feat: add Azure Workload Identity support to kubevirt-datamover controller
-  - [`e6790c7ecb86`](https://github.com/openshift/oadp-operator/commit/e6790c7ecb86eef4e0e056a3fb315d83a0bb1c16) Merge pull request #2369 from openshift-cherrypick-robot/cherry-pick-2362-to-oadp-1.6
-  - [`3899a7893140`](https://github.com/openshift/oadp-operator/commit/3899a7893140653bbfea97bae276ca2099b771f5) feat: expose staleDataUploadThreshold in DPA KubevirtDatamoverConfig
-  - [`6b551aecebfc`](https://github.com/openshift/oadp-operator/commit/6b551aecebfc76eb24e42f4bce0c4af9c9c8a4b6) Merge pull request #2364 from openshift-cherrypick-robot/cherry-pick-2230-to-oadp-1.6
-  - [`cf8a40ec286b`](https://github.com/openshift/oadp-operator/commit/cf8a40ec286b9a05ca2ff38f2d6c69089c40fe69) Merge pull request #2370 from openshift-cherrypick-robot/cherry-pick-2361-to-oadp-1.6
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `f72da482f222` → `16f3955743b1`
   - [`182d32c1bf08`](https://github.com/openshift/oadp-operator/commit/182d32c1bf08052fd68801b3bb6cb15daf15e7fd) fix: check errors.IsNotFound before failing DaemonSet delete in NodeAgent reconcile
-  - [`1cd6a87f5a9d`](https://github.com/openshift/oadp-operator/commit/1cd6a87f5a9d396213f9d741901c37fe3ffe1266) Merge pull request #2206 from kaovilai/OADP-7943-fix-annotation-reconcile-1.6
-  - [`e027a8c58cdf`](https://github.com/openshift/oadp-operator/commit/e027a8c58cdf204b6659a8d11e7762bedaca3ee0) PodResources must be complete for Velero parser
-  - [`7112359060f1`](https://github.com/openshift/oadp-operator/commit/7112359060f14b6c71779214a93dcd166fffb515) Revise to prevent DPA Spec mutation
-  - [`956cb0b5b376`](https://github.com/openshift/oadp-operator/commit/956cb0b5b37678cc855776ae9cbba1411dc42401) Add test of defaults due to more complex logic returning new object
-  - [`6b06adb50329`](https://github.com/openshift/oadp-operator/commit/6b06adb50329431e9803c49a2174a88636891d63) revise to handle older and newer versions of PodResources with strings, unit test changes requested
-  - [`86db6ebcb2de`](https://github.com/openshift/oadp-operator/commit/86db6ebcb2de0a74ec85b9f62e061976e1892b0b) resolve nits
-  - [`34d4c4defcab`](https://github.com/openshift/oadp-operator/commit/34d4c4defcab0aa1f19b52c6b45de719b132bf08) Add multi-PVC VM e2e scaffolding for kubevirt-datamover
-  - [`def860a70f1c`](https://github.com/openshift/oadp-operator/commit/def860a70f1c31d4a86cb29258fea15878e77be8) Add incremental-sequence e2e coverage for kubevirt-datamover
-  - [`0a4bf826ce47`](https://github.com/openshift/oadp-operator/commit/0a4bf826ce4797fc23786a04e738bfa7de789b36) Fix CodeRabbit findings on incremental-sequence e2e coverage
-  - [`079cbf7165c7`](https://github.com/openshift/oadp-operator/commit/079cbf7165c7ea56f8222894176862a3f5bc014a) Use utilruntime.Must for e2e scheme registration
-  - [`b42d299a6589`](https://github.com/openshift/oadp-operator/commit/b42d299a65898a175fe29ff0566246a6d13d36c4) Fail explicitly when VMB.status.type is not yet populated
-  - [`0b9bc823eff9`](https://github.com/openshift/oadp-operator/commit/0b9bc823eff97264aa0255959a018e95372b4fcb) Pin kubevirt-datamover-controller image to unmerged DataDownload PR
-  - [`570552d5ce9d`](https://github.com/openshift/oadp-operator/commit/570552d5ce9d7cee5f11244c5b3fa051de913052) Add restore-from-CBT-backup e2e coverage, plus phase 4/5 scaffolds
-  - [`a56401c260c1`](https://github.com/openshift/oadp-operator/commit/a56401c260c15a142ff5daa468ffcd9d4a79bd2c) Fix CodeRabbit findings: rollout check, checkpointName, image-override gate
-  - [`9c4dca8a77ea`](https://github.com/openshift/oadp-operator/commit/9c4dca8a77ea046ed697c7be1084adf7a901383e) Sync kubevirt-datamover-controller RBAC for DataDownload/restore support
-  - [`2df732467a8f`](https://github.com/openshift/oadp-operator/commit/2df732467a8fc5ba0010a85527f688cc09347e56) Add kubevirt#18724 VMB-finalizer workaround, fix VMB-status race, pin to plugin PR #44
-  - [`523158c517a9`](https://github.com/openshift/oadp-operator/commit/523158c517a9e8ae6643a2f1bcf1bb263e9533c8) Regenerate bundle to fix RBAC drift from oadp-dev rebase conflict
-  - [`b772c1f661e1`](https://github.com/openshift/oadp-operator/commit/b772c1f661e157a76f983a16e192768a977b1b1c) Grant update on kubevirt.io/virtualmachines for kdm-controller RBAC
-  - [`63ff6023c7ac`](https://github.com/openshift/oadp-operator/commit/63ff6023c7ac9ecb59d4223a0bb4f4304c7c808d) Fix coderabbit findings in virt_helpers.go
-  - [`5bad261833ae`](https://github.com/openshift/oadp-operator/commit/5bad261833ae93c81a6d1832de17c2972c11b729) Bump kubevirt-datamover-plugin digest to latest pr-44 build
-  - [`c7c31ca15333`](https://github.com/openshift/oadp-operator/commit/c7c31ca153339522052073ba082671d831880f81) Assert Block volumeMode is actually exercised on CBT restore
-  - [`0d2d2706766b`](https://github.com/openshift/oadp-operator/commit/0d2d2706766b2916b6553242c4f72dfe224770e8) Assert VM stays halted when its DataDownload is rejected
-  - [`ae772766b602`](https://github.com/openshift/oadp-operator/commit/ae772766b6021f0528f09bcc4b0dd48f546866e1) Confirm kubevirt-datamover PVCs carry no spec.selector
-  - [`87e55a086e7b`](https://github.com/openshift/oadp-operator/commit/87e55a086e7b094be6b23aaaef726521d4aa4f55) Bump plugin+controller digests to both PRs' latest tips
-  - [`257454eab486`](https://github.com/openshift/oadp-operator/commit/257454eab48653349cddb28cc070aca60c9181ef) Add data-integrity checksum verification to CBT restore e2e, and #169 regression coverage
-  - [`d2ee3c31f7e1`](https://github.com/openshift/oadp-operator/commit/d2ee3c31f7e181741c8288598e6785f507849331) Add useEmulation-based Fedora skip check for kubevirt-datamover CBT e2e
-  - [`6021f83e4626`](https://github.com/openshift/oadp-operator/commit/6021f83e462646e8428c2010f4aff76437a734a2) Add incremental CBT restore data-integrity test via Alpine guest-exec
-  - [`5a7caedc4982`](https://github.com/openshift/oadp-operator/commit/5a7caedc4982071ade7e33a7f67359cadb5f6987) Consolidate CBT restore data-integrity tests onto Alpine guest-exec fixture
-  - [`f107a9b520bf`](https://github.com/openshift/oadp-operator/commit/f107a9b520bfec22641e47fdee7ace5483eb71ca) Promote Fedora CBT case from backup-only to full backup+restore test
-  - [`cf0bebcab9f7`](https://github.com/openshift/oadp-operator/commit/cf0bebcab9f70adee503f34718ad939a4bf9d75f) Add TEST_VIRT_KDM to run only kubevirt-datamover-specific e2e specs
-  - [`87aea12415a0`](https://github.com/openshift/oadp-operator/commit/87aea12415a0635da6780486349e442a1bbe5c90) Update kubevirt-datamover-controller test image to e66317e build
-  - [`776d56e193e8`](https://github.com/openshift/oadp-operator/commit/776d56e193e8156e069a5536d9c0332471d188b8) Remove kubevirt-datamover plugin/controller test image overrides
-  - [`a67b1ea30643`](https://github.com/openshift/oadp-operator/commit/a67b1ea30643571f89e97aeea30464545d946816) Address shubham-pampattiwar review feedback on PR #2350
-  - [`9ec877f89b47`](https://github.com/openshift/oadp-operator/commit/9ec877f89b47c124d6b19d6b60c007c06f13701e) Add curl/git retry resilience to CI/dev tool fetches
-  - [`e4ecba0772c6`](https://github.com/openshift/oadp-operator/commit/e4ecba0772c6a0f18ba231a73672664f689bd943) Fix silent retry-loop failure and harden checksum-helper pod name
-  - [`0e8a216a03ed`](https://github.com/openshift/oadp-operator/commit/0e8a216a03ed2fbfb30f1a2916ba6bd7f2ce226e) Expose kubevirt-datamover --max-concurrent-data-movers via DPA CRD
-  - [`1133d44c0ac3`](https://github.com/openshift/oadp-operator/commit/1133d44c0ac374047ded295669b5b74638d31748) Add e2e coverage for kubevirt-datamover max-concurrent-data-movers limiter
-  - [`54949ba9d41c`](https://github.com/openshift/oadp-operator/commit/54949ba9d41cf5c7bd92a6c733e4aa6630e464a3) Hardcode kdm concurrency-limiter test image so Prow actually runs it
-  - [`1829224b79a6`](https://github.com/openshift/oadp-operator/commit/1829224b79a677ff154458c8590d10ffde3836b8) Drop personal quay.io override, test against default kdm image
-  - [`290ec487c729`](https://github.com/openshift/oadp-operator/commit/290ec487c729df25696bfd17c552fef6ce0d1a40) Merge pull request #2396 from redhat-chai-bot/cherry-pick-2350-oadp-1.6
-  - [`f72da482f222`](https://github.com/openshift/oadp-operator/commit/f72da482f222199d1cc460023a575b22013e9f9c) Merge pull request #2393 from openshift-cherrypick-robot/cherry-pick-2385-to-oadp-1.6
   - [`a471adbd65b0`](https://github.com/openshift/oadp-operator/commit/a471adbd65b0b4eba5605c7429b5f62b958d0180) Bump CSV metadata to v1.6.2
   - [`5f76dac0b5ce`](https://github.com/openshift/oadp-operator/commit/5f76dac0b5ceb5d8ce30db196d503a9cfbeccfd5) Merge pull request #2374 from kaovilai/fix-nodeagent-daemonset-notfound-1.6
   - [`16f3955743b1`](https://github.com/openshift/oadp-operator/commit/16f3955743b18bb148e74cbd6e8e0305903032f4) Merge pull request #2401 from Joeavaikath/bump-csv-1.6.2
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `b7b4cdc9cc18` → `9bb8423aba58`
-  - [`b198a352f167`](https://github.com/openshift/velero/commit/b198a352f1672f0aeac751f905e5a15759dbcb9b) Bump velero version to v1.18.2-rc.2-OADP in konflux.Dockerfile
-  - [`6eaceb8ae162`](https://github.com/openshift/velero/commit/6eaceb8ae162be4386a8ac25d09cd3225ecc6930) Merge pull request #545 from PrasadJoshi12/oadp-1.6-velero-v1.18.2-rc.2
-  - [`03fc5aa51e53`](https://github.com/openshift/velero/commit/03fc5aa51e53e830df6b93b70ad8192a9b89e1da) Remove inactive users from OWNERS
-  - [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba5857ce97e53e1d229ca4c79258281b) Merge pull request #558 from redhat-chai-bot/remove-inactive-owners-oadp-1.6
-
-**openshift-velero-plugin**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `b7b4cdc9cc18` → `9bb8423aba58`
-  - [`b198a352f167`](https://github.com/openshift/velero/commit/b198a352f1672f0aeac751f905e5a15759dbcb9b) Bump velero version to v1.18.2-rc.2-OADP in konflux.Dockerfile
-  - [`6eaceb8ae162`](https://github.com/openshift/velero/commit/6eaceb8ae162be4386a8ac25d09cd3225ecc6930) Merge pull request #545 from PrasadJoshi12/oadp-1.6-velero-v1.18.2-rc.2
-  - [`03fc5aa51e53`](https://github.com/openshift/velero/commit/03fc5aa51e53e830df6b93b70ad8192a9b89e1da) Remove inactive users from OWNERS
-  - [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba5857ce97e53e1d229ca4c79258281b) Merge pull request #558 from redhat-chai-bot/remove-inactive-owners-oadp-1.6
 
 **kubevirt-datamover-controller**
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e2178e7e7c29` → `9bb8423aba58`
@@ -454,15 +365,18 @@ _Generated 2026-08-25 02:18 UTC_ | [Rebase Repository](https://github.com/oadp-r
 - :white_check_mark: [oadp-vmfr-access](https://quay.io/repository/konveyor/oadp-vmfr-access?tab=tags): `:oadp-1.6` (2026-08-25)
 - :white_check_mark: [oadp-vmfr-access-sshd](https://quay.io/repository/konveyor/oadp-vmfr-access-sshd?tab=tags): `:oadp-1.6` (2026-08-25)
 
-## :construction: Wave 5 — Final Dependents (0/3)
+## :construction: Wave 5 — Final Dependents (1/3)
 
 | Component | Upstream | Rebase CI | PR | Rebase | Go | CI | Deps | Drift | Quay | Konflux |
 | --- | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [oadp-must-gather](https://github.com/openshift/oadp-must-gather/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-oadp-must-gather-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-oadp-must-gather-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/oadp-must-gather/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/openshift/oadp-must-gather/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/oadp-must-gather) | 5/6 | — | [2026-08-25](https://quay.io/repository/konveyor/oadp-must-gather?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/oadp-must-gather/blob/oadp-1.6/konflux.Dockerfile) |
-| [oadp-cli](https://github.com/migtools/oadp-cli/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-cli-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-cli-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/oadp-cli/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/migtools/oadp-cli/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-cli) | 3/4 | — | [2026-08-25](https://quay.io/repository/konveyor/oadp-cli-binaries?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-cli/blob/oadp-1.6/konflux.Dockerfile) |
-| [kubevirt-datamover-plugin](https://github.com/migtools/kubevirt-datamover-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-plugin-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-plugin-oadp-1-6) | [#49](https://github.com/migtools/kubevirt-datamover-plugin/pull/49) | [✅](https://github.com/oadp-rebasebot/kubevirt-datamover-plugin/tree/rebase-bot-oadp-1.6) | [1.26.0](https://github.com/migtools/kubevirt-datamover-plugin/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/kubevirt-datamover-plugin) | 0/2 | — | [2026-08-25](https://quay.io/repository/konveyor/kubevirt-datamover-plugin?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/kubevirt-datamover-plugin/blob/oadp-1.6/konflux.Dockerfile) |
+| [oadp-must-gather](https://github.com/openshift/oadp-must-gather/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-oadp-must-gather-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-oadp-must-gather-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/oadp-must-gather/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/openshift/oadp-must-gather/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/oadp-must-gather) | 4/6 | — | [2026-08-25](https://quay.io/repository/konveyor/oadp-must-gather?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/oadp-must-gather/blob/oadp-1.6/konflux.Dockerfile) |
+| [oadp-cli](https://github.com/migtools/oadp-cli/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-cli-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-cli-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/oadp-cli/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/migtools/oadp-cli/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-cli) | 2/4 | — | [2026-08-25](https://quay.io/repository/konveyor/oadp-cli-binaries?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-cli/blob/oadp-1.6/konflux.Dockerfile) |
+| [kubevirt-datamover-plugin](https://github.com/migtools/kubevirt-datamover-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-plugin-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-plugin-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/kubevirt-datamover-plugin/tree/rebase-bot-oadp-1.6) | [1.26.0](https://github.com/migtools/kubevirt-datamover-plugin/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/kubevirt-datamover-plugin) | 2/2 | — | [2026-08-25](https://quay.io/repository/konveyor/kubevirt-datamover-plugin?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/kubevirt-datamover-plugin/blob/oadp-1.6/konflux.Dockerfile) |
 
 **oadp-must-gather**
+- :zap: [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin/tree/oadp-1.6): `b85b84a03536` → `63a89f8a54a7`
+  - [`54030520150b`](https://github.com/migtools/oadp-non-admin/commit/54030520150b98adab027aece46d8491b2964034) UPSTREAM: <drop>: Updating go modules
+  - [`63a89f8a54a7`](https://github.com/migtools/oadp-non-admin/commit/63a89f8a54a7df381fdadf2ba21aa0d1a0d1fb44) Merge pull request #375 from oadp-rebasebot/rebase-bot-oadp-1.6
 - :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `f72da482f222` → `16f3955743b1`
   - [`182d32c1bf08`](https://github.com/openshift/oadp-operator/commit/182d32c1bf08052fd68801b3bb6cb15daf15e7fd) fix: check errors.IsNotFound before failing DaemonSet delete in NodeAgent reconcile
   - [`a471adbd65b0`](https://github.com/openshift/oadp-operator/commit/a471adbd65b0b4eba5605c7429b5f62b958d0180) Bump CSV metadata to v1.6.2
@@ -470,221 +384,14 @@ _Generated 2026-08-25 02:18 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`16f3955743b1`](https://github.com/openshift/oadp-operator/commit/16f3955743b18bb148e74cbd6e8e0305903032f4) Merge pull request #2401 from Joeavaikath/bump-csv-1.6.2
 
 **oadp-cli**
+- :zap: [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin/tree/oadp-1.6): `b85b84a03536` → `63a89f8a54a7`
+  - [`54030520150b`](https://github.com/migtools/oadp-non-admin/commit/54030520150b98adab027aece46d8491b2964034) UPSTREAM: <drop>: Updating go modules
+  - [`63a89f8a54a7`](https://github.com/migtools/oadp-non-admin/commit/63a89f8a54a7df381fdadf2ba21aa0d1a0d1fb44) Merge pull request #375 from oadp-rebasebot/rebase-bot-oadp-1.6
 - :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `f72da482f222` → `16f3955743b1`
   - [`182d32c1bf08`](https://github.com/openshift/oadp-operator/commit/182d32c1bf08052fd68801b3bb6cb15daf15e7fd) fix: check errors.IsNotFound before failing DaemonSet delete in NodeAgent reconcile
   - [`a471adbd65b0`](https://github.com/openshift/oadp-operator/commit/a471adbd65b0b4eba5605c7429b5f62b958d0180) Bump CSV metadata to v1.6.2
   - [`5f76dac0b5ce`](https://github.com/openshift/oadp-operator/commit/5f76dac0b5ceb5d8ce30db196d503a9cfbeccfd5) Merge pull request #2374 from kaovilai/fix-nodeagent-daemonset-notfound-1.6
   - [`16f3955743b1`](https://github.com/openshift/oadp-operator/commit/16f3955743b18bb148e74cbd6e8e0305903032f4) Merge pull request #2401 from Joeavaikath/bump-csv-1.6.2
-
-**kubevirt-datamover-plugin**
-- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-1.6): `37185892c605` → `7af7b5bbf269`
-  - [`61c7dd73350f`](https://github.com/migtools/kubevirt-datamover-controller/commit/61c7dd73350fba204c959acd75f76d0511174e1b) UPSTREAM: <drop>: Updating go modules
-  - [`5aa68a3b0bae`](https://github.com/migtools/kubevirt-datamover-controller/commit/5aa68a3b0bae2341f6c340a7aee0de791cc191ed) Merge pull request #36 from oadp-rebasebot/rebase-bot-oadp-1.6
-  - [`b6c57ed1ba22`](https://github.com/migtools/kubevirt-datamover-controller/commit/b6c57ed1ba22c12c983d883874e1113a06138d2b) first pass at konflux.dockerfile
-  - [`41442b69a3a8`](https://github.com/migtools/kubevirt-datamover-controller/commit/41442b69a3a8810599b9628e2b69e340daf9226f) fix: update Go toolchain to 1.25.8 and bump golang.org/x/* deps for CVE fixes
-  - [`8a9a752f8f3e`](https://github.com/migtools/kubevirt-datamover-controller/commit/8a9a752f8f3eb152da449c57f575360f3e544cac) fix: upgrade actions/setup-go to v6 for toolchain directive support
-  - [`e07bb531b5be`](https://github.com/migtools/kubevirt-datamover-controller/commit/e07bb531b5be002d05c78d4b810775571803980e) Merge pull request #37 from weshayutin/konfluxdockerfile16
-  - [`4dcfe6dd2a40`](https://github.com/migtools/kubevirt-datamover-controller/commit/4dcfe6dd2a40aa6871e7ce1dc7e2a3122e844dcc) Merge pull request #39 from kaovilai/oadp-1.6
-  - [`08479c869716`](https://github.com/migtools/kubevirt-datamover-controller/commit/08479c86971663c0815378638948959eefa8e36d) UPSTREAM: <drop>: Updating go modules
-  - [`4ef956e18201`](https://github.com/migtools/kubevirt-datamover-controller/commit/4ef956e18201bf7ffbc0edc64fb8460ba5fd6e92) Merge pull request #48 from oadp-rebasebot/rebase-bot-oadp-1.6
-  - [`30652da351f2`](https://github.com/migtools/kubevirt-datamover-controller/commit/30652da351f2c807aec9bb3f931768e288005ce7) fix: stop deleting VMBT between backups to preserve checkpoint chain
-  - [`713f8088b094`](https://github.com/migtools/kubevirt-datamover-controller/commit/713f8088b094e92acb3094301bde38b7422493e2) Merge pull request #51 from openshift-cherrypick-robot/cherry-pick-49-to-oadp-1.6
-  - [`5e1cd00d41f3`](https://github.com/migtools/kubevirt-datamover-controller/commit/5e1cd00d41f32999da8c0b1a56b129fda2e93d37) feat: Add PVC storage request sizes to checkpoint entries
-  - [`54bbffe3c2bd`](https://github.com/migtools/kubevirt-datamover-controller/commit/54bbffe3c2bd5498f5fe5a7d970dd7bad841b07b) feat: Add GetVolumeMapForVm and refactor volume PVC extraction
-  - [`619f81ad5134`](https://github.com/migtools/kubevirt-datamover-controller/commit/619f81ad513424ba1950615481afb243b90caa48) fix: Resolve PVC names from VM volume map
-  - [`05dd240d4add`](https://github.com/migtools/kubevirt-datamover-controller/commit/05dd240d4add63dda59c1615adba28bb06bbb7fb) update pull policy for mover pod, fix apiserver calls
-  - [`7b8069414ea3`](https://github.com/migtools/kubevirt-datamover-controller/commit/7b8069414ea3c1219d7083508454f7391ba25cd8) fixed tests
-  - [`81c464f259d9`](https://github.com/migtools/kubevirt-datamover-controller/commit/81c464f259d939e3e41fe7a4150f52ff96053e94) lint/gofmt
-  - [`3348f3e5453a`](https://github.com/migtools/kubevirt-datamover-controller/commit/3348f3e5453a72aa6169694dcbc606a3b471ac5d) refactor: Extract common scheme setup into getTestScheme helper func
-  - [`f1789f73f363`](https://github.com/migtools/kubevirt-datamover-controller/commit/f1789f73f36312d63348b1aadd20ace5ed69fc87) refactor: Extract common client object setup into test helper func
-  - [`4034d10955f7`](https://github.com/migtools/kubevirt-datamover-controller/commit/4034d10955f71a9a3c0e0b6a2e8000e075cbb7c2) test: Add storage requests to test PVCs
-  - [`195000090a5b`](https://github.com/migtools/kubevirt-datamover-controller/commit/195000090a5b697b057803b9dac4ecf5b66fa96f) error out if pvc size is missing
-  - [`1458f72ecc67`](https://github.com/migtools/kubevirt-datamover-controller/commit/1458f72ecc674986491bfa8ae1108a5028f3c71e) lint fix
-  - [`0f8814dbb0ac`](https://github.com/migtools/kubevirt-datamover-controller/commit/0f8814dbb0ac2a345bf1a7d1098b319798bf8a30) test: Configure VM volumes in getTestClientObjects
-  - [`2ff1ad566549`](https://github.com/migtools/kubevirt-datamover-controller/commit/2ff1ad5665495383d31b11e4b34a53f7ecfd1121) error out if no pvc for volume
-  - [`d7dad575a3cc`](https://github.com/migtools/kubevirt-datamover-controller/commit/d7dad575a3cc36ae4cecb79458beff3e936ab758) Merge pull request #58 from openshift-cherrypick-robot/cherry-pick-54-to-oadp-1.6
-  - [`1151c25b8193`](https://github.com/migtools/kubevirt-datamover-controller/commit/1151c25b8193c67a0fdb00b77aee41e2f40bed47) fix: detect VMB failure when Done=True and size temp PVC from source disk
-  - [`9f9b58c71b52`](https://github.com/migtools/kubevirt-datamover-controller/commit/9f9b58c71b52c28a67ad10e6a3b54634fd58e105) fix: add 20% overhead to backup PVC sizing and comprehensive tests
-  - [`c027bb4347a1`](https://github.com/migtools/kubevirt-datamover-controller/commit/c027bb4347a1d0db0987eebc9cf0e194243ee463) fix: sum multi-disk PVC capacities and fail on missing PVCs
-  - [`7a31b4332ba6`](https://github.com/migtools/kubevirt-datamover-controller/commit/7a31b4332ba61c9782c62d5a549afbed056d4453) fix: fail DataUpload on NotFound PVC and abort on partial VM sizing
-  - [`078320a198ab`](https://github.com/migtools/kubevirt-datamover-controller/commit/078320a198abb5a8971879d6f011048c28541e8d) Merge pull request #62 from openshift-cherrypick-robot/cherry-pick-61-to-oadp-1.6
-  - [`8a0e4f99b439`](https://github.com/migtools/kubevirt-datamover-controller/commit/8a0e4f99b439dd2d97d93fd35b02e1fb73cd1100) feat: add --max-incremental-backups flag to cap incremental chain length
-  - [`237eab19de72`](https://github.com/migtools/kubevirt-datamover-controller/commit/237eab19de72ee8ebceb724c2fc84880088f209e) fix: reject negative --max-incremental-backups values
-  - [`e770f0379509`](https://github.com/migtools/kubevirt-datamover-controller/commit/e770f0379509e7f62f3f8facf6abdf2cc8c35562) Merge pull request #65 from openshift-cherrypick-robot/cherry-pick-59-to-oadp-1.6
-  - [`70ad6c6a37ae`](https://github.com/migtools/kubevirt-datamover-controller/commit/70ad6c6a37ae1ce9b179589a33833f57167845d3) fix: replace custom AWS credential parser with SDK's built-in parser
-  - [`f55addfcfd7d`](https://github.com/migtools/kubevirt-datamover-controller/commit/f55addfcfd7deceb71bf4ca244a9e1394e0246c8) test: add InitObjectStore end-to-end tests for CredentialsData path
-  - [`53ea0a50679d`](https://github.com/migtools/kubevirt-datamover-controller/commit/53ea0a50679d76c7045784726f19bf7c3f5f8465) Merge pull request #68 from openshift-cherrypick-robot/cherry-pick-66-to-oadp-1.6
-  - [`5e52f2d425a6`](https://github.com/migtools/kubevirt-datamover-controller/commit/5e52f2d425a6c0f16f8b4327ab38c9292034d589) UPSTREAM: <drop>: Updating go modules
-  - [`383f31c813ec`](https://github.com/migtools/kubevirt-datamover-controller/commit/383f31c813ec8671124733a5e3967e8c0f968870) UPSTREAM: <drop>: Normalize Go version in Dockerfiles
-  - [`95582f054e18`](https://github.com/migtools/kubevirt-datamover-controller/commit/95582f054e1834713f2f253ed42340e58f42d7a9) Merge pull request #67 from oadp-rebasebot/rebase-bot-oadp-1.6
-  - [`58c5bb527911`](https://github.com/migtools/kubevirt-datamover-controller/commit/58c5bb527911f00d9522990828218599b1a50189) [oadp-1.6] feat: support S3-compatible storage providers (s3Url, s3ForcePathStyle, caCert) (#76)
-  - [`908b6d5101c7`](https://github.com/migtools/kubevirt-datamover-controller/commit/908b6d5101c711c7db303cb8965720d2f37ae9ca) UPSTREAM: <drop>: Updating go modules (#78)
-  - [`b962cc4ea2a7`](https://github.com/migtools/kubevirt-datamover-controller/commit/b962cc4ea2a73f713693e756492155b22fa2bfef) refactor: Move object store initialization logic to uploader package
-  - [`798dcf1de702`](https://github.com/migtools/kubevirt-datamover-controller/commit/798dcf1de702bb55bf2fe7735c2e4b167b8ca781) fix: Update KubeVirtDataUpload tests to use uploader.GetCredentialsFromBSL
-  - [`10436c04c8bd`](https://github.com/migtools/kubevirt-datamover-controller/commit/10436c04c8bd336539c7acb344034c08676cd768) update tests for refactor
-  - [`f0039cd6305f`](https://github.com/migtools/kubevirt-datamover-controller/commit/f0039cd6305f47c2ae180c6d802ac119741e478d) feat: Expose object store byte operations and refactor callers
-  - [`82605de78cf7`](https://github.com/migtools/kubevirt-datamover-controller/commit/82605de78cf7173d49d014a12a667e458587ac23) refactor: Call exported GetObjectBytes function
-  - [`4c3123718f0f`](https://github.com/migtools/kubevirt-datamover-controller/commit/4c3123718f0f8ca7f5bd244d36d36bf118b4e5ae) remove unused imports
-  - [`e7792bea1596`](https://github.com/migtools/kubevirt-datamover-controller/commit/e7792bea15964031304c6a0c04ea57f2d0c82584) higher level API calls for updating s3 artifacts
-  - [`10e123371dfd`](https://github.com/migtools/kubevirt-datamover-controller/commit/10e123371dfda7bfaef0115551b67cb3192353f0) remove unused return val from GetVMBackupManifest
-  - [`5c78a9d3372a`](https://github.com/migtools/kubevirt-datamover-controller/commit/5c78a9d3372accd988a31389dbd58063e9f61b6f) refactor: Simplify CheckpointChain to string slice
-  - [`422f54477a47`](https://github.com/migtools/kubevirt-datamover-controller/commit/422f54477a47b37f23881c6bd7901f7f75d68bb2) feat: Add CheckpointIDs function to extract IDs
-  - [`162f896117cf`](https://github.com/migtools/kubevirt-datamover-controller/commit/162f896117cf8371c2c84dfd84e1d8c8d94c75e8) updating VMBackupManifest checkpointChain
-  - [`38ce5ca22deb`](https://github.com/migtools/kubevirt-datamover-controller/commit/38ce5ca22debdf8c002ce3919daf11d6ce05097c) allow for deleting qcow files
-  - [`b3d1e41a68ad`](https://github.com/migtools/kubevirt-datamover-controller/commit/b3d1e41a68adc4540b650a741ccd5e9c9eaca8b0) fix lint
-  - [`4b1b4d032a2d`](https://github.com/migtools/kubevirt-datamover-controller/commit/4b1b4d032a2d66e9402932d80b6cd82e88d740bc) fixed arg ordering bug
-  - [`dafeea876dc9`](https://github.com/migtools/kubevirt-datamover-controller/commit/dafeea876dc96568ecc15d31fb4668b803399c97) fixed another arg ordering bug
-  - [`91db1b069efd`](https://github.com/migtools/kubevirt-datamover-controller/commit/91db1b069efdcc3c01d37126da14462d63ceab8b) fixed param ordering again
-  - [`a73f702a5e24`](https://github.com/migtools/kubevirt-datamover-controller/commit/a73f702a5e24a9ed1eceed79d2947ba3fbf217f3) fixed copy-paste typos
-  - [`6244a0728974`](https://github.com/migtools/kubevirt-datamover-controller/commit/6244a0728974ae9bcf92e0f2d19c5f1dab0c1c86) fixed some git merge errors
-  - [`2fdee3a7ba35`](https://github.com/migtools/kubevirt-datamover-controller/commit/2fdee3a7ba35fd196c1a93dac47eec633312661b) don't swallow parse errors
-  - [`04a0c19720be`](https://github.com/migtools/kubevirt-datamover-controller/commit/04a0c19720be3ed6d4f744dbea7c6857e9d61161) UPSTREAM: <drop>: Updating go modules
-  - [`9169b8d1bbfb`](https://github.com/migtools/kubevirt-datamover-controller/commit/9169b8d1bbfbf7427e33f4583b38d22fbc257520) Merge pull request #80 from oadp-rebasebot/rebase-bot-oadp-1.6
-  - [`ed5a0ef8193a`](https://github.com/migtools/kubevirt-datamover-controller/commit/ed5a0ef8193a6a1fc17de3d3dfe6305041be0553) UPSTREAM: <drop>: Updating go modules
-  - [`2047892922b7`](https://github.com/migtools/kubevirt-datamover-controller/commit/2047892922b7b2ddbe231e933712023ac532afa4) Merge pull request #81 from oadp-rebasebot/rebase-bot-oadp-1.6
-  - [`97ff8e732489`](https://github.com/migtools/kubevirt-datamover-controller/commit/97ff8e732489dcfb1b8c9ca99f7038f56b1abbd7) Merge branch 'oadp-1.6' into cherry-pick-70-to-oadp-1.6
-  - [`779bb0664fac`](https://github.com/migtools/kubevirt-datamover-controller/commit/779bb0664fac565cb6073e8e7b3a64cb3cc1eb6f) Merge pull request #79 from openshift-cherrypick-robot/cherry-pick-70-to-oadp-1.6
-  - [`f18c6633dde7`](https://github.com/migtools/kubevirt-datamover-controller/commit/f18c6633dde7ff5d4bb678c37cf2542b294cb62a) UPSTREAM: <drop>: Updating go modules
-  - [`d4dbe0886746`](https://github.com/migtools/kubevirt-datamover-controller/commit/d4dbe0886746416dac2ff6add3beed5d991c291d) Detect backup type mismatch and mark superseded S3 checkpoint entries
-  - [`882e6c54ddbf`](https://github.com/migtools/kubevirt-datamover-controller/commit/882e6c54ddbf51db24c9fbb8843f216a04f8651b) Fix gofmt alignment in pod_builder.go and types.go
-  - [`39414991e481`](https://github.com/migtools/kubevirt-datamover-controller/commit/39414991e481f7a0cfe00b51d950174e5a9bdb2f) Remove Superseded field and datamover-side plumbing
-  - [`9d36192c708d`](https://github.com/migtools/kubevirt-datamover-controller/commit/9d36192c708d1aab8aa4642c896a1506d5e15ad4) Fix gofmt alignment in controller and run.go
-  - [`1999135b4794`](https://github.com/migtools/kubevirt-datamover-controller/commit/1999135b479434aab7e76b5cb4d9e7f20a47758c) Use case-insensitive comparison for backup type mismatch detection
-  - [`78bd83bfd3ed`](https://github.com/migtools/kubevirt-datamover-controller/commit/78bd83bfd3edf5d28f6e0be285848a879d3a1480) Merge pull request #85 from oadp-rebasebot/rebase-bot-oadp-1.6
-  - [`5dda52e244e8`](https://github.com/migtools/kubevirt-datamover-controller/commit/5dda52e244e8064237795821fcfb5fb3db838c7f) UPSTREAM: <drop>: Updating go modules
-  - [`7c47cee237cd`](https://github.com/migtools/kubevirt-datamover-controller/commit/7c47cee237cdb9b3933119ac787774781a0c3e2e) Merge pull request #89 from openshift-cherrypick-robot/cherry-pick-82-to-oadp-1.6
-  - [`4097f9e9ddc3`](https://github.com/migtools/kubevirt-datamover-controller/commit/4097f9e9ddc348a8bd980b66e7e8a477dbb82871) Merge pull request #90 from oadp-rebasebot/rebase-bot-oadp-1.6
-  - [`ae1169a17a20`](https://github.com/migtools/kubevirt-datamover-controller/commit/ae1169a17a20ab2d0e33191b22e42aad3e71396f) UPSTREAM: <drop>: Updating go modules
-  - [`347909007cb4`](https://github.com/migtools/kubevirt-datamover-controller/commit/347909007cb4f63af3574c5aad155dade2dde7da) Merge pull request #93 from oadp-rebasebot/rebase-bot-oadp-1.6
-  - [`dc980d43dd04`](https://github.com/migtools/kubevirt-datamover-controller/commit/dc980d43dd04b7a7684dc0b0c30ab3d3b6b46258) UPSTREAM: <drop>: Updating go modules
-  - [`0258f59b50f1`](https://github.com/migtools/kubevirt-datamover-controller/commit/0258f59b50f1c090738c51daa809af320ba8bc66) Merge pull request #94 from oadp-rebasebot/rebase-bot-oadp-1.6
-  - [`0d40e5011804`](https://github.com/migtools/kubevirt-datamover-controller/commit/0d40e501180423863b0fe9400af79690734d996b) Remove PR automation workflow
-  - [`3e3e089f100b`](https://github.com/migtools/kubevirt-datamover-controller/commit/3e3e089f100be3ac73b870e20a392823d9082dae) Phase 0+1: DataDownload prerequisites and shared helper extraction
-  - [`bdba8852061f`](https://github.com/migtools/kubevirt-datamover-controller/commit/bdba8852061f99f57fbf02736a42e9b438668035) fix: use ubi9 full image for qemu-img availability
-  - [`06f3f108d9d9`](https://github.com/migtools/kubevirt-datamover-controller/commit/06f3f108d9d9f957e5b4dfcb763efe34a67208a0) fix: use centos stream 9 base for qemu-img
-  - [`9306a8c3f675`](https://github.com/migtools/kubevirt-datamover-controller/commit/9306a8c3f6750af4b8d25d1064fda9c9aae3a207) docs: add reference for downstream UBI9 qemu-img availability
-  - [`40bd10e0739b`](https://github.com/migtools/kubevirt-datamover-controller/commit/40bd10e0739b9c214aff85c7747cb8a3453c5516) fix: use centos stream9-minimal for smaller image
-  - [`3b75ecf8676f`](https://github.com/migtools/kubevirt-datamover-controller/commit/3b75ecf8676f07809a8432bf251650e5fcc16f4e) fix: align import ordering and pod type constant vocabulary
-  - [`28a34853006d`](https://github.com/migtools/kubevirt-datamover-controller/commit/28a34853006d6572c439bb480abbaab96e95435b) fix: add Reason fallback for init container failure messages
-  - [`a7d399be8f04`](https://github.com/migtools/kubevirt-datamover-controller/commit/a7d399be8f045f3bb1cd66d76c0f983b8a4b59a7) fix: address review feedback on shared helpers
-  - [`9c09cfa6ce65`](https://github.com/migtools/kubevirt-datamover-controller/commit/9c09cfa6ce6512f14a4862a37a2e9d08a61bb5ae) fix: improve error messages and test completeness
-  - [`a23795a88120`](https://github.com/migtools/kubevirt-datamover-controller/commit/a23795a88120296cc55135c3825b1a0859c0c2a8) fix: update section header and wrap BSL error with DU context
-  - [`d422549878c8`](https://github.com/migtools/kubevirt-datamover-controller/commit/d422549878c845c2f77e55b5d3802dbf540cf547) Merge pull request #114 from openshift-cherrypick-robot/cherry-pick-83-to-oadp-1.6
-  - [`628711be80b5`](https://github.com/migtools/kubevirt-datamover-controller/commit/628711be80b5eead8840edf38ce2d204fa6e4b5e) Add PodLogCollector field and emitPodLogs to reconciler
-  - [`9beabf5a406f`](https://github.com/migtools/kubevirt-datamover-controller/commit/9beabf5a406fee15f590daafd2b3a7dc4a6e8f21) Add NewPodLogCollector factory to helpers.go
-  - [`4fe218838c97`](https://github.com/migtools/kubevirt-datamover-controller/commit/4fe218838c97444a4c572d79f7c8d8a4554da4ed) Wire PodLogCollector into reconciler via main.go
-  - [`30ce7ce4207c`](https://github.com/migtools/kubevirt-datamover-controller/commit/30ce7ce4207c22270d03616a34ec504afd1c6697) Regenerate RBAC with pods/log permission
-  - [`91ce534285b2`](https://github.com/migtools/kubevirt-datamover-controller/commit/91ce534285b2a10c714b423e6271b593bbe89614) Add tests for datamover pod log collection
-  - [`70e6181b4db9`](https://github.com/migtools/kubevirt-datamover-controller/commit/70e6181b4db96e577acc07ee0abc6ff025a28006) Fix errcheck lint: handle stream.Close() return value
-  - [`239d1d7b7451`](https://github.com/migtools/kubevirt-datamover-controller/commit/239d1d7b74518a513a6d14c5cb21365d695e2f46) Merge pull request #117 from openshift-cherrypick-robot/cherry-pick-107-to-oadp-1.6
-  - [`0881e85d5575`](https://github.com/migtools/kubevirt-datamover-controller/commit/0881e85d5575a6abf79c1a8c46f61a1a5dc4b153) refactor: move S3ObjectStore to s3_objectstore.go (#125)
-  - [`ffec0dc70cfd`](https://github.com/migtools/kubevirt-datamover-controller/commit/ffec0dc70cfdc6a569548f3c2bdf186491645917) [oadp-1.6] Migrate from deprecated s3/manager to s3/transfermanager
-  - [`cf540da831e4`](https://github.com/migtools/kubevirt-datamover-controller/commit/cf540da831e47e887384ebfd75f7cd1c8473d2fd) Merge pull request #128 from shubham-pampattiwar/cherry-pick-126-to-oadp-1.6
-  - [`fea107c9bea8`](https://github.com/migtools/kubevirt-datamover-controller/commit/fea107c9bea8a9f3d587c9d215f7f04cd3946f17) Merge pull request #100 from openshift-cherrypick-robot/cherry-pick-92-to-oadp-1.6
-  - [`f8b25fdd2e64`](https://github.com/migtools/kubevirt-datamover-controller/commit/f8b25fdd2e64fcc30989cbf611f415bbbda097ed) fix: read VMBackup failure detail from Reason, not Message
-  - [`112264312bd0`](https://github.com/migtools/kubevirt-datamover-controller/commit/112264312bd0269f94c33801c8cc27231f8f1872) Merge pull request #132 from openshift-cherrypick-robot/cherry-pick-110-to-oadp-1.6
-  - [`a005a22b09b0`](https://github.com/migtools/kubevirt-datamover-controller/commit/a005a22b09b0595e554f8e6e1d6fd8f2e85dc5bb) [oadp-1.6] Force full backup when BSL checkpoint validation cannot confirm chain
-  - [`1fafebd365f0`](https://github.com/migtools/kubevirt-datamover-controller/commit/1fafebd365f00807d0174ab1368c423b55881c48) Merge pull request #137 from shubham-pampattiwar/cherry-pick-77-to-oadp-1.6
-  - [`cc249134c4dd`](https://github.com/migtools/kubevirt-datamover-controller/commit/cc249134c4ddc46257108b7be3a50f8e5662550e) [oadp-1.6] ci: upgrade workflow actions off deprecated Node 20
-  - [`e59101fda7d7`](https://github.com/migtools/kubevirt-datamover-controller/commit/e59101fda7d7e591681c967fa55540b97b66450c) Merge pull request #140 from shubham-pampattiwar/fix-lint-workflow-oadp-1.6
-  - [`50a76b5b76d8`](https://github.com/migtools/kubevirt-datamover-controller/commit/50a76b5b76d810ee2103c7dc96350e20ccee6095) Issue #95: Add GCP Cloud Storage support (#134)
-  - [`50bba63681a3`](https://github.com/migtools/kubevirt-datamover-controller/commit/50bba63681a3319e8be1b32975fe6a56fbe4dd70) Bump GitHub Actions to node24 runtime versions
-  - [`f968d516c469`](https://github.com/migtools/kubevirt-datamover-controller/commit/f968d516c4699b9e6435d1666d22f2db92c1bf1d) fix: bump Dockerfile builder to golang:1.26
-  - [`423ea904f183`](https://github.com/migtools/kubevirt-datamover-controller/commit/423ea904f183dd5e4c69e303354adb62a20257f4) Merge pull request #139 from shubham-pampattiwar/cherry-pick-134-to-oadp-1.6
-  - [`782a46a1d534`](https://github.com/migtools/kubevirt-datamover-controller/commit/782a46a1d534be8792dfe1181732d840fe72a2ef) feat: implement downloader runtime for VM restore (issue #73 Phase 2)
-  - [`61f8add93545`](https://github.com/migtools/kubevirt-datamover-controller/commit/61f8add935456f28c143b83da657e036c2f0e4a2) Merge pull request #148 from openshift-cherrypick-robot/cherry-pick-115-to-oadp-1.6
-  - [`763bcf2f538e`](https://github.com/migtools/kubevirt-datamover-controller/commit/763bcf2f538eff1cb78b41ffd4da901dd8934d9b) feat: add AzureObjectStore implementation and tests
-  - [`601cab28e6b1`](https://github.com/migtools/kubevirt-datamover-controller/commit/601cab28e6b1f52bf30f2ae5911f93f4b84f74d1) Updated to fix ai-generated code
-  - [`e9eaf93cd00f`](https://github.com/migtools/kubevirt-datamover-controller/commit/e9eaf93cd00fe256789b1431e87c935fd7d6724d) fix: update Azure storage account key environment variables
-  - [`c23b879bdfb1`](https://github.com/migtools/kubevirt-datamover-controller/commit/c23b879bdfb165e6cafadfa4a3715b96c8bd4015) refactor: use Velero's azure.NewStorageClient in AzureObjectStore
-  - [`87a3364725e2`](https://github.com/migtools/kubevirt-datamover-controller/commit/87a3364725e246c34536442298cd231044e682e7) style: remove trailing whitespace in azure_objectstore.go
-  - [`b609d2f7dd86`](https://github.com/migtools/kubevirt-datamover-controller/commit/b609d2f7dd86a7e76f24ab953fcbbc55de5d0608) fix: populate required Azure storage config for Velero client
-  - [`d9d195bf73e7`](https://github.com/migtools/kubevirt-datamover-controller/commit/d9d195bf73e7d449f978a87beacef5e902cf43aa) go mod tidy
-  - [`1afb733f5dfa`](https://github.com/migtools/kubevirt-datamover-controller/commit/1afb733f5dfa69ea30cbcacd268aa8eb063f73fb) fix: set AZURE_CREDENTIALS_FILE env var and add newline to test data
-  - [`642fe463e90f`](https://github.com/migtools/kubevirt-datamover-controller/commit/642fe463e90fc985c692f2bcb6f190604e74fb56) feat: add Azure-specific config fields to BSL and Uploader configs
-  - [`1e6924813926`](https://github.com/migtools/kubevirt-datamover-controller/commit/1e69248139268b9032974b43a137f50a0fd17dc3) feat: add Azure-specific environment variables and pod config fields
-  - [`2f3057ccce08`](https://github.com/migtools/kubevirt-datamover-controller/commit/2f3057ccce08f4c23f11bc410260e5bdcf35b204) style: fix indentation in evaluateVMBackupStatus
-  - [`2bf9a94a5ab8`](https://github.com/migtools/kubevirt-datamover-controller/commit/2bf9a94a5ab8c682ccc00804b2f732429906792c) feat: add BSLStorageAccountKeyEnvVar to Azure config
-  - [`5ff485694880`](https://github.com/migtools/kubevirt-datamover-controller/commit/5ff485694880a5dae98583041413a2feed287bfc) test: update Azure object store tests for new config fields
-  - [`9f603ea40676`](https://github.com/migtools/kubevirt-datamover-controller/commit/9f603ea40676078f5d8e57cd3ac212da7249924b) removed unnecessary block
-  - [`811462516fc4`](https://github.com/migtools/kubevirt-datamover-controller/commit/811462516fc4c8be09e40926b2cd0fabc79cd074) fixed tests
-  - [`ac3413787e13`](https://github.com/migtools/kubevirt-datamover-controller/commit/ac3413787e1351e46169a49442f690a5beb05554) feat: add storageAccountURI and activeDirectoryAuthorityURI to Azure config
-  - [`21a1dec3430f`](https://github.com/migtools/kubevirt-datamover-controller/commit/21a1dec3430f8a4c6ad24efbd91c9897e02ba6a6) removed unneeded code block
-  - [`e0957ecbe71b`](https://github.com/migtools/kubevirt-datamover-controller/commit/e0957ecbe71b379b96949fc83eaabff8aa0643d1) fix: resolve make lint errors in azure objectstore
-  - [`e3886d8a2a9b`](https://github.com/migtools/kubevirt-datamover-controller/commit/e3886d8a2a9bbfc55d5e467ab67a6ceb52868233) style: fix lint errors for goconst and long lines
-  - [`23189c148f29`](https://github.com/migtools/kubevirt-datamover-controller/commit/23189c148f29bb5ea1ea03e202923a0081717183) fix: resolve remaining lint errors in azure objectstore
-  - [`3d154ded56a5`](https://github.com/migtools/kubevirt-datamover-controller/commit/3d154ded56a558fe48257cb69962fa0dc43df342) post-rebase fixes
-  - [`cd6696614bc3`](https://github.com/migtools/kubevirt-datamover-controller/commit/cd6696614bc3703d7a0120555999f15bcb154c54) [oadp-1.6] Fix lint for golangci-lint v2.12.2
-  - [`f7e901db3a27`](https://github.com/migtools/kubevirt-datamover-controller/commit/f7e901db3a27d45956e8188aab3783f67d90d17b) Merge pull request #143 from redhat-chai-bot/bump-gha-node20-oadp-1.6
-  - [`55cdd9950a8f`](https://github.com/migtools/kubevirt-datamover-controller/commit/55cdd9950a8f4e2ad54fa66e9b7ab35b50541b9b) Merge pull request #150 from openshift-cherrypick-robot/cherry-pick-131-to-oadp-1.6
-  - [`cdd4c659ee2e`](https://github.com/migtools/kubevirt-datamover-controller/commit/cdd4c659ee2e8190797edaad319dc614e4e62ce4) Merge pull request #151 from shubham-pampattiwar/fix-lint-workflow-oadp-1.6
-  - [`3717b62b4acf`](https://github.com/migtools/kubevirt-datamover-controller/commit/3717b62b4acf9ea329c3299ed9ddc40af464f8fd) Remove inactive users from OWNERS
-  - [`cf83872176c7`](https://github.com/migtools/kubevirt-datamover-controller/commit/cf83872176c733060079af2e0a086d829d77dc39) Merge pull request #157 from redhat-chai-bot/remove-inactive-owners-oadp-1.6
-  - [`fc36b006ef41`](https://github.com/migtools/kubevirt-datamover-controller/commit/fc36b006ef41c4380a6d19d4b8ee9542d2794376) feat: add bound-sa-token projected volume to datamover pod for STS auth
-  - [`788c085290dc`](https://github.com/migtools/kubevirt-datamover-controller/commit/788c085290dc6a45313d058e224ee3ca300a0344) Merge pull request #161 from openshift-cherrypick-robot/cherry-pick-158-to-oadp-1.6
-  - [`d894b59bf912`](https://github.com/migtools/kubevirt-datamover-controller/commit/d894b59bf9120b525e01d9fa628e42ca584900cb) fix: handle hyphenated disk names in extractDiskName
-  - [`84a419d98280`](https://github.com/migtools/kubevirt-datamover-controller/commit/84a419d9828050e4d86e68f9f37c5f8c36044ebd) fix: resolve lint failures (gofmt, gocyclo)
-  - [`3d9cb42bf081`](https://github.com/migtools/kubevirt-datamover-controller/commit/3d9cb42bf081f14c75dbeb18f2b1e35ef7723e20) feat: inject Azure Workload Identity env vars into datamover pods
-  - [`8f38716c9631`](https://github.com/migtools/kubevirt-datamover-controller/commit/8f38716c9631083a8b90d2a4397b01735a90fe9b) Merge pull request #176 from openshift-cherrypick-robot/cherry-pick-173-to-oadp-1.6
-  - [`465a60ad2a80`](https://github.com/migtools/kubevirt-datamover-controller/commit/465a60ad2a80e67d5810fdec02b1045d70cf998a) fix: delete VMB on genuine DataUpload Failed transition
-  - [`bc700337d546`](https://github.com/migtools/kubevirt-datamover-controller/commit/bc700337d546c0786c56c21181c13057118daf6e) test: verify VMB cleanup on Failed only targets the owning DataUpload
-  - [`b4ffa9d56648`](https://github.com/migtools/kubevirt-datamover-controller/commit/b4ffa9d5664895ffadaf87ebb5871274293c478c) fix: defer PVC/PV cleanup instead of blocking reconcile on pod teardown
-  - [`69ce43af87c4`](https://github.com/migtools/kubevirt-datamover-controller/commit/69ce43af87c47c0171e09cc2642297d36e34ce9b) revert: keep VMB in place on Failed transitions (was #168 fix)
-  - [`c1c7b47cc8d0`](https://github.com/migtools/kubevirt-datamover-controller/commit/c1c7b47cc8d0be6d5c7036749eed05560e747f3b) test: verify rebound PVC lifecycle across deferred cleanup rounds
-  - [`6de7353b8791`](https://github.com/migtools/kubevirt-datamover-controller/commit/6de7353b879128db3a219fe7075a1d3c55245595) docs: clarify cleanup-deferral semantics in comments
-  - [`9423b4854bbe`](https://github.com/migtools/kubevirt-datamover-controller/commit/9423b4854bbe64bbe78b862705bc61b8564fd0c0) test: strengthen deferral/preservation test assertions
-  - [`80d98893784f`](https://github.com/migtools/kubevirt-datamover-controller/commit/80d98893784fb6651e9b833674e196489475d142) test: assert pod deletion requested in canceling deferral test too
-  - [`f813510e6b70`](https://github.com/migtools/kubevirt-datamover-controller/commit/f813510e6b700c471046cb76021b457c59ca8344) test: cover PV cleanup and pod preservation in cleanup tests
-  - [`da23b3e69729`](https://github.com/migtools/kubevirt-datamover-controller/commit/da23b3e697292c19466ff3311081650fa2136aa4) feat: add BSL config parity with Velero AWS plugin (#127)
-  - [`4618bdc5f74b`](https://github.com/migtools/kubevirt-datamover-controller/commit/4618bdc5f74b4ea1848198547cc81d8639ab9e3f) fix: switch SSE-C to customerKeyEncryptionSecret, add mutual exclusivity and newline trimming
-  - [`251035587e9d`](https://github.com/migtools/kubevirt-datamover-controller/commit/251035587e9daf7569a2fc53a78d67686bda1d0e) fix: address CI lint and CodeRabbit review feedback
-  - [`8eb2e2d15c75`](https://github.com/migtools/kubevirt-datamover-controller/commit/8eb2e2d15c75bee2ef4834de3b2969a313dbf937) Merge pull request #178 from openshift-cherrypick-robot/cherry-pick-167-to-oadp-1.6
-  - [`527497d07c6a`](https://github.com/migtools/kubevirt-datamover-controller/commit/527497d07c6a670c4bcb2a27aedc8bd74aa84845) Merge pull request #177 from openshift-cherrypick-robot/cherry-pick-170-to-oadp-1.6
-  - [`6a6e4eab8c6d`](https://github.com/migtools/kubevirt-datamover-controller/commit/6a6e4eab8c6d2743c82502597f04cc50284a1df0) fix: wire BSL profile config through to S3 credential resolution
-  - [`ecabcb4d05aa`](https://github.com/migtools/kubevirt-datamover-controller/commit/ecabcb4d05aae861b8035650c29d91db20594c17) fix: isolate TestInitWithNamedProfile from ambient AWS credentials
-  - [`cacdaab17eed`](https://github.com/migtools/kubevirt-datamover-controller/commit/cacdaab17eedc98cd567577ce1b4dd10429d9f4a) test: strengthen TestInitWithNamedProfile to prove profile precedence
-  - [`91dec2678bd0`](https://github.com/migtools/kubevirt-datamover-controller/commit/91dec2678bd01cc92c463ed57cb68350d1c8d142) Merge pull request #181 from openshift-cherrypick-robot/cherry-pick-180-to-oadp-1.6
-  - [`0d98435911f7`](https://github.com/migtools/kubevirt-datamover-controller/commit/0d98435911f7708e6707b84e6eeae804cd8e338c) Merge pull request #165 from openshift-cherrypick-robot/cherry-pick-164-to-oadp-1.6
-  - [`7cc6006ae461`](https://github.com/migtools/kubevirt-datamover-controller/commit/7cc6006ae4612dd892b7fd8d4500f5a5081f5a18) feat: add staleness check for per-VM DataUpload serialization
-  - [`3b5f87e1eb2c`](https://github.com/migtools/kubevirt-datamover-controller/commit/3b5f87e1eb2ce74d5f35ab299ae618109a3e72e1) fix: set checksum options on S3 client to match velero-plugin-for-aws
-  - [`380c88684e8b`](https://github.com/migtools/kubevirt-datamover-controller/commit/380c88684e8b9828fcc2d6b2763ed375951363d6) fix: resolve lint failures (gofmt, lll)
-  - [`d49728b98714`](https://github.com/migtools/kubevirt-datamover-controller/commit/d49728b98714480a5c3f4a10aa80b0561da97089) Merge pull request #183 from openshift-cherrypick-robot/cherry-pick-172-to-oadp-1.6
-  - [`1dcbce2d2d03`](https://github.com/migtools/kubevirt-datamover-controller/commit/1dcbce2d2d03d2dd83927508f9102ec3dfce33e3) feat: implement DataDownload controller for VM restore (issue #73 Phase 3)
-  - [`cd08bacc2505`](https://github.com/migtools/kubevirt-datamover-controller/commit/cd08bacc250553cec9682c1fc711fa9681d75b2a) fix: add uncached APIReader fallback for cached-client child-resource lookups (#122)
-  - [`c101fec43dac`](https://github.com/migtools/kubevirt-datamover-controller/commit/c101fec43dac41b505e4f8de8bab9f5696c9de10) fix: classify BSL lookup errors instead of always treating them as terminal Failed (#123)
-  - [`d40b48dbec42`](https://github.com/migtools/kubevirt-datamover-controller/commit/d40b48dbec427830faa827df56da687ecf811416) fix: emit Event when a rebound PV is left permanently Retain'd (#152)
-  - [`2c5d10bb864f`](https://github.com/migtools/kubevirt-datamover-controller/commit/2c5d10bb864f28a39c9ef5bd300bb3aea1f6778c) fix: recover rebindPVToNamespace via UID-label PV search when source PVC is already gone (#153)
-  - [`7ce7c14bcdd3`](https://github.com/migtools/kubevirt-datamover-controller/commit/7ce7c14bcdd38d00c39b4ed033d6ce52f644f30a) fix: cap emitPodLogs at 200 lines to bound log flooding (#154 partial)
-  - [`995122a490ad`](https://github.com/migtools/kubevirt-datamover-controller/commit/995122a490adfc1e1b50d45c5e417315d0e10699) fix: populate Status.StartTimestamp/CompletionTimestamp on phase transitions (#155)
-  - [`2cc066e852cd`](https://github.com/migtools/kubevirt-datamover-controller/commit/2cc066e852cd5280750730c9e97a3b95f5132d58) feat: add Block volumeMode restore support (downloader + pod builder layers)
-  - [`fafe47666c3a`](https://github.com/migtools/kubevirt-datamover-controller/commit/fafe47666c3a8c25b5a7208cd7cc36a1836a1ec5) feat: wire Block volumeMode restore support into DataDownload controller
-  - [`ef60eb0bf417`](https://github.com/migtools/kubevirt-datamover-controller/commit/ef60eb0bf417f739a81f0061abd1385d506a3004) fix: address coderabbit-iterate findings across the branch
-  - [`b3f5f876c346`](https://github.com/migtools/kubevirt-datamover-controller/commit/b3f5f876c34610a293149b2d60375d1c98a48e48) fix: address round-2 coderabbit-iterate findings
-  - [`1806e3a1534f`](https://github.com/migtools/kubevirt-datamover-controller/commit/1806e3a1534fdfdb8a7835cd6c34e7d03c59e60a) fix: address round-3 coderabbit-iterate findings
-  - [`47d01cd91e21`](https://github.com/migtools/kubevirt-datamover-controller/commit/47d01cd91e210f1399b70db5991e89bcbbc2bddb) fix: address round-4 coderabbit-iterate findings
-  - [`f65398185aa6`](https://github.com/migtools/kubevirt-datamover-controller/commit/f65398185aa68ef7f7ae3f19a33a700bc1e72605) fix: restore VM run state after all sibling DataDownloads complete
-  - [`a89353891d72`](https://github.com/migtools/kubevirt-datamover-controller/commit/a89353891d7268b5e7d140ab81306610c30da8b5) fix: address coderabbit-iterate findings (round 1)
-  - [`88f0f9505553`](https://github.com/migtools/kubevirt-datamover-controller/commit/88f0f950555364ddc24762b7f2b2910fa17afa6d) fix: address coderabbit-iterate findings (round 2)
-  - [`b201804a65fb`](https://github.com/migtools/kubevirt-datamover-controller/commit/b201804a65fb2b4aa8d71148e30370f21b132ce7) fix: address coderabbit-iterate findings (round 3)
-  - [`4acd342ea0c4`](https://github.com/migtools/kubevirt-datamover-controller/commit/4acd342ea0c40945981433e938f6e2e45dc9012a) fix: address coderabbit-iterate findings (round 4)
-  - [`cd0c6ddff76a`](https://github.com/migtools/kubevirt-datamover-controller/commit/cd0c6ddff76af6bbc159f104385faade414b6bda) fix: restore ErrPodsStillTerminating sentinel dropped during oadp-dev rebase
-  - [`0222b27d97d3`](https://github.com/migtools/kubevirt-datamover-controller/commit/0222b27d97d38fa6eafe8af50b2bdd68f618d408) fix: suppress staticcheck SA1019 on GetEventRecorderFor, note real fix
-  - [`b15ab64a4b83`](https://github.com/migtools/kubevirt-datamover-controller/commit/b15ab64a4b832a43c8f4c28e7d2c6f31dddcc52a) fix: scope sibling-DataDownload completion check to current restore
-  - [`f9c641e60826`](https://github.com/migtools/kubevirt-datamover-controller/commit/f9c641e608261ca6d210bbfcc055fdc063482f55) fix: address CodeRabbit round-1 findings
-  - [`d0e5f3d2df5c`](https://github.com/migtools/kubevirt-datamover-controller/commit/d0e5f3d2df5c33aadf43197d17c0daaf5bc3d54b) fix: address CodeRabbit round-2 findings
-  - [`9216a6ab34c0`](https://github.com/migtools/kubevirt-datamover-controller/commit/9216a6ab34c05b945c57d844482610a41d3924cd) Merge pull request #185 from openshift-cherrypick-robot/cherry-pick-124-to-oadp-1.6
-  - [`51c09e9da5d4`](https://github.com/migtools/kubevirt-datamover-controller/commit/51c09e9da5d42405b74ed022331806d23c6ee588) fix: correct S3 checkpoint index when backup type mismatch detected
-  - [`8cdebf7a56a8`](https://github.com/migtools/kubevirt-datamover-controller/commit/8cdebf7a56a8b13b1765647a20b73c7c8a6ef715) Merge pull request #188 from openshift-cherrypick-robot/cherry-pick-182-to-oadp-1.6
-  - [`d33d27787fc0`](https://github.com/migtools/kubevirt-datamover-controller/commit/d33d27787fc026b156c90a3a31a76b29bd557967) feat: Phase 4 - multi-disk isolation test + scratch PVC provisioning hardening
-  - [`0a4a58467f67`](https://github.com/migtools/kubevirt-datamover-controller/commit/0a4a58467f6743b745d8ff28de88b60ddfa0066f) Merge pull request #189 from openshift-cherrypick-robot/cherry-pick-186-to-oadp-1.6
-  - [`1b2f17134015`](https://github.com/migtools/kubevirt-datamover-controller/commit/1b2f17134015733c7b53d52036e620baec43d307) feat: concurrency limiter for DataUpload controller (issue #174)
-  - [`6183d994e183`](https://github.com/migtools/kubevirt-datamover-controller/commit/6183d994e1834c8ead74b584a4aaaed637908d71) fix: rank DataUploads to break concurrency-limiter deadlock
-  - [`7af7b5bbf269`](https://github.com/migtools/kubevirt-datamover-controller/commit/7af7b5bbf269d71cd324fc422185e36266079320) Merge pull request #190 from openshift-cherrypick-robot/cherry-pick-187-to-oadp-1.6
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `b7b4cdc9cc18` → `9bb8423aba58`
-  - [`b198a352f167`](https://github.com/openshift/velero/commit/b198a352f1672f0aeac751f905e5a15759dbcb9b) Bump velero version to v1.18.2-rc.2-OADP in konflux.Dockerfile
-  - [`6eaceb8ae162`](https://github.com/openshift/velero/commit/6eaceb8ae162be4386a8ac25d09cd3225ecc6930) Merge pull request #545 from PrasadJoshi12/oadp-1.6-velero-v1.18.2-rc.2
-  - [`03fc5aa51e53`](https://github.com/openshift/velero/commit/03fc5aa51e53e830df6b93b70ad8192a9b89e1da) Remove inactive users from OWNERS
-  - [`9bb8423aba58`](https://github.com/openshift/velero/commit/9bb8423aba5857ce97e53e1d229ca4c79258281b) Merge pull request #558 from redhat-chai-bot/remove-inactive-owners-oadp-1.6
 
 ---
 
