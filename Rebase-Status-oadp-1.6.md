@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-08-25 18:32 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-08-25 19:27 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **9/18 repos ready (50%)** | 9 errors
 
@@ -393,9 +393,11 @@ _Generated 2026-08-25 18:32 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`ee505b775046`](https://github.com/openshift/oadp-operator/commit/ee505b77504641935255eccf1d071dcea31c4ff1) Merge pull request #2400 from oadp-rebasebot/rebase-bot-oadp-1.6
 
 **kubevirt-datamover-plugin**
-- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-1.6): `7af7b5bbf269` → `252c5673bdb2`
+- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-1.6): `7af7b5bbf269` → `cddaecb15486`
   - [`cdcbb668c879`](https://github.com/migtools/kubevirt-datamover-controller/commit/cdcbb668c87977377471cd4015bc5f6d76592ba2) test: pin that a same-restore-name incomplete sibling still blocks the VM flip
+  - [`3fd10b9a5802`](https://github.com/migtools/kubevirt-datamover-controller/commit/3fd10b9a5802881a9fbbef7d38bfa4c7d926515d) fix: honor matchLabels selector on restore target PVC instead of failing
   - [`252c5673bdb2`](https://github.com/migtools/kubevirt-datamover-controller/commit/252c5673bdb2c69dd12157ed43b92940d238a3ea) Merge pull request #203 from openshift-cherrypick-robot/cherry-pick-200-to-oadp-1.6
+  - [`cddaecb15486`](https://github.com/migtools/kubevirt-datamover-controller/commit/cddaecb1548675f8289f7097a77a45b7329bc8bf) Merge pull request #204 from openshift-cherrypick-robot/cherry-pick-199-to-oadp-1.6
 
 ---
 
