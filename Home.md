@@ -8,7 +8,7 @@
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [velero-plugin-for-gcp #163](https://github.com/openshift/velero-plugin-for-gcp/pull/163) Wave 3 · **12 days ago**
+> Latest PR: [udistribution #183](https://github.com/migtools/udistribution/pull/183) Wave 1 · **today**
 
 - :construction: [Wave 1 — Independent Dependencies (3/4)](Rebase-Status-oadp-dev#construction-wave-1--independent-dependencies-34)
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-dev#construction-wave-2--velero-integration-01)
@@ -18,6 +18,7 @@
 
 **Open rebase PRs:**
 
+- [udistribution #183](https://github.com/migtools/udistribution/pull/183) — Wave 1 (2026-08-26)
 - [velero-plugin-for-legacy-aws #68](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/68) — Wave 3 (2026-07-16)
 - [velero-plugin-for-gcp #163](https://github.com/openshift/velero-plugin-for-gcp/pull/163) — Wave 3 (2026-08-13)
 - [oadp-must-gather #81](https://github.com/openshift/oadp-must-gather/pull/81) — Wave 5 (2026-03-10)
@@ -39,6 +40,8 @@
   • Wave 5 — Final Dependents (1/3)
 
 :memo: Open rebase PRs:
+  • udistribution #183 — Wave 1 (2026-08-26)
+    https://github.com/migtools/udistribution/pull/183
   • velero-plugin-for-legacy-aws #68 — Wave 3 (2026-07-16)
     https://github.com/openshift/velero-plugin-for-legacy-aws/pull/68
   • velero-plugin-for-gcp #163 — Wave 3 (2026-08-13)
