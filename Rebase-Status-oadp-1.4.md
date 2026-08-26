@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.4
 
-_Generated 2026-08-26 16:14 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-08-26 18:55 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **10/11 repos ready (90%)** | 1 errors
 
@@ -68,11 +68,19 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
 | [oadp-cli](https://github.com/migtools/oadp-cli/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.4](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-cli-oadp-1-4)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-cli-oadp-1-4) | — | [✅](https://github.com/oadp-rebasebot/oadp-cli/tree/rebase-bot-oadp-1.4) | [1.25.0](https://github.com/migtools/oadp-cli/blob/oadp-1.4/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-cli) | 2/2 | — | [2026-08-26](https://quay.io/repository/konveyor/oadp-cli-binaries?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-cli/blob/oadp-1.4/konflux.Dockerfile) |
 
 **oadp-must-gather**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.4): `9744818c8909` → `431ca46e0000`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.4): `9744818c8909` → `c0b5d8408adc`
+  - [`d6d25ac40ab4`](https://github.com/openshift/oadp-operator/commit/d6d25ac40ab4fcf158623a909e6b59b4dd5ab92d) Make controller-gen/kustomize/golangci-lint version checks reliable
+  - [`af5468b0883c`](https://github.com/openshift/oadp-operator/commit/af5468b0883c730044aa99a6d913a6b0338bda2c) Fix envtest arch-check to test exit code 126 specifically
+  - [`ef5af152ac28`](https://github.com/openshift/oadp-operator/commit/ef5af152ac289836e24c57d3f74493ef174cea93) Extend arch-check to controller-gen/kustomize/golangci-lint too
+  - [`0c97089c9b99`](https://github.com/openshift/oadp-operator/commit/0c97089c9b99fc433a85a002691d2496b88fe63f) Fix a real crash: exit-126 arch check aborts under -e in modern Make
+  - [`999e0fba8c84`](https://github.com/openshift/oadp-operator/commit/999e0fba8c84f1a8a8fa4e189844085c886e1493) Fix ENVTESTPATH arch decided at Makefile-parse time on cold bin/
+  - [`ceed7ca78bfc`](https://github.com/openshift/oadp-operator/commit/ceed7ca78bfc99a2298bde274d1afbf3ae7de7f9) Revert "Fix ENVTESTPATH arch decided at Makefile-parse time on cold bin/"
+  - [`d3ca37d75c0d`](https://github.com/openshift/oadp-operator/commit/d3ca37d75c0da71081c566c7a17b79bd07786a11) Rewrite comments to describe current design, not review history
   - [`346de1f3dd57`](https://github.com/openshift/oadp-operator/commit/346de1f3dd57421e6677e224d6c1f27d8500f648) [OADP-8700] Guard NodeAgent.ExtraArgs access against nil when using restic config
   - [`a5a8583315c2`](https://github.com/openshift/oadp-operator/commit/a5a8583315c2e5d80f138b3a179ddb0ce3d007bf) Merge pull request #2394 from PrasadJoshi12/fix-8700
   - [`ceb152b754b5`](https://github.com/openshift/oadp-operator/commit/ceb152b754b569647bf0788169ca621b0e50eed7) Add --ginkgo.junit-report flag to oadp-1.4 test-e2e target
   - [`431ca46e0000`](https://github.com/openshift/oadp-operator/commit/431ca46e00006d42be0484fa58c6d894673f5032) Merge pull request #2411 from kaovilai/issue-2410-oadp-1.4-junit-report
+  - [`c0b5d8408adc`](https://github.com/openshift/oadp-operator/commit/c0b5d8408adc2e2a673af9945abbb396d854c054) Merge pull request #2368 from kaovilai/fix-tool-version-check-oadp-1.4
 
 ---
 
