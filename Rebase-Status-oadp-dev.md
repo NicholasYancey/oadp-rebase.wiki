@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-dev
 
-_Generated 2026-08-27 02:49 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-08-27 13:38 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **4/19 repos ready (21%)** | 17 errors | 1 warnings
 
@@ -18,10 +18,10 @@ _Generated 2026-08-27 02:49 UTC_ | [Rebase Repository](https://github.com/oadp-r
 | [oadp-vmdp](https://github.com/migtools/oadp-vmdp/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [oadp-dev](https://github.com/migtools/kopia/tree/oadp-dev) | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vmdp-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vmdp-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/oadp-vmdp/tree/rebase-bot-oadp-dev) | [1.25.8](https://github.com/migtools/oadp-vmdp/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vmdp) | ✅ | ✅ | [2026-08-27](https://quay.io/repository/konveyor/oadp-vmdp-binaries?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vmdp/blob/oadp-dev/konflux.Dockerfile) |
 
 **filebrowser**
+- :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.40.0`
+- :chart_with_downwards_trend: `github.com/asticode/go-astisub`: `v0.41.0` → `v0.42.0`
 - :chart_with_downwards_trend: `golang.org/x/crypto`: `v0.53.0` → `v0.54.0`
 - :chart_with_downwards_trend: `golang.org/x/image`: `v0.43.0` → `v0.44.0`
-- :chart_with_downwards_trend: `github.com/asticode/go-astisub`: `v0.41.0` → `v0.42.0`
-- :chart_with_downwards_trend: `golang.org/x/text`: `v0.38.0` → `v0.40.0`
 - :x: 4 direct deps downgraded vs upstream
 
 ## :construction: Wave 2 — Velero Integration (0/1)
@@ -36,8 +36,8 @@ _Generated 2026-08-27 02:49 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`8961a5c645c9`](https://github.com/migtools/kopia/commit/8961a5c645c9978ebfcc47b7d363de697a59966c) Merge pull request #45 from redhat-chai-bot/remove-inactive-owners-kopia
 - :chart_with_downwards_trend: `golang.org/x/mod`: `v0.36.0` → `v0.40.0`
 - :chart_with_downwards_trend: `golang.org/x/sys`: `v0.46.0` → `v0.47.0`
-- :chart_with_downwards_trend: `google.golang.org/protobuf`: `v1.36.12-0.20260120151049-f2248ac996af` → `v1.36.12`
 - :chart_with_downwards_trend: `golang.org/x/text`: `v0.37.0` → `v0.41.0`
+- :chart_with_downwards_trend: `google.golang.org/protobuf`: `v1.36.12-0.20260120151049-f2248ac996af` → `v1.36.12`
 - :x: 4 direct deps downgraded vs upstream
 
 ## :construction: Wave 3 — Plugins and Operator (0/7)
@@ -1777,12 +1777,14 @@ _Generated 2026-08-27 02:49 UTC_ | [Rebase Repository](https://github.com/oadp-r
 | [oadp-non-admin](https://github.com/migtools/oadp-non-admin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/oadp-non-admin/tree/rebase-bot-oadp-dev) | [1.26.0](https://github.com/migtools/oadp-non-admin/blob/oadp-dev/go.mod) | ❌ | 0/2 | — | [2026-08-27](https://quay.io/repository/konveyor/oadp-non-admin?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-non-admin/blob/oadp-dev/konflux.Dockerfile) |
 | [openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/openshift-velero-plugin/tree/rebase-bot-oadp-dev) | [1.26.0](https://github.com/openshift/openshift-velero-plugin/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/openshift-velero-plugin) | 0/1 | — | [2026-08-27](https://quay.io/repository/konveyor/openshift-velero-plugin?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/openshift-velero-plugin/blob/oadp-dev/konflux.Dockerfile) |
 | [kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-controller-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-controller-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/kubevirt-datamover-controller/tree/rebase-bot-oadp-dev) | [1.26.0](https://github.com/migtools/kubevirt-datamover-controller/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/kubevirt-datamover-controller) | 0/1 | — | [2026-08-27](https://quay.io/repository/konveyor/kubevirt-datamover-controller?tab=tags) | [rhel_9_golang_1.26](https://github.com/migtools/kubevirt-datamover-controller/blob/oadp-dev/konflux.Dockerfile) |
-| [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-dev) | [1.26.0](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 0/1 | — | [2026-08-27](https://quay.io/repository/konveyor/oadp-vmfr-access-sshd?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-dev/konflux.Dockerfile) |
+| [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-dev](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-dev)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-dev) | — | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-dev) | [1.26.0](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-dev/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 0/1 | — | [2026-08-27](https://quay.io/repository/konveyor/oadp-vmfr-access?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-dev/konflux.Dockerfile) |
 
 **oadp-non-admin**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `110aad0fbb45` → `9240c0bd5605`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `110aad0fbb45` → `77e61402398f`
   - [`63b25d8c364d`](https://github.com/openshift/oadp-operator/commit/63b25d8c364d177374b4f4074ff2d4b037f6cec5) Add uploader-type argument to Velero deployment configuration when configuration.args is used.
   - [`d17bb5840e0a`](https://github.com/openshift/oadp-operator/commit/d17bb5840e0ac99b341d9768997f6c16ad39c50d) add some basic doc re: kopia incremental backup sizes
+  - [`6daf24d003f0`](https://github.com/openshift/oadp-operator/commit/6daf24d003f0a798edc53d837a79ff7d94bc0a51) need an install path for latest openshift-virt in upstream
+  - [`9e90ed35b8fa`](https://github.com/openshift/oadp-operator/commit/9e90ed35b8fa2e84ad12fb7d36f494332f50e227) install the upstream nightly for kubevirt and hco
   - [`d2091b8d27e6`](https://github.com/openshift/oadp-operator/commit/d2091b8d27e6b975144e8ec2bed69b3252d3ae3e) OADP-7943: Fix DPA annotation changes not triggering reconciliation
   - [`080bd053c158`](https://github.com/openshift/oadp-operator/commit/080bd053c158ae1486a0929a3a2a94b0bfc7fa1a) UPSTREAM: <drop>: Updating go modules
   - [`a1ad375c6f99`](https://github.com/openshift/oadp-operator/commit/a1ad375c6f994dc602a883a4f19ccaf143e51509) UPSTREAM: <drop>: update Velero CRDs @ oadp-dev
@@ -1862,8 +1864,11 @@ _Generated 2026-08-27 02:49 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`03630746a78d`](https://github.com/openshift/oadp-operator/commit/03630746a78de471d4e2f179b361b18d0a5e5391) Merge pull request #2406 from kaovilai/fix-hcp-aws-periodic
   - [`cfe50d6db577`](https://github.com/openshift/oadp-operator/commit/cfe50d6db577b04d326e107b86cc2578d74fc99d) Merge pull request #2367 from kaovilai/fix-tool-version-check-oadp-dev
   - [`2409f61d2f16`](https://github.com/openshift/oadp-operator/commit/2409f61d2f16a6c8727aa78c6684db4da6e30612) Merge pull request #2205 from kaovilai/OADP-7943-fix-annotation-reconcile
+  - [`a47668aee466`](https://github.com/openshift/oadp-operator/commit/a47668aee46683f49403dbe156e31158eb0297e9) docs(kubevirt-datamover): clarify virt-freezer hooks are a no-op with KubeVirt DataMover
   - [`d69edd0ad2db`](https://github.com/openshift/oadp-operator/commit/d69edd0ad2db0c82fda3db38afec04848302df80) Merge pull request #2019 from kaovilai/veleroargs-uploaderType
   - [`9240c0bd5605`](https://github.com/openshift/oadp-operator/commit/9240c0bd56053172c505eaf0bc1386ec9ce13fcd) Merge pull request #2161 from weshayutin/kopia_incremental
+  - [`f577af891bf2`](https://github.com/openshift/oadp-operator/commit/f577af891bf21e020f5711beeccf6c152fff8112) Merge pull request #2178 from weshayutin/upstream-virt
+  - [`77e61402398f`](https://github.com/openshift/oadp-operator/commit/77e61402398f229c3649d652318354b54d7406bb) Merge pull request #2414 from shubham-pampattiwar/docs/kdm-freeze-hook-noop
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `2091b09b93bb` → `9835db7cd88f`
   - [`6ea95548d69e`](https://github.com/openshift/velero/commit/6ea95548d69e41744467ed69c634ba7ba8f30ad5) Remove BackupLastSuccessfulTimestampCount, use Metrics() in test
   - [`bfeccba0a849`](https://github.com/openshift/velero/commit/bfeccba0a84958943aae709766c663f73950160d) Move metric reset inside List success block
@@ -2922,12 +2927,7 @@ _Generated 2026-08-27 02:49 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`6f2798f88e67`](https://github.com/migtools/oadp-non-admin/commit/6f2798f88e6745bdcbb6d416ec8ecb19f1e3c572) Merge pull request #372 from migtools/dependabot/github_actions/hadolint/hadolint-action-3.4.0
   - [`018f20c05683`](https://github.com/migtools/oadp-non-admin/commit/018f20c05683a35ec614dc5fc8f7d428c1c3f824) UPSTREAM: <drop>: Updating go modules
   - [`e905f9419212`](https://github.com/migtools/oadp-non-admin/commit/e905f9419212b243b16c7107c3d553931fdc8c7f) Merge pull request #374 from oadp-rebasebot/rebase-bot-oadp-dev
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `d68148204751` → `9240c0bd5605`
-  - [`634b45bfe95b`](https://github.com/openshift/oadp-operator/commit/634b45bfe95b99b33c44daf6bfa3e8199c11f38e) Fix IBU delay on SNO by waiting for CRDs and disabling leader election (#2082)
-  - [`d6c49030c514`](https://github.com/openshift/oadp-operator/commit/d6c49030c51489da3374445300ef0f0c84a2ecf9) Add ConsoleCLIDownload for oadp-cli (#1997)
-  - [`f2ea9938913f`](https://github.com/openshift/oadp-operator/commit/f2ea9938913f7b3618d067da0a8bd9af8e81b323) single container  todo/maria and todo/mongo container (#2081)
-  - [`cd8205654caa`](https://github.com/openshift/oadp-operator/commit/cd8205654caa8682f096a799398ef2c433d965ea) drop OCP 4.15 from PARTNERS.md (#2089)
-  - [`dc29d78ad2c3`](https://github.com/openshift/oadp-operator/commit/dc29d78ad2c36d596b5841fa98eb0cae4f6981b2) kubevirt-datamover-controller deployment (#2087)
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `d68148204751` → `77e61402398f`
   - [`304752e513d0`](https://github.com/openshift/oadp-operator/commit/304752e513d0ae05caf390f67c3812cffe1777d0) update makefile on oadp-dev to work with arm64 (#2084)
   - [`428d3f0b9be9`](https://github.com/openshift/oadp-operator/commit/428d3f0b9be919f9a97f56fe64942adea2aa7a6f) Update manifests after kubevirt datamover phase 4. (#2094)
   - [`fda1bb8473d3`](https://github.com/openshift/oadp-operator/commit/fda1bb8473d3be5f9ba8e7272697283657e31f17) Skip flaky Multiple BSL with custom CA cert e2e tests (#2095)
@@ -2976,6 +2976,8 @@ _Generated 2026-08-27 02:49 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`5427567508f1`](https://github.com/openshift/oadp-operator/commit/5427567508f1ae23a93694da231627ae8714cf13) Merge pull request #2172 from shubham-pampattiwar/fix/pass-datamover-image-env-var
   - [`571befee0cb2`](https://github.com/openshift/oadp-operator/commit/571befee0cb2907ec9f497cefcd6d039cb93ddce) Update error message for missing region in AWS BackupStorageLocation configuration
   - [`18a4526d4618`](https://github.com/openshift/oadp-operator/commit/18a4526d4618758acfa3691a2c5ad9a98a4f198e) Use context-specific error messages for missing BSL region
+  - [`6daf24d003f0`](https://github.com/openshift/oadp-operator/commit/6daf24d003f0a798edc53d837a79ff7d94bc0a51) need an install path for latest openshift-virt in upstream
+  - [`9e90ed35b8fa`](https://github.com/openshift/oadp-operator/commit/9e90ed35b8fa2e84ad12fb7d36f494332f50e227) install the upstream nightly for kubevirt and hco
   - [`9868ffeda4e3`](https://github.com/openshift/oadp-operator/commit/9868ffeda4e34347fa16dd85bcd6737ad78f617c) Add logging support to UpdateBackupStorageLocation function
   - [`ea99f9bdd7d1`](https://github.com/openshift/oadp-operator/commit/ea99f9bdd7d14d8c239ba49ee040edf68773eb81) Fix nil config skipping AWS region auto-detection and checksumAlgorithm
   - [`43ae3b9a3335`](https://github.com/openshift/oadp-operator/commit/43ae3b9a333544b3f46ebb6480cdcd9d5addec3b) Fix test expecting nil config after nil-config initialization
@@ -3171,8 +3173,11 @@ _Generated 2026-08-27 02:49 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`03630746a78d`](https://github.com/openshift/oadp-operator/commit/03630746a78de471d4e2f179b361b18d0a5e5391) Merge pull request #2406 from kaovilai/fix-hcp-aws-periodic
   - [`cfe50d6db577`](https://github.com/openshift/oadp-operator/commit/cfe50d6db577b04d326e107b86cc2578d74fc99d) Merge pull request #2367 from kaovilai/fix-tool-version-check-oadp-dev
   - [`2409f61d2f16`](https://github.com/openshift/oadp-operator/commit/2409f61d2f16a6c8727aa78c6684db4da6e30612) Merge pull request #2205 from kaovilai/OADP-7943-fix-annotation-reconcile
+  - [`a47668aee466`](https://github.com/openshift/oadp-operator/commit/a47668aee46683f49403dbe156e31158eb0297e9) docs(kubevirt-datamover): clarify virt-freezer hooks are a no-op with KubeVirt DataMover
   - [`d69edd0ad2db`](https://github.com/openshift/oadp-operator/commit/d69edd0ad2db0c82fda3db38afec04848302df80) Merge pull request #2019 from kaovilai/veleroargs-uploaderType
   - [`9240c0bd5605`](https://github.com/openshift/oadp-operator/commit/9240c0bd56053172c505eaf0bc1386ec9ce13fcd) Merge pull request #2161 from weshayutin/kopia_incremental
+  - [`f577af891bf2`](https://github.com/openshift/oadp-operator/commit/f577af891bf21e020f5711beeccf6c152fff8112) Merge pull request #2178 from weshayutin/upstream-virt
+  - [`77e61402398f`](https://github.com/openshift/oadp-operator/commit/77e61402398f229c3649d652318354b54d7406bb) Merge pull request #2414 from shubham-pampattiwar/docs/kdm-freeze-hook-noop
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `584cf1148a74` → `9835db7cd88f`
   - [`911cc9eb9e8e`](https://github.com/openshift/velero/commit/911cc9eb9e8ed5aadbb7a85c6acfd8ca2ff38bd9) Fix gofmt alignment in backupReconciler struct
   - [`0f01b534c314`](https://github.com/openshift/velero/commit/0f01b534c314dbdd2378df5dfff93c7e3888f8d2) Remove unused collectGaugeCount, assert surviving label values
@@ -3424,8 +3429,6 @@ _Generated 2026-08-27 02:49 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`50842420d7ce`](https://github.com/openshift/velero/commit/50842420d7ce913f92759a862b594d719aa1a53e) UPSTREAM: <drop>: Updating go modules
   - [`bd5ff20b1307`](https://github.com/openshift/velero/commit/bd5ff20b130765a091f7c459d79cb9d765d258c2) UPSTREAM: <carry>: gofmt alignment fix for install package structs
   - [`9835db7cd88f`](https://github.com/openshift/velero/commit/9835db7cd88f1edee71881250111e6742fcc5c4e) Merge pull request #562 from oadp-rebasebot/rebase-bot-oadp-dev
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `56ba9c6f9c7f` → ``
-- :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-dev): `35c7b5331189` → ``
 - :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-dev): `20bfabbfc7a0` → `8961a5c645c9`
   - [`557940c5241f`](https://github.com/migtools/kopia/commit/557940c5241f0ebdf0e50bf883f040fad15c2612) chore(ci): upgrade to golangci-lint v2.5.0 (#4931)
   - [`9931d1d03c68`](https://github.com/migtools/kopia/commit/9931d1d03c68ab0c43ebfbe57065b81ccc5a09f4) fix(test): use safer t.Setenv (#4974)
@@ -3677,6 +3680,8 @@ _Generated 2026-08-27 02:49 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`81dddf4e925a`](https://github.com/migtools/kopia/commit/81dddf4e925a62b47bf6b2278b1330b911fbc159) Merge pull request #43 from oadp-rebasebot/rebase-bot-oadp-dev
   - [`0da4cb8b42f8`](https://github.com/migtools/kopia/commit/0da4cb8b42f8bdb6a51e1b9be91a7c7e3cfb9a42) Remove inactive users from OWNERS
   - [`8961a5c645c9`](https://github.com/migtools/kopia/commit/8961a5c645c9978ebfcc47b7d363de697a59966c) Merge pull request #45 from redhat-chai-bot/remove-inactive-owners-kopia
+- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `56ba9c6f9c7f` → ``
+- :zap: [openshift/restic](https://github.com/openshift/restic/tree/oadp-dev): `35c7b5331189` → ``
 - :warning: could not resolve 2 internal dep(s)
 
 **oadp-cli**
@@ -3709,7 +3714,7 @@ _Generated 2026-08-27 02:49 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`6f2798f88e67`](https://github.com/migtools/oadp-non-admin/commit/6f2798f88e6745bdcbb6d416ec8ecb19f1e3c572) Merge pull request #372 from migtools/dependabot/github_actions/hadolint/hadolint-action-3.4.0
   - [`018f20c05683`](https://github.com/migtools/oadp-non-admin/commit/018f20c05683a35ec614dc5fc8f7d428c1c3f824) UPSTREAM: <drop>: Updating go modules
   - [`e905f9419212`](https://github.com/migtools/oadp-non-admin/commit/e905f9419212b243b16c7107c3d553931fdc8c7f) Merge pull request #374 from oadp-rebasebot/rebase-bot-oadp-dev
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `f2f8c5ed3c61` → `9240c0bd5605`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-dev): `f2f8c5ed3c61` → `77e61402398f`
   - [`63b25d8c364d`](https://github.com/openshift/oadp-operator/commit/63b25d8c364d177374b4f4074ff2d4b037f6cec5) Add uploader-type argument to Velero deployment configuration when configuration.args is used.
   - [`0bffba7085f2`](https://github.com/openshift/oadp-operator/commit/0bffba7085f24c4f86991129c9a9d78e5898ede3) Align DPA defaultVolumesToFsBackup with Velero backup spec
   - [`3719b241aa47`](https://github.com/openshift/oadp-operator/commit/3719b241aa474b852f785140bf286ad43bbd1bf8) Require region in BSL validation when s3Url is set
@@ -3744,6 +3749,8 @@ _Generated 2026-08-27 02:49 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`5427567508f1`](https://github.com/openshift/oadp-operator/commit/5427567508f1ae23a93694da231627ae8714cf13) Merge pull request #2172 from shubham-pampattiwar/fix/pass-datamover-image-env-var
   - [`571befee0cb2`](https://github.com/openshift/oadp-operator/commit/571befee0cb2907ec9f497cefcd6d039cb93ddce) Update error message for missing region in AWS BackupStorageLocation configuration
   - [`18a4526d4618`](https://github.com/openshift/oadp-operator/commit/18a4526d4618758acfa3691a2c5ad9a98a4f198e) Use context-specific error messages for missing BSL region
+  - [`6daf24d003f0`](https://github.com/openshift/oadp-operator/commit/6daf24d003f0a798edc53d837a79ff7d94bc0a51) need an install path for latest openshift-virt in upstream
+  - [`9e90ed35b8fa`](https://github.com/openshift/oadp-operator/commit/9e90ed35b8fa2e84ad12fb7d36f494332f50e227) install the upstream nightly for kubevirt and hco
   - [`9868ffeda4e3`](https://github.com/openshift/oadp-operator/commit/9868ffeda4e34347fa16dd85bcd6737ad78f617c) Add logging support to UpdateBackupStorageLocation function
   - [`ea99f9bdd7d1`](https://github.com/openshift/oadp-operator/commit/ea99f9bdd7d14d8c239ba49ee040edf68773eb81) Fix nil config skipping AWS region auto-detection and checksumAlgorithm
   - [`43ae3b9a3335`](https://github.com/openshift/oadp-operator/commit/43ae3b9a333544b3f46ebb6480cdcd9d5addec3b) Fix test expecting nil config after nil-config initialization
@@ -3939,8 +3946,11 @@ _Generated 2026-08-27 02:49 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`03630746a78d`](https://github.com/openshift/oadp-operator/commit/03630746a78de471d4e2f179b361b18d0a5e5391) Merge pull request #2406 from kaovilai/fix-hcp-aws-periodic
   - [`cfe50d6db577`](https://github.com/openshift/oadp-operator/commit/cfe50d6db577b04d326e107b86cc2578d74fc99d) Merge pull request #2367 from kaovilai/fix-tool-version-check-oadp-dev
   - [`2409f61d2f16`](https://github.com/openshift/oadp-operator/commit/2409f61d2f16a6c8727aa78c6684db4da6e30612) Merge pull request #2205 from kaovilai/OADP-7943-fix-annotation-reconcile
+  - [`a47668aee466`](https://github.com/openshift/oadp-operator/commit/a47668aee46683f49403dbe156e31158eb0297e9) docs(kubevirt-datamover): clarify virt-freezer hooks are a no-op with KubeVirt DataMover
   - [`d69edd0ad2db`](https://github.com/openshift/oadp-operator/commit/d69edd0ad2db0c82fda3db38afec04848302df80) Merge pull request #2019 from kaovilai/veleroargs-uploaderType
   - [`9240c0bd5605`](https://github.com/openshift/oadp-operator/commit/9240c0bd56053172c505eaf0bc1386ec9ce13fcd) Merge pull request #2161 from weshayutin/kopia_incremental
+  - [`f577af891bf2`](https://github.com/openshift/oadp-operator/commit/f577af891bf21e020f5711beeccf6c152fff8112) Merge pull request #2178 from weshayutin/upstream-virt
+  - [`77e61402398f`](https://github.com/openshift/oadp-operator/commit/77e61402398f229c3649d652318354b54d7406bb) Merge pull request #2414 from shubham-pampattiwar/docs/kdm-freeze-hook-noop
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-dev): `5ef912f438f6` → `9835db7cd88f`
   - [`911cc9eb9e8e`](https://github.com/openshift/velero/commit/911cc9eb9e8ed5aadbb7a85c6acfd8ca2ff38bd9) Fix gofmt alignment in backupReconciler struct
   - [`0f01b534c314`](https://github.com/openshift/velero/commit/0f01b534c314dbdd2378df5dfff93c7e3888f8d2) Remove unused collectGaugeCount, assert surviving label values
