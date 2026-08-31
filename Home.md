@@ -64,7 +64,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [velero-plugin-for-gcp #165](https://github.com/openshift/velero-plugin-for-gcp/pull/165) Wave 3 · **9 days ago**
+> Latest PR: [velero-plugin-for-gcp #165](https://github.com/openshift/velero-plugin-for-gcp/pull/165) Wave 3 · **10 days ago**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.6#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (4/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-47)
