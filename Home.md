@@ -58,13 +58,13 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-9/18 repos ready (50%) | 9 error(s) | :mailbox_with_mail: bot triggered 0 times, 15 opened prs, 10 merged prs
+9/18 repos ready (50%) | 9 error(s) | :mailbox_with_mail: bot triggered 0 times, 17 opened prs, 10 merged prs
 
 :construction: Velero `v1.18.2-rc.2` — 13/14 repos aligned ([details](Rebase-Status-oadp-1.6#velero-tag-alignment))
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [oadp-must-gather #164](https://github.com/openshift/oadp-must-gather/pull/164) Wave 5 · **today**
+> Latest PR: [kubevirt-datamover-plugin #56](https://github.com/migtools/kubevirt-datamover-plugin/pull/56) Wave 5 · **today**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.6#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (4/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-47)
@@ -79,13 +79,15 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 - [velero-plugin-for-gcp #165](https://github.com/openshift/velero-plugin-for-gcp/pull/165) — Wave 3 (2026-08-21)
 - [oadp-non-admin #378](https://github.com/migtools/oadp-non-admin/pull/378) — Wave 4 (2026-09-01)
 - [oadp-must-gather #164](https://github.com/openshift/oadp-must-gather/pull/164) — Wave 5 (2026-09-01)
+- [oadp-cli #260](https://github.com/migtools/oadp-cli/pull/260) — Wave 5 (2026-09-01)
+- [kubevirt-datamover-plugin #56](https://github.com/migtools/kubevirt-datamover-plugin/pull/56) — Wave 5 (2026-09-01)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.6*
-9/18 repos ready (50%) | 9 error(s) | :mailbox_with_mail: bot triggered 0 times, 15 opened prs, 10 merged prs
+9/18 repos ready (50%) | 9 error(s) | :mailbox_with_mail: bot triggered 0 times, 17 opened prs, 10 merged prs
 :construction: Velero v1.18.2-rc.2 — 13/14 repos aligned
 :white_check_mark: No open CVE fix PRs
 
@@ -108,6 +110,10 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
     https://github.com/migtools/oadp-non-admin/pull/378
   • oadp-must-gather #164 — Wave 5 (2026-09-01)
     https://github.com/openshift/oadp-must-gather/pull/164
+  • oadp-cli #260 — Wave 5 (2026-09-01)
+    https://github.com/migtools/oadp-cli/pull/260
+  • kubevirt-datamover-plugin #56 — Wave 5 (2026-09-01)
+    https://github.com/migtools/kubevirt-datamover-plugin/pull/56
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.6
 ```
