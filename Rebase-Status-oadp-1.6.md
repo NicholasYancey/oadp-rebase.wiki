@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-09-02 14:55 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-09-02 18:22 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **4/18 repos ready (22%)** | 14 errors
 
@@ -2478,7 +2478,7 @@ _Generated 2026-09-02 14:55 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`2561b5f76121`](https://github.com/openshift/velero/commit/2561b5f761217094a2d50e9c41989837b7a933a1) Merge pull request #551 from oadp-rebasebot/rebase-bot-oadp-1.6
 
 **kubevirt-datamover-plugin**
-- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-1.6): `7af7b5bbf269` → `8907df45cb0c`
+- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-1.6): `7af7b5bbf269` → `c42f2e30a896`
   - [`3e6da257d7da`](https://github.com/migtools/kubevirt-datamover-controller/commit/3e6da257d7daa0c87edc42c775ec8e209305c8f7) fix: work PVC must be ReadWriteOnce, not the target's AccessModes
   - [`2568352099be`](https://github.com/migtools/kubevirt-datamover-controller/commit/2568352099be72a25e4b212f85c2d3f79ea5265a) test: pin ensureWorkPVC forcing ReadWriteOnce regardless of target AccessModes
   - [`cdcbb668c879`](https://github.com/migtools/kubevirt-datamover-controller/commit/cdcbb668c87977377471cd4015bc5f6d76592ba2) test: pin that a same-restore-name incomplete sibling still blocks the VM flip
@@ -2497,6 +2497,8 @@ _Generated 2026-09-02 14:55 UTC_ | [Rebase Repository](https://github.com/oadp-r
   - [`7eef9e0114e3`](https://github.com/migtools/kubevirt-datamover-controller/commit/7eef9e0114e3b937d2661153afaa96e11c86095a) Merge pull request #214 from openshift-cherrypick-robot/cherry-pick-207-to-oadp-1.6
   - [`88a3fc857427`](https://github.com/migtools/kubevirt-datamover-controller/commit/88a3fc8574273a99c4a482a7050719444c0b2a15) Merge pull request #216 from openshift-cherrypick-robot/cherry-pick-212-to-oadp-1.6
   - [`8907df45cb0c`](https://github.com/migtools/kubevirt-datamover-controller/commit/8907df45cb0cfe23c09e6438bba2a2be2c59f165) Merge pull request #215 from openshift-cherrypick-robot/cherry-pick-208-to-oadp-1.6
+  - [`0b6fa78cf882`](https://github.com/migtools/kubevirt-datamover-controller/commit/0b6fa78cf8827e7a1b6012758791e54f164a4045) [oadp-1.6] add qemu-img dependency and update container labels
+  - [`c42f2e30a896`](https://github.com/migtools/kubevirt-datamover-controller/commit/c42f2e30a8965cb334be5df40024078c8789708d) Merge pull request #220 from PrasadJoshi12/dep
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `9bb8423aba58` → `2561b5f76121`
   - [`25402b620981`](https://github.com/openshift/velero/commit/25402b6209817369f26d906b0a9147d7113eba23) [1.18] Deprecate inactive maintained packages (#9912)
   - [`89e8642d3d92`](https://github.com/openshift/velero/commit/89e8642d3d921aae36cc26f2b59c959c1ecf4420) Fix PodVolumeBackup metadata loss on fs-backup timeout (#9995)
