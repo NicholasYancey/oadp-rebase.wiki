@@ -58,7 +58,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-12/18 repos ready (66%) | 6 error(s) | :mailbox_with_mail: bot triggered 0 times, 25 opened prs, 20 merged prs
+13/18 repos ready (72%) | 5 error(s) | :mailbox_with_mail: bot triggered 0 times, 25 opened prs, 21 merged prs
 
 :white_check_mark: Velero `v1.18.2-rc.2` — all 14 repos aligned
 
@@ -66,13 +66,12 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 > Latest PR: [oadp-non-admin #381](https://github.com/migtools/oadp-non-admin/pull/381) Wave 4 · **today**
 
-- :construction: [Wave 3 — Plugins and Operator (5/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-57)
+- :construction: [Wave 3 — Plugins and Operator (6/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-67)
 - :construction: [Wave 4 — Downstream Controllers (3/4)](Rebase-Status-oadp-1.6#construction-wave-4--downstream-controllers-34)
 - :construction: [Wave 5 — Final Dependents (0/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-03)
 
 **Open rebase PRs:**
 
-- [hypershift-oadp-plugin #307](https://github.com/openshift/hypershift-oadp-plugin/pull/307) — Wave 3 (2026-09-02)
 - [velero-plugin-for-gcp #165](https://github.com/openshift/velero-plugin-for-gcp/pull/165) — Wave 3 (2026-08-21)
 - [oadp-non-admin #381](https://github.com/migtools/oadp-non-admin/pull/381) — Wave 4 (2026-09-03)
 - [oadp-must-gather #164](https://github.com/openshift/oadp-must-gather/pull/164) — Wave 5 (2026-09-01)
@@ -84,18 +83,16 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.6*
-12/18 repos ready (66%) | 6 error(s) | :mailbox_with_mail: bot triggered 0 times, 25 opened prs, 20 merged prs
+13/18 repos ready (72%) | 5 error(s) | :mailbox_with_mail: bot triggered 0 times, 25 opened prs, 21 merged prs
 :white_check_mark: Velero v1.18.2-rc.2 — all 14 repos aligned
 :white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
-  • Wave 3 — Plugins and Operator (5/7)
+  • Wave 3 — Plugins and Operator (6/7)
   • Wave 4 — Downstream Controllers (3/4)
   • Wave 5 — Final Dependents (0/3)
 
 :memo: Open rebase PRs:
-  • hypershift-oadp-plugin #307 — Wave 3 (2026-09-02)
-    https://github.com/openshift/hypershift-oadp-plugin/pull/307
   • velero-plugin-for-gcp #165 — Wave 3 (2026-08-21)
     https://github.com/openshift/velero-plugin-for-gcp/pull/165
   • oadp-non-admin #381 — Wave 4 (2026-09-03)
