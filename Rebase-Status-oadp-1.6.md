@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-09-04 18:00 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-09-04 20:41 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **3/18 repos ready (16%)** | 15 errors
 
@@ -801,7 +801,7 @@ All 14 repos pinned at or after `v1.18.2-rc.2` (`c253c7fe37d7`)
   - [`9d3c597548ee`](https://github.com/migtools/kopia/commit/9d3c597548ee32aef8936fe22e9518bc695b2e83) Merge pull request #50 from redhat-chai-bot/add-PrasadJoshi12-owners-1.6-kopia
 
 **kubevirt-datamover-plugin**
-- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-1.6): `7af7b5bbf269` → `6ba3c5ae12ed`
+- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-1.6): `7af7b5bbf269` → `32cbc5862e08`
   - [`3e6da257d7da`](https://github.com/migtools/kubevirt-datamover-controller/commit/3e6da257d7daa0c87edc42c775ec8e209305c8f7) fix: work PVC must be ReadWriteOnce, not the target's AccessModes
   - [`2568352099be`](https://github.com/migtools/kubevirt-datamover-controller/commit/2568352099be72a25e4b212f85c2d3f79ea5265a) test: pin ensureWorkPVC forcing ReadWriteOnce regardless of target AccessModes
   - [`cdcbb668c879`](https://github.com/migtools/kubevirt-datamover-controller/commit/cdcbb668c87977377471cd4015bc5f6d76592ba2) test: pin that a same-restore-name incomplete sibling still blocks the VM flip
@@ -829,6 +829,10 @@ All 14 repos pinned at or after `v1.18.2-rc.2` (`c253c7fe37d7`)
   - [`b14808e23fba`](https://github.com/migtools/kubevirt-datamover-controller/commit/b14808e23fba760966644dbda1d09e018b8e2ddf) Merge pull request #225 from oadp-rebasebot/rebase-bot-oadp-1.6
   - [`13b8905a39c3`](https://github.com/migtools/kubevirt-datamover-controller/commit/13b8905a39c34361683a70bf3f48520eb85764b1) Add PrasadJoshi12 as approver and reviewer
   - [`6ba3c5ae12ed`](https://github.com/migtools/kubevirt-datamover-controller/commit/6ba3c5ae12ed0d83c512129dbb1bb89e27112914) Merge pull request #228 from redhat-chai-bot/add-PrasadJoshi12-owners-1.6
+  - [`f3b1569e855d`](https://github.com/migtools/kubevirt-datamover-controller/commit/f3b1569e855d54905967e54050469764a5b23165) Add VMI guest-agent-based quiesce detection with explicit override
+  - [`a76d38216b46`](https://github.com/migtools/kubevirt-datamover-controller/commit/a76d38216b46064f60fefc619fa20692ebae62e6) Address code review: use consistent log level for quiesce decision
+  - [`cae072ff2a88`](https://github.com/migtools/kubevirt-datamover-controller/commit/cae072ff2a88fd73bbde9755408388fbb4d361be) fix: address PR #218 review feedback on quiesce override
+  - [`32cbc5862e08`](https://github.com/migtools/kubevirt-datamover-controller/commit/32cbc5862e08d7303a13392030fc49554588fc39) Merge pull request #230 from sseago/vmi-guest-agent-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `9bb8423aba58` → `e81ee90062e6`
   - [`25402b620981`](https://github.com/openshift/velero/commit/25402b6209817369f26d906b0a9147d7113eba23) [1.18] Deprecate inactive maintained packages (#9912)
   - [`89e8642d3d92`](https://github.com/openshift/velero/commit/89e8642d3d921aae36cc26f2b59c959c1ecf4420) Fix PodVolumeBackup metadata loss on fs-backup timeout (#9995)
