@@ -107,37 +107,31 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.5](Rebase-Status-oadp-1.5)
 
-12/13 repos ready (92%) | 1 error(s) | :mailbox_with_mail: bot triggered 0 times, 48 opened prs, 30 merged prs
+13/13 repos ready (100%) | :mailbox_with_mail: bot triggered 0 times, 48 opened prs, 31 merged prs
 
 :white_check_mark: Velero `v1.16.2` — all 11 repos aligned
 
-:shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.5#shield-open-cve-fix-prs-1)
+:white_check_mark: No open CVE fix PRs
 
-> Latest PR: [hypershift-oadp-plugin #310](https://github.com/openshift/hypershift-oadp-plugin/pull/310) Wave 3 · **3 days ago**
+> Latest PR: [hypershift-oadp-plugin #283](https://github.com/openshift/hypershift-oadp-plugin/pull/283) Wave 3 · **69 days ago**
 
-- :construction: [Wave 3 — Plugins and Operator (6/7)](Rebase-Status-oadp-1.5#construction-wave-3--plugins-and-operator-67)
 
 **Open rebase PRs:**
 
-- [hypershift-oadp-plugin #310](https://github.com/openshift/hypershift-oadp-plugin/pull/310) — Wave 3 (2026-09-04)
+- [hypershift-oadp-plugin #283](https://github.com/openshift/hypershift-oadp-plugin/pull/283) — Wave 3 (2026-06-30)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.5*
-12/13 repos ready (92%) | 1 error(s) | :mailbox_with_mail: bot triggered 0 times, 48 opened prs, 30 merged prs
+13/13 repos ready (100%) | :mailbox_with_mail: bot triggered 0 times, 48 opened prs, 31 merged prs
 :white_check_mark: Velero v1.16.2 — all 11 repos aligned
-:shield: 1 open CVE fix PR(s)
-  • openshift/hypershift-oadp-plugin #310 — Fix 4 CVEs (CVE-2026-46600, CVE-2026-56852, GHSA-hrxh-6v49-42gf, ...)
-    https://github.com/openshift/hypershift-oadp-plugin/pull/310
-
-:construction: Waves needing attention:
-  • Wave 3 — Plugins and Operator (6/7)
+:white_check_mark: No open CVE fix PRs
 
 :memo: Open rebase PRs:
-  • hypershift-oadp-plugin #310 — Wave 3 (2026-09-04)
-    https://github.com/openshift/hypershift-oadp-plugin/pull/310
+  • hypershift-oadp-plugin #283 — Wave 3 (2026-06-30)
+    https://github.com/openshift/hypershift-oadp-plugin/pull/283
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.5
 ```
@@ -209,6 +203,12 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 ---
 
 ## Completed Rebase Cycles
+
+### oadp-1.5
+
+| Date | Score | Triggered | Opened | Merged |
+|------|-------|-----------|--------|--------|
+| 2026-09-07 | 13/13 repos ready (100%) | 0 | 48 | 31 |
 
 ### oadp-1.4
 
