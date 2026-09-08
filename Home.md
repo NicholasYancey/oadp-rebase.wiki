@@ -64,7 +64,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [kubevirt-datamover-plugin #56](https://github.com/migtools/kubevirt-datamover-plugin/pull/56) Wave 5 · **6 days ago**
+> Latest PR: [kubevirt-datamover-plugin #56](https://github.com/migtools/kubevirt-datamover-plugin/pull/56) Wave 5 · **7 days ago**
 
 - :construction: [Wave 2 — Velero Integration (0/1)](Rebase-Status-oadp-1.6#construction-wave-2--velero-integration-01)
 - :construction: [Wave 3 — Plugins and Operator (1/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-17)
@@ -107,21 +107,31 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.5](Rebase-Status-oadp-1.5)
 
-13/13 repos ready (100%) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
+13/13 repos ready (100%) | :mailbox_with_mail: bot triggered 0 times, 1 opened prs, 0 merged prs
 
 :white_check_mark: Velero `v1.16.2` — all 11 repos aligned
 
 :white_check_mark: No open CVE fix PRs
 
+> Latest PR: [kubevirt-velero-plugin #90](https://github.com/migtools/kubevirt-velero-plugin/pull/90) Wave 3 · **today**
+
+
+**Open rebase PRs:**
+
+- [kubevirt-velero-plugin #90](https://github.com/migtools/kubevirt-velero-plugin/pull/90) — Wave 3 (2026-09-08)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.5*
-13/13 repos ready (100%) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
+13/13 repos ready (100%) | :mailbox_with_mail: bot triggered 0 times, 1 opened prs, 0 merged prs
 :white_check_mark: Velero v1.16.2 — all 11 repos aligned
 :white_check_mark: No open CVE fix PRs
+
+:memo: Open rebase PRs:
+  • kubevirt-velero-plugin #90 — Wave 3 (2026-09-08)
+    https://github.com/migtools/kubevirt-velero-plugin/pull/90
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.5
 ```
@@ -198,6 +208,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 | Date | Score | Triggered | Opened | Merged |
 |------|-------|-----------|--------|--------|
+| 2026-09-08 | 13/13 repos ready (100%) | 0 | 1 | 0 |
 | 2026-09-07 | 13/13 repos ready (100%) | 0 | 48 | 31 |
 
 ### oadp-1.4
