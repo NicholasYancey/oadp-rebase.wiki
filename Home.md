@@ -113,12 +113,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [hypershift-oadp-plugin #283](https://github.com/openshift/hypershift-oadp-plugin/pull/283) Wave 3 · **69 days ago**
-
-
-**Open rebase PRs:**
-
-- [hypershift-oadp-plugin #283](https://github.com/openshift/hypershift-oadp-plugin/pull/283) — Wave 3 (2026-06-30)
 
 <details>
 <summary>Copy</summary>
@@ -128,10 +122,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 13/13 repos ready (100%) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
 :white_check_mark: Velero v1.16.2 — all 11 repos aligned
 :white_check_mark: No open CVE fix PRs
-
-:memo: Open rebase PRs:
-  • hypershift-oadp-plugin #283 — Wave 3 (2026-06-30)
-    https://github.com/openshift/hypershift-oadp-plugin/pull/283
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.5
 ```
