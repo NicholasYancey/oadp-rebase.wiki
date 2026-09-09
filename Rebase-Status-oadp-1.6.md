@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-09-09 16:59 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-09-09 19:38 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **4/18 repos ready (22%)** | 14 errors
 
@@ -391,6 +391,9 @@ All 14 repos pinned at or after `v1.18.2-rc.2` (`c253c7fe37d7`)
   - [`2561b5f76121`](https://github.com/openshift/velero/commit/2561b5f761217094a2d50e9c41989837b7a933a1) Merge pull request #551 from oadp-rebasebot/rebase-bot-oadp-1.6
   - [`4c6ad49e6179`](https://github.com/openshift/velero/commit/4c6ad49e6179fc41abe34b2d4672ba6b351a6e6e) Add PrasadJoshi12 as approver and reviewer
   - [`e81ee90062e6`](https://github.com/openshift/velero/commit/e81ee90062e6e01f3bf5f61ef4d70aacc11a9494) Merge pull request #571 from redhat-chai-bot/add-PrasadJoshi12-owners-1.6
+- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.6): `9ee940e2e48c` → `9d3c597548ee`
+  - [`9de4e322ed0b`](https://github.com/migtools/kopia/commit/9de4e322ed0bada6bfdd7176bc75c35500943766) Add PrasadJoshi12 as approver and reviewer
+  - [`9d3c597548ee`](https://github.com/migtools/kopia/commit/9d3c597548ee32aef8936fe22e9518bc695b2e83) Merge pull request #50 from redhat-chai-bot/add-PrasadJoshi12-owners-1.6-kopia
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `9bb8423aba58` → `e81ee90062e6`
   - [`25402b620981`](https://github.com/openshift/velero/commit/25402b6209817369f26d906b0a9147d7113eba23) [1.18] Deprecate inactive maintained packages (#9912)
   - [`89e8642d3d92`](https://github.com/openshift/velero/commit/89e8642d3d921aae36cc26f2b59c959c1ecf4420) Fix PodVolumeBackup metadata loss on fs-backup timeout (#9995)
@@ -547,9 +550,6 @@ All 14 repos pinned at or after `v1.18.2-rc.2` (`c253c7fe37d7`)
   - [`2561b5f76121`](https://github.com/openshift/velero/commit/2561b5f761217094a2d50e9c41989837b7a933a1) Merge pull request #551 from oadp-rebasebot/rebase-bot-oadp-1.6
   - [`4c6ad49e6179`](https://github.com/openshift/velero/commit/4c6ad49e6179fc41abe34b2d4672ba6b351a6e6e) Add PrasadJoshi12 as approver and reviewer
   - [`e81ee90062e6`](https://github.com/openshift/velero/commit/e81ee90062e6e01f3bf5f61ef4d70aacc11a9494) Merge pull request #571 from redhat-chai-bot/add-PrasadJoshi12-owners-1.6
-- :zap: [migtools/kopia](https://github.com/migtools/kopia/tree/oadp-1.6): `9ee940e2e48c` → `9d3c597548ee`
-  - [`9de4e322ed0b`](https://github.com/migtools/kopia/commit/9de4e322ed0bada6bfdd7176bc75c35500943766) Add PrasadJoshi12 as approver and reviewer
-  - [`9d3c597548ee`](https://github.com/migtools/kopia/commit/9d3c597548ee32aef8936fe22e9518bc695b2e83) Merge pull request #50 from redhat-chai-bot/add-PrasadJoshi12-owners-1.6-kopia
 
 **oadp-cli**
 - :zap: [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin/tree/oadp-1.6): `f7afa6bd12fc` → `25e079bce7ab`
@@ -583,7 +583,7 @@ All 14 repos pinned at or after `v1.18.2-rc.2` (`c253c7fe37d7`)
   - [`9d3c597548ee`](https://github.com/migtools/kopia/commit/9d3c597548ee32aef8936fe22e9518bc695b2e83) Merge pull request #50 from redhat-chai-bot/add-PrasadJoshi12-owners-1.6-kopia
 
 **kubevirt-datamover-plugin**
-- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-1.6): `4d3903ae4508` → `32cbc5862e08`
+- :zap: [migtools/kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/tree/oadp-1.6): `4d3903ae4508` → `884ff0a4f401`
   - [`b7554b32d41b`](https://github.com/migtools/kubevirt-datamover-controller/commit/b7554b32d41bb16796cf7cf1298e36b7cb4a9933) UPSTREAM: <drop>: Updating go modules
   - [`50ee298b7afd`](https://github.com/migtools/kubevirt-datamover-controller/commit/50ee298b7afda0b67126d5a4a1cea70f72301e1e) Merge branch 'oadp-1.6' into rebase-bot-oadp-1.6
   - [`b14808e23fba`](https://github.com/migtools/kubevirt-datamover-controller/commit/b14808e23fba760966644dbda1d09e018b8e2ddf) Merge pull request #225 from oadp-rebasebot/rebase-bot-oadp-1.6
@@ -593,6 +593,8 @@ All 14 repos pinned at or after `v1.18.2-rc.2` (`c253c7fe37d7`)
   - [`a76d38216b46`](https://github.com/migtools/kubevirt-datamover-controller/commit/a76d38216b46064f60fefc619fa20692ebae62e6) Address code review: use consistent log level for quiesce decision
   - [`cae072ff2a88`](https://github.com/migtools/kubevirt-datamover-controller/commit/cae072ff2a88fd73bbde9755408388fbb4d361be) fix: address PR #218 review feedback on quiesce override
   - [`32cbc5862e08`](https://github.com/migtools/kubevirt-datamover-controller/commit/32cbc5862e08d7303a13392030fc49554588fc39) Merge pull request #230 from sseago/vmi-guest-agent-1.6
+  - [`d69027e0d4d3`](https://github.com/migtools/kubevirt-datamover-controller/commit/d69027e0d4d3e94d06c3c5c982071dc7db6977ad) Updated annotation name for consistency with naming conventions
+  - [`884ff0a4f401`](https://github.com/migtools/kubevirt-datamover-controller/commit/884ff0a4f40115c5529156dd7fee43b3342a54fb) Merge pull request #231 from openshift-cherrypick-robot/cherry-pick-229-to-oadp-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `2561b5f76121` → `e81ee90062e6`
   - [`4c6ad49e6179`](https://github.com/openshift/velero/commit/4c6ad49e6179fc41abe34b2d4672ba6b351a6e6e) Add PrasadJoshi12 as approver and reviewer
   - [`e81ee90062e6`](https://github.com/openshift/velero/commit/e81ee90062e6e01f3bf5f61ef4d70aacc11a9494) Merge pull request #571 from redhat-chai-bot/add-PrasadJoshi12-owners-1.6
