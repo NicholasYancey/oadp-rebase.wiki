@@ -124,7 +124,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.4](Rebase-Status-oadp-1.4)
 
-2/11 repos ready (18%) | 9 error(s) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
+2/11 repos ready (18%) | 9 error(s)
 
 :white_check_mark: Velero `v1.14.0` — all 9 repos aligned
 
@@ -139,7 +139,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.4*
-2/11 repos ready (18%) | 9 error(s) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
+2/11 repos ready (18%) | 9 error(s)
 :white_check_mark: Velero v1.14.0 — all 9 repos aligned
 :white_check_mark: No open CVE fix PRs
 
@@ -155,7 +155,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.3](Rebase-Status-oadp-1.3)
 
-2/10 repos ready (20%) | 8 error(s) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
+2/10 repos ready (20%) | 8 error(s)
 
 :white_check_mark: Velero `v1.12.4` — all 8 repos aligned
 
@@ -170,7 +170,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.3*
-2/10 repos ready (20%) | 8 error(s) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
+2/10 repos ready (20%) | 8 error(s)
 :white_check_mark: Velero v1.12.4 — all 8 repos aligned
 :white_check_mark: No open CVE fix PRs
 
