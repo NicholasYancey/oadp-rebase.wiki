@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-09-15 21:54 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-09-15 23:55 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **4/18 repos ready (22%)** | 14 errors
 
@@ -104,7 +104,7 @@ All 14 repos pinned at or after `v1.18.2-rc.2` (`c253c7fe37d7`)
 | [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 0/1 | — | [2026-09-15](https://quay.io/repository/konveyor/oadp-vmfr-access?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/konflux.Dockerfile) |
 
 **oadp-non-admin**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `bbd94e2895e1` → `6a24d211b0e0`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `bbd94e2895e1` → `00301f5a6bbb`
   - [`b73d32ddb91e`](https://github.com/openshift/oadp-operator/commit/b73d32ddb91ee9f9cde3ca57bc879208534a87e6) Pass --log-level to NodeAgent DaemonSet container args
   - [`db401c549ff5`](https://github.com/openshift/oadp-operator/commit/db401c549ff5a6808829664c75e0657d8c33e1e5) fix: only set region in BSL config for AWS CloudStorage Limit region propagation from CloudStorage to BackupStorageLocation config to AWS provider only, since region in BSL config is not supported for GCP/Azure in this path.
   - [`42c39fa53516`](https://github.com/openshift/oadp-operator/commit/42c39fa53516271bb96557fb03ae5ae273fe41a0) Fix unit tests
@@ -126,6 +126,8 @@ All 14 repos pinned at or after `v1.18.2-rc.2` (`c253c7fe37d7`)
   - [`5015bb9688c9`](https://github.com/openshift/oadp-operator/commit/5015bb9688c9550512857d5bdfbe8e33c7291c80) Merge pull request #2444 from openshift-cherrypick-robot/cherry-pick-2234-to-oadp-1.6
   - [`f03010dcaf94`](https://github.com/openshift/oadp-operator/commit/f03010dcaf94e79b80655c35854eeb7dc2ce301b) fix: don't check VEP-25 CRDs before the feature gate that creates them
   - [`6a24d211b0e0`](https://github.com/openshift/oadp-operator/commit/6a24d211b0e0c80eda01e4db66401c8da18788c2) Merge pull request #2447 from openshift-cherrypick-robot/cherry-pick-2445-to-oadp-1.6
+  - [`1a8f32845957`](https://github.com/openshift/oadp-operator/commit/1a8f328459570be2ffc098e31be46f798837a082) chore(deps): migrate MinIO image registry from Docker Hub to Quay
+  - [`00301f5a6bbb`](https://github.com/openshift/oadp-operator/commit/00301f5a6bbbe183d662f70d1cd4d1293ce8f196) Merge pull request #2449 from openshift-cherrypick-robot/cherry-pick-2448-to-oadp-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `2561b5f76121` → `e81ee90062e6`
   - [`4c6ad49e6179`](https://github.com/openshift/velero/commit/4c6ad49e6179fc41abe34b2d4672ba6b351a6e6e) Add PrasadJoshi12 as approver and reviewer
   - [`e81ee90062e6`](https://github.com/openshift/velero/commit/e81ee90062e6e01f3bf5f61ef4d70aacc11a9494) Merge pull request #571 from redhat-chai-bot/add-PrasadJoshi12-owners-1.6
@@ -172,7 +174,7 @@ All 14 repos pinned at or after `v1.18.2-rc.2` (`c253c7fe37d7`)
   - [`f9dd58b88f6f`](https://github.com/migtools/oadp-non-admin/commit/f9dd58b88f6fc7f9a363bd1cd964a9d822234f0c) Add PrasadJoshi12 as approver and reviewer
   - [`6388e02cb152`](https://github.com/migtools/oadp-non-admin/commit/6388e02cb152f3ca8352aef7f75f66f281e3509c) Merge pull request #381 from oadp-rebasebot/rebase-bot-oadp-1.6
   - [`25e079bce7ab`](https://github.com/migtools/oadp-non-admin/commit/25e079bce7ab4fa50dd489512d8661f7085dcf25) Merge pull request #382 from redhat-chai-bot/add-PrasadJoshi12-owners-1.6
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `f72da482f222` → `6a24d211b0e0`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `f72da482f222` → `00301f5a6bbb`
   - [`182d32c1bf08`](https://github.com/openshift/oadp-operator/commit/182d32c1bf08052fd68801b3bb6cb15daf15e7fd) fix: check errors.IsNotFound before failing DaemonSet delete in NodeAgent reconcile
   - [`1d05fc84ea2d`](https://github.com/openshift/oadp-operator/commit/1d05fc84ea2d2277d55bc6bdeb42fa7e770b6a6d) UPSTREAM: <drop>: Updating go modules
   - [`a471adbd65b0`](https://github.com/openshift/oadp-operator/commit/a471adbd65b0b4eba5605c7429b5f62b958d0180) Bump CSV metadata to v1.6.2
@@ -249,6 +251,8 @@ All 14 repos pinned at or after `v1.18.2-rc.2` (`c253c7fe37d7`)
   - [`5015bb9688c9`](https://github.com/openshift/oadp-operator/commit/5015bb9688c9550512857d5bdfbe8e33c7291c80) Merge pull request #2444 from openshift-cherrypick-robot/cherry-pick-2234-to-oadp-1.6
   - [`f03010dcaf94`](https://github.com/openshift/oadp-operator/commit/f03010dcaf94e79b80655c35854eeb7dc2ce301b) fix: don't check VEP-25 CRDs before the feature gate that creates them
   - [`6a24d211b0e0`](https://github.com/openshift/oadp-operator/commit/6a24d211b0e0c80eda01e4db66401c8da18788c2) Merge pull request #2447 from openshift-cherrypick-robot/cherry-pick-2445-to-oadp-1.6
+  - [`1a8f32845957`](https://github.com/openshift/oadp-operator/commit/1a8f328459570be2ffc098e31be46f798837a082) chore(deps): migrate MinIO image registry from Docker Hub to Quay
+  - [`00301f5a6bbb`](https://github.com/openshift/oadp-operator/commit/00301f5a6bbbe183d662f70d1cd4d1293ce8f196) Merge pull request #2449 from openshift-cherrypick-robot/cherry-pick-2448-to-oadp-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `9bb8423aba58` → `e81ee90062e6`
   - [`25402b620981`](https://github.com/openshift/velero/commit/25402b6209817369f26d906b0a9147d7113eba23) [1.18] Deprecate inactive maintained packages (#9912)
   - [`89e8642d3d92`](https://github.com/openshift/velero/commit/89e8642d3d921aae36cc26f2b59c959c1ecf4420) Fix PodVolumeBackup metadata loss on fs-backup timeout (#9995)
@@ -574,7 +578,7 @@ All 14 repos pinned at or after `v1.18.2-rc.2` (`c253c7fe37d7`)
   - [`f9dd58b88f6f`](https://github.com/migtools/oadp-non-admin/commit/f9dd58b88f6fc7f9a363bd1cd964a9d822234f0c) Add PrasadJoshi12 as approver and reviewer
   - [`6388e02cb152`](https://github.com/migtools/oadp-non-admin/commit/6388e02cb152f3ca8352aef7f75f66f281e3509c) Merge pull request #381 from oadp-rebasebot/rebase-bot-oadp-1.6
   - [`25e079bce7ab`](https://github.com/migtools/oadp-non-admin/commit/25e079bce7ab4fa50dd489512d8661f7085dcf25) Merge pull request #382 from redhat-chai-bot/add-PrasadJoshi12-owners-1.6
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `bbd94e2895e1` → `6a24d211b0e0`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `bbd94e2895e1` → `00301f5a6bbb`
   - [`b73d32ddb91e`](https://github.com/openshift/oadp-operator/commit/b73d32ddb91ee9f9cde3ca57bc879208534a87e6) Pass --log-level to NodeAgent DaemonSet container args
   - [`db401c549ff5`](https://github.com/openshift/oadp-operator/commit/db401c549ff5a6808829664c75e0657d8c33e1e5) fix: only set region in BSL config for AWS CloudStorage Limit region propagation from CloudStorage to BackupStorageLocation config to AWS provider only, since region in BSL config is not supported for GCP/Azure in this path.
   - [`42c39fa53516`](https://github.com/openshift/oadp-operator/commit/42c39fa53516271bb96557fb03ae5ae273fe41a0) Fix unit tests
@@ -596,6 +600,8 @@ All 14 repos pinned at or after `v1.18.2-rc.2` (`c253c7fe37d7`)
   - [`5015bb9688c9`](https://github.com/openshift/oadp-operator/commit/5015bb9688c9550512857d5bdfbe8e33c7291c80) Merge pull request #2444 from openshift-cherrypick-robot/cherry-pick-2234-to-oadp-1.6
   - [`f03010dcaf94`](https://github.com/openshift/oadp-operator/commit/f03010dcaf94e79b80655c35854eeb7dc2ce301b) fix: don't check VEP-25 CRDs before the feature gate that creates them
   - [`6a24d211b0e0`](https://github.com/openshift/oadp-operator/commit/6a24d211b0e0c80eda01e4db66401c8da18788c2) Merge pull request #2447 from openshift-cherrypick-robot/cherry-pick-2445-to-oadp-1.6
+  - [`1a8f32845957`](https://github.com/openshift/oadp-operator/commit/1a8f328459570be2ffc098e31be46f798837a082) chore(deps): migrate MinIO image registry from Docker Hub to Quay
+  - [`00301f5a6bbb`](https://github.com/openshift/oadp-operator/commit/00301f5a6bbbe183d662f70d1cd4d1293ce8f196) Merge pull request #2449 from openshift-cherrypick-robot/cherry-pick-2448-to-oadp-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `2561b5f76121` → `e81ee90062e6`
   - [`4c6ad49e6179`](https://github.com/openshift/velero/commit/4c6ad49e6179fc41abe34b2d4672ba6b351a6e6e) Add PrasadJoshi12 as approver and reviewer
   - [`e81ee90062e6`](https://github.com/openshift/velero/commit/e81ee90062e6e01f3bf5f61ef4d70aacc11a9494) Merge pull request #571 from redhat-chai-bot/add-PrasadJoshi12-owners-1.6
