@@ -1,8 +1,8 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-09-23 08:21 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-09-23 14:02 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
-**8/18 repos ready (44%)** | 10 errors
+**10/18 repos ready (55%)** | 8 errors
 
 ### :white_check_mark: Velero Tag Alignment
 
@@ -16,13 +16,13 @@ All 14 repos pinned at or after `v1.18.2-rc.2` (`c253c7fe37d7`)
 | [migtools/oadp-cli](https://github.com/migtools/oadp-cli) | [`e81ee90062e6`](https://github.com/openshift/velero/commit/e81ee90062e6) | :white_check_mark: |
 | [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin) | [`e81ee90062e6`](https://github.com/openshift/velero/commit/e81ee90062e6) | :white_check_mark: |
 | [migtools/oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore) | [`e81ee90062e6`](https://github.com/openshift/velero/commit/e81ee90062e6) | :white_check_mark: |
-| [openshift/hypershift-oadp-plugin](https://github.com/openshift/hypershift-oadp-plugin) | [`e81ee90062e6`](https://github.com/openshift/velero/commit/e81ee90062e6) | :white_check_mark: |
+| [openshift/hypershift-oadp-plugin](https://github.com/openshift/hypershift-oadp-plugin) | [`4365110ccbf8`](https://github.com/openshift/velero/commit/4365110ccbf8) | :white_check_mark: |
 | [openshift/oadp-must-gather](https://github.com/openshift/oadp-must-gather) | [`e81ee90062e6`](https://github.com/openshift/velero/commit/e81ee90062e6) | :white_check_mark: |
 | [openshift/oadp-operator](https://github.com/openshift/oadp-operator) | [`e81ee90062e6`](https://github.com/openshift/velero/commit/e81ee90062e6) | :white_check_mark: |
 | [openshift/openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin) | [`e81ee90062e6`](https://github.com/openshift/velero/commit/e81ee90062e6) | :white_check_mark: |
 | [openshift/velero-plugin-for-aws](https://github.com/openshift/velero-plugin-for-aws) | [`4365110ccbf8`](https://github.com/openshift/velero/commit/4365110ccbf8) | :white_check_mark: |
 | [openshift/velero-plugin-for-gcp](https://github.com/openshift/velero-plugin-for-gcp) | [`4365110ccbf8`](https://github.com/openshift/velero/commit/4365110ccbf8) | :white_check_mark: |
-| [openshift/velero-plugin-for-legacy-aws](https://github.com/openshift/velero-plugin-for-legacy-aws) | [`e81ee90062e6`](https://github.com/openshift/velero/commit/e81ee90062e6) | :white_check_mark: |
+| [openshift/velero-plugin-for-legacy-aws](https://github.com/openshift/velero-plugin-for-legacy-aws) | [`4365110ccbf8`](https://github.com/openshift/velero/commit/4365110ccbf8) | :white_check_mark: |
 | [openshift/velero-plugin-for-microsoft-azure](https://github.com/openshift/velero-plugin-for-microsoft-azure) | [`4365110ccbf8`](https://github.com/openshift/velero/commit/4365110ccbf8) | :white_check_mark: |
 
 
@@ -48,113 +48,17 @@ All 14 repos pinned at or after `v1.18.2-rc.2` (`c253c7fe37d7`)
 | --- | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | [velero](https://github.com/openshift/velero/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.18.2-rc.2](https://github.com/velero-io/velero/tree/v1.18.2-rc.2) | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/velero/tree/rebase-bot-oadp-1.6) | [1.26.0](https://github.com/openshift/velero/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero) | 2/2 | ✅ | [2026-09-23](https://quay.io/repository/konveyor/velero?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/velero/blob/oadp-1.6/konflux.Dockerfile) |
 
-## :construction: Wave 3 — Plugins and Operator (4/7)
+## :construction: Wave 3 — Plugins and Operator (6/7)
 
 | Component | Upstream | Rebase CI | PR | Rebase | Go | CI | Deps | Drift | Quay | Konflux |
 | --- | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | [kubevirt-velero-plugin](https://github.com/migtools/kubevirt-velero-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v0.9.0](https://github.com/kubevirt/kubevirt-velero-plugin/tree/v0.9.0) | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-velero-plugin-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-velero-plugin-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/kubevirt-velero-plugin/tree/rebase-bot-oadp-1.6) | [1.26.0](https://github.com/migtools/kubevirt-velero-plugin/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/kubevirt-velero-plugin) | 1/1 | ✅ | [2026-09-23](https://quay.io/repository/konveyor/kubevirt-velero-plugin?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/kubevirt-velero-plugin/blob/oadp-1.6/konflux.Dockerfile) |
-| [hypershift-oadp-plugin](https://github.com/openshift/hypershift-oadp-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-hypershift-oadp-plugin-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-hypershift-oadp-plugin-oadp-1-6) | [#315](https://github.com/openshift/hypershift-oadp-plugin/pull/315) | [✅](https://github.com/oadp-rebasebot/hypershift-oadp-plugin/tree/rebase-bot-oadp-1.6) | [1.26](https://github.com/openshift/hypershift-oadp-plugin/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/hypershift-oadp-plugin) | 0/1 | — | [2026-09-23](https://quay.io/repository/konveyor/hypershift-oadp-plugin?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/hypershift-oadp-plugin/blob/oadp-1.6/konflux.Dockerfile) |
+| [hypershift-oadp-plugin](https://github.com/openshift/hypershift-oadp-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-hypershift-oadp-plugin-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-hypershift-oadp-plugin-oadp-1-6) | [#314](https://github.com/openshift/hypershift-oadp-plugin/pull/314) | [✅](https://github.com/oadp-rebasebot/hypershift-oadp-plugin/tree/rebase-bot-oadp-1.6) | [1.26.0](https://github.com/openshift/hypershift-oadp-plugin/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/hypershift-oadp-plugin) | 1/1 | — | [2026-09-23](https://quay.io/repository/konveyor/hypershift-oadp-plugin?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/hypershift-oadp-plugin/blob/oadp-1.6/konflux.Dockerfile) |
 | [oadp-operator](https://github.com/openshift/oadp-operator/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-oadp-operator-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-oadp-operator-oadp-1-6) | [#2465](https://github.com/openshift/oadp-operator/pull/2465) | [✅](https://github.com/oadp-rebasebot/oadp-operator/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/openshift/oadp-operator/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/oadp-operator) | 0/2 | — | [2026-09-23](https://quay.io/repository/konveyor/oadp-operator?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/oadp-operator/blob/oadp-1.6/konflux.Dockerfile) |
 | [velero-plugin-for-aws](https://github.com/openshift/velero-plugin-for-aws/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.14.1](https://github.com/velero-io/velero-plugin-for-aws/tree/v1.14.1) | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-plugin-for-aws-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-plugin-for-aws-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/velero-plugin-for-aws/tree/rebase-bot-oadp-1.6) | [1.26.0](https://github.com/openshift/velero-plugin-for-aws/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero-plugin-for-aws) | 1/1 | ✅ | [2026-09-23](https://quay.io/repository/konveyor/velero-plugin-for-aws?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/velero-plugin-for-aws/blob/oadp-1.6/konflux.Dockerfile) |
-| [velero-plugin-for-legacy-aws](https://github.com/openshift/velero-plugin-for-legacy-aws/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-plugin-for-legacy-aws-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-plugin-for-legacy-aws-oadp-1-6) | [#86](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/86) | [✅](https://github.com/oadp-rebasebot/velero-plugin-for-legacy-aws/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/openshift/velero-plugin-for-legacy-aws/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero-plugin-for-legacy-aws) | 0/1 | — | [2026-09-23](https://quay.io/repository/konveyor/velero-plugin-for-legacy-aws?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/velero-plugin-for-legacy-aws/blob/oadp-1.6/konflux.Dockerfile) |
+| [velero-plugin-for-legacy-aws](https://github.com/openshift/velero-plugin-for-legacy-aws/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-plugin-for-legacy-aws-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-plugin-for-legacy-aws-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/velero-plugin-for-legacy-aws/tree/rebase-bot-oadp-1.6) | [1.26.0](https://github.com/openshift/velero-plugin-for-legacy-aws/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero-plugin-for-legacy-aws) | 1/1 | — | [2026-09-23](https://quay.io/repository/konveyor/velero-plugin-for-legacy-aws?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/velero-plugin-for-legacy-aws/blob/oadp-1.6/konflux.Dockerfile) |
 | [velero-plugin-for-microsoft-azure](https://github.com/openshift/velero-plugin-for-microsoft-azure/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.14.1](https://github.com/velero-io/velero-plugin-for-microsoft-azure/tree/v1.14.1) | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-plugin-for-microsoft-azure-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-plugin-for-microsoft-azure-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/velero-plugin-for-microsoft-azure/tree/rebase-bot-oadp-1.6) | [1.26.0](https://github.com/openshift/velero-plugin-for-microsoft-azure/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero-plugin-for-microsoft-azure) | 1/1 | ✅ | [2026-09-23](https://quay.io/repository/konveyor/velero-plugin-for-microsoft-azure?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/velero-plugin-for-microsoft-azure/blob/oadp-1.6/konflux.Dockerfile) |
 | [velero-plugin-for-gcp](https://github.com/openshift/velero-plugin-for-gcp/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.14.1](https://github.com/velero-io/velero-plugin-for-gcp/tree/v1.14.1) | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-plugin-for-gcp-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-plugin-for-gcp-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/velero-plugin-for-gcp/tree/rebase-bot-oadp-1.6) | [1.26.0](https://github.com/openshift/velero-plugin-for-gcp/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero-plugin-for-gcp) | 1/1 | ✅ | [2026-09-23](https://quay.io/repository/konveyor/velero-plugin-for-gcp?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/velero-plugin-for-gcp/blob/oadp-1.6/konflux.Dockerfile) |
-
-**hypershift-oadp-plugin**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `4365110ccbf8`
-  - [`ecac71ac65bb`](https://github.com/openshift/velero/commit/ecac71ac65bb97139ec0d894d87bd8458e38cf85) Enforce resource filters on cluster-wide items (#10455)
-  - [`ef95718d266c`](https://github.com/openshift/velero/commit/ef95718d266c0408750b7ea1982126d63ab90380) Add operation context to user-facing error messages
-  - [`80a7b41f7b97`](https://github.com/openshift/velero/commit/80a7b41f7b9703029a3a8e9a847f9e7cda6a20a2) Merge pull request #10473 from adam-jian-zhang/fix-wildcard-ns-filters-for-1.18
-  - [`d7025edf8325`](https://github.com/openshift/velero/commit/d7025edf83258e649fd3154d3b27769db76c25ce) Merge branch 'release-1.18' into backport-10464-to-release-1.18
-  - [`0fe080edc67a`](https://github.com/openshift/velero/commit/0fe080edc67a0c902abbbe17ca9b454042864a44) Merge pull request #10474 from chlins/backport-10464-to-release-1.18
-  - [`31acdc02d83f`](https://github.com/openshift/velero/commit/31acdc02d83fe26d0e0bc47baf422c875d887e77) Bump Golang and dependencies versions. (#10489)
-  - [`1433dc2717bb`](https://github.com/openshift/velero/commit/1433dc2717bb87580366d3792af862ba083e3b3e) update 1.18.3 changelog
-  - [`cd3fd10b093d`](https://github.com/openshift/velero/commit/cd3fd10b093dad32ee284e27fcba4e9073c9c94b) Merge pull request #10498 from Lyndon-Li/release-1.18
-  - [`3301897ce4d9`](https://github.com/openshift/velero/commit/3301897ce4d9417a773ef75d566b62092a3b605e) merge upstream/v1.18.3 into oadp-1.6
-  - [`1f9c742ffba1`](https://github.com/openshift/velero/commit/1f9c742ffba1aed6dc42cd1fdf33dd4343029c79) skip subresource in resource discovery (#6688)
-  - [`ff875ea6bf35`](https://github.com/openshift/velero/commit/ff875ea6bf35004e06f382144ba1d9f41042689b) fix issue 6753
-  - [`d238714047dc`](https://github.com/openshift/velero/commit/d238714047dc299d4cafde03033d2a167dead091) Update restore controller logic for restore deletion (#6761)
-  - [`fdc2a34256c7`](https://github.com/openshift/velero/commit/fdc2a34256c7c3d4b71f728e29e3339e5c32365a) Fix #6752: add namespace exclude check.
-  - [`029092569b4e`](https://github.com/openshift/velero/commit/029092569b4ea869c58af0b99b7d69c319403563) add csi snapshot data movement doc
-  - [`1d1ec766cbef`](https://github.com/openshift/velero/commit/1d1ec766cbef52b931bb673277bca50fb92681dc) Modify changelogs for v1.12
-  - [`28912e65a631`](https://github.com/openshift/velero/commit/28912e65a631f26c17078a6976471448028da3a3) issue 6786:always delete VSC regardless of the deletion policy
-  - [`f01c41afb6ac`](https://github.com/openshift/velero/commit/f01c41afb6acc1556f87b753a6803d2e20bbcab5) issue: move plugin depdending podvolume functions to util pkg
-  - [`011819d35e82`](https://github.com/openshift/velero/commit/011819d35e82bb95cebf3d38f711397098b1ee5f) issue 6880: set ParallelUploadAboveSize as MaxInt64
-  - [`7653e7998b1f`](https://github.com/openshift/velero/commit/7653e7998b1fbe07e83fdacb77e51f1857677f30) changelog
-  - [`eb50831cce78`](https://github.com/openshift/velero/commit/eb50831cce78a8af5f1de449902f1f322c3c622a) Add support for block volumes (#6680) (#6897)
-  - [`76d1f1c0d1b4`](https://github.com/openshift/velero/commit/76d1f1c0d1b4e16ca6bdd03b64de177c39365bdf) Replace the base image with paketobuildpacks image
-  - [`fa1ac69b612c`](https://github.com/openshift/velero/commit/fa1ac69b612c66cc0d03f6bfc4244715634a9086) issue 6734: spread backup pod evenly
-  - [`71e9c63a23ea`](https://github.com/openshift/velero/commit/71e9c63a23ea402ebe8030ccc215db8398260a8f) Add doc links for new features to release note
-  - [`b5e23f756013`](https://github.com/openshift/velero/commit/b5e23f7560130466a0a3d02d3885cc5e733001e3) fix issue 6647
-  - [`7d073494ed72`](https://github.com/openshift/velero/commit/7d073494ed724ac66edf0a8400ff98552b6fa9b2) Perf improvements for existing resource restore
-  - [`ee6dc7fb1da1`](https://github.com/openshift/velero/commit/ee6dc7fb1da16c88d9f838814604047a174c10b7) issue #6807: Retry failed create when using generateName
-  - [`7c2d05450c95`](https://github.com/openshift/velero/commit/7c2d05450c955258da953ec1bf32a3a1ac234a17) Import auth provider plugins
-  - [`ec059b890732`](https://github.com/openshift/velero/commit/ec059b890732f214c7f1c137fd0fc1ce67808879) Add v1.12.1 changelog
-  - [`41665c5390a7`](https://github.com/openshift/velero/commit/41665c5390a765f3e0ce3520472a1d7181568954) Make Windows build skip BlockMode code.
-  - [`33508f366de2`](https://github.com/openshift/velero/commit/33508f366de22fc47bde2d6920d1bd343494b04d) udmrepo use region specified in BSL when s3URL is empty
-  - [`e35fd3019cc6`](https://github.com/openshift/velero/commit/e35fd3019cc64e0be6bacf149213d940529723da) Change v1.12.1 changelog
-  - [`ed26d9363631`](https://github.com/openshift/velero/commit/ed26d93636317e39c66a7d35f1d1171e1b251fea) Dockerfile.ubi/travis local files
-  - [`42682b27f0ab`](https://github.com/openshift/velero/commit/42682b27f0abd01049458ea8c7fc09ee4459b936) Add BZ + Publish automation to repo (#82)
-  - [`fdc947fa038f`](https://github.com/openshift/velero/commit/fdc947fa038f1af21c3b76f08e9fab171dc0ffd5) remove dependabot config from fork
-  - [`50bbaa135572`](https://github.com/openshift/velero/commit/50bbaa135572fd8ea6c7ae8f914dfb14d90ca4c6) Create Makefile.prow
-  - [`3e3e31e459b2`](https://github.com/openshift/velero/commit/3e3e31e459b220f7c46a9df49921027147aba416) set HOME in velero image for kopia, update controller-gen for CI (#280)
-  - [`7a5d12dd6bf3`](https://github.com/openshift/velero/commit/7a5d12dd6bf36c58d5d5868264460480bd8d386b) build velero-helper binary for datamover pod
-  - [`02ab905b8a99`](https://github.com/openshift/velero/commit/02ab905b8a997a172798eed028c37a2a52492064) restore: Use warning when Create IsAlreadyExist and Get error
-  - [`1cb342691ccb`](https://github.com/openshift/velero/commit/1cb342691ccb040a67a0ed0dc321147f6d0b768d) kopia/repository/config/aws.go: Set session.Options profile from config
-  - [`3d51a39caf06`](https://github.com/openshift/velero/commit/3d51a39caf062667c2cf481fca556e7e62c147f7) use ubi9-latest to build
-  - [`cc35c1774d87`](https://github.com/openshift/velero/commit/cc35c1774d8766390a3ff5f276fc2363e6fd9e87) OADP-4225: add tzdata to Dockerfile.ubi
-  - [`585d620deaaa`](https://github.com/openshift/velero/commit/585d620deaaa5c696d3c0ed25209bf0fe55712f8) fix: CI (#316)
-  - [`b88f050fc47a`](https://github.com/openshift/velero/commit/b88f050fc47a223a395f7e979deded1b6d11e297) fix: ARM images (#332)
-  - [`78a35c86c179`](https://github.com/openshift/velero/commit/78a35c86c1799c70b65102583b1845890e5f201a) ubi: BUILDPLATFORM to build stage to enable cross compile. (#336)
-  - [`7ca0c16f9a92`](https://github.com/openshift/velero/commit/7ca0c16f9a92a15e350bf01d84f5410c2d2fcfb6) OADP-4640: Downstream only to allow override kopia default algorithms (#334) (#338)
-  - [`8f141eddaed0`](https://github.com/openshift/velero/commit/8f141eddaed011edd79b0354a3bea9b28907265d) Downstream only: Rework of Makefile and incusion of lint
-  - [`5075b44282db`](https://github.com/openshift/velero/commit/5075b44282dbac61ce2bce6fa4200a2ad036ee22) Downstream only - fix lint error in downtream change (#343)
-  - [`bf030a1dd5aa`](https://github.com/openshift/velero/commit/bf030a1dd5aa6db221eb9c4f84d0e600158d28ab) run oadp-operator e2e test from the velero repo (#353)
-  - [`95af523b9f73`](https://github.com/openshift/velero/commit/95af523b9f73a61cfc75bba9267df1a9211f4da9) DS Owners
-  - [`37b6f06b762c`](https://github.com/openshift/velero/commit/37b6f06b762c32c5ac70600324f0d4c4ee4843ba) updated controller-gen version
-  - [`05bc6dc7486f`](https://github.com/openshift/velero/commit/05bc6dc7486fc341824a9b09d78b452ddb3d6532) Include velero-restore-helper binary in velero image (#374)
-  - [`5914e2db524a`](https://github.com/openshift/velero/commit/5914e2db524aef5faea3443283abc7e679979f8f) Fix restic checkout in Dockerfile.ubi to get default branch (#436)
-  - [`c104d1608c3f`](https://github.com/openshift/velero/commit/c104d1608c3fbe23e9e90487209f2821734fdedc) UPSTREAM: <drop>: Updating go modules
-  - [`b62c786ac8b5`](https://github.com/openshift/velero/commit/b62c786ac8b58014bab2bec26c31923ff2273c02) UPSTREAM: <drop>: update restic @ 8c4c3fbfe (branch oadp-dev)
-  - [`705d3104011e`](https://github.com/openshift/velero/commit/705d3104011e9855e22cee585463708857dd597f) UPSTREAM: <carry> Use context from test for the kopia algorithms
-  - [`f494d8cd3e1a`](https://github.com/openshift/velero/commit/f494d8cd3e1a4adb8baf46b673dd0aa7460314e3) UPSTREAM: <drop>: Updating go modules
-  - [`dea7aaaadf73`](https://github.com/openshift/velero/commit/dea7aaaadf73940caa5113f6db1b906e32956a91) UPSTREAM: <drop>: update restic @ 8c4c3fbfe (branch oadp-1.6)
-  - [`d1663f79073c`](https://github.com/openshift/velero/commit/d1663f79073c3f3579480044819faefb2fb0da84) UPSTREAM: <carry>: Fix golangci-lint configuration for v2.x
-  - [`0afaf98f5595`](https://github.com/openshift/velero/commit/0afaf98f5595241ad68799d58bd9adf9e22c5711) add konflux.Dockerfile to oadp-1.6
-  - [`fbd2e25b9378`](https://github.com/openshift/velero/commit/fbd2e25b9378c51515db3048d784726ce0408e45) update velero version to 1.18.0
-  - [`b9dc9cc56cc5`](https://github.com/openshift/velero/commit/b9dc9cc56cc55db2579ca9d158cbe0c56edfcdff) UPSTREAM: <drop>: Updating go modules
-  - [`8a3044439fc2`](https://github.com/openshift/velero/commit/8a3044439fc273b17a8faea33023df8587ae7adc) UPSTREAM: <drop>: Updating go modules
-  - [`3d26370cd390`](https://github.com/openshift/velero/commit/3d26370cd39038c2830a64ce91fa0b6639109c48) UPSTREAM: <drop>: Normalize Go version in Dockerfiles
-  - [`46b55ab108d6`](https://github.com/openshift/velero/commit/46b55ab108d6a44b7f9338168c5c4fda292b2c01) UPSTREAM: <carry>: update velero version to v1.18.1-rc.1
-  - [`0c3617df90c8`](https://github.com/openshift/velero/commit/0c3617df90c8e6bd1516b1ce606c8f61c89017d7) UPSTREAM: <drop>: Updating go modules
-  - [`c48b77bb0b4b`](https://github.com/openshift/velero/commit/c48b77bb0b4bad852e0f72567de2ff66c8541704) UPSTREAM: <carry>: update velero version to v1.18.1
-  - [`78dd3e9eb64d`](https://github.com/openshift/velero/commit/78dd3e9eb64d7f76f76a84ab6f138a516efd26e7) UPSTREAM: <drop>: Updating go modules
-  - [`b2c870fd22a7`](https://github.com/openshift/velero/commit/b2c870fd22a71100ddc1b49f061fcd8d9954f6ac) Fix CSI snapshot rate limiter context deadline errors
-  - [`a7387c32ab51`](https://github.com/openshift/velero/commit/a7387c32ab517afd612a8e33a7ddd3ae00759e2e) Fix backup performance regression with includedNamespaces ["*"]
-  - [`7682161fb1f2`](https://github.com/openshift/velero/commit/7682161fb1f23d70a33e3af5421c505b8e27ec06) UPSTREAM: <drop>: update restic @ 6accd0985 (branch oadp-1.6)
-  - [`f3d5777742fe`](https://github.com/openshift/velero/commit/f3d5777742fe0cc0151760ee78c97dd5d639b94b) UPSTREAM: <drop>: Updating go modules
-  - [`cb7590b19965`](https://github.com/openshift/velero/commit/cb7590b19965d32b5931f7f10db06b754cdd384f) UPSTREAM: <carry>: Fix golangci-lint version extraction for go install format
-  - [`40a24d48cb76`](https://github.com/openshift/velero/commit/40a24d48cb763838df0863147295d5c312f491c6) Fail fast when golangci-lint version extraction returns empty
-  - [`b2f6251cebbe`](https://github.com/openshift/velero/commit/b2f6251cebbedeac0054fded5e54b6777922b1c1) Add joeavaikath to OWNERS
-  - [`f820d62547fc`](https://github.com/openshift/velero/commit/f820d62547fc09ed19bad1e2cbd51b05102bb915) UPSTREAM: <drop>: Updating go modules
-  - [`ffd9cf9a2224`](https://github.com/openshift/velero/commit/ffd9cf9a2224ac5fc81be1a423b86f9850fbd97b) Bump velero version to v1.18.2-rc.2-OADP in konflux.Dockerfile
-  - [`01560c2e4b57`](https://github.com/openshift/velero/commit/01560c2e4b579e4c71fc6ea4d915757930a8e438) Remove inactive users from OWNERS
-  - [`bc1c6306846d`](https://github.com/openshift/velero/commit/bc1c6306846d0875435f30ec1a3eaf1836430122) UPSTREAM: <drop>: Updating go modules
-  - [`ba165bc06001`](https://github.com/openshift/velero/commit/ba165bc06001f38aad24909e4a463ce2e113515e) UPSTREAM: <drop>: update restic @ 990719ca5 (branch oadp-1.6)
-  - [`325e9b026d5d`](https://github.com/openshift/velero/commit/325e9b026d5d5f60157a060a796603e039cf3367) ci: gate changelog check to upstream repo on oadp-1.6
-  - [`9a47cb677b1b`](https://github.com/openshift/velero/commit/9a47cb677b1bcf9f2569926cfa81138ae1b5a01a) ci: gate upstream-only workflows to velero-io/velero on oadp-1.6
-  - [`b798fbac9ccc`](https://github.com/openshift/velero/commit/b798fbac9cccdd82c4254343651f4079df8ce7f2) ci: gate pr-ci-check to upstream main on oadp-1.6
-  - [`e76cd65f3225`](https://github.com/openshift/velero/commit/e76cd65f322528d432475f4b605e7ce2c3a0e566) Add PrasadJoshi12 as approver and reviewer
-  - [`fbc0c336a657`](https://github.com/openshift/velero/commit/fbc0c336a6577fe3207f2f3f981dd122ce8245af) UPSTREAM: <drop>: Updating go modules
-  - [`e3e1ec2dc05d`](https://github.com/openshift/velero/commit/e3e1ec2dc05d91c18d55eddafcf59c775e2321b0) Merge pull request #576 from oadp-rebasebot/rebase-bot-oadp-1.6
-  - [`8aeb03f8fec6`](https://github.com/openshift/velero/commit/8aeb03f8fec6ba391908fa0580b3b54e4e458849) UPSTREAM: <carry>: Pin e2e third-party clones to reviewed commits
-  - [`e12476d802d9`](https://github.com/openshift/velero/commit/e12476d802d95b3395b4a8d793b9ef832324e357) UPSTREAM: <carry>: Bump Go builder image to 1.26 for go.mod compatibility
-  - [`11fe4c58a7c0`](https://github.com/openshift/velero/commit/11fe4c58a7c0124f1f3dbd7241b375b93c4e69e7) Merge pull request #579 from redhat-chai-bot/cherry-pick/10141-oadp-1.6
-  - [`a57777849dae`](https://github.com/openshift/velero/commit/a57777849dae023fbbce7dbf0651171bacf4e527) Fix 1 CVEs
-  - [`dcb44760285c`](https://github.com/openshift/velero/commit/dcb44760285cbd2bd15fa3991638294830ab7cbb) Merge pull request #580 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20260922-1
-  - [`56268b748701`](https://github.com/openshift/velero/commit/56268b748701ec0cee78e6d6bbd88b47ff3f8355) UPSTREAM: <drop>: Updating go modules
-  - [`81a29f44b813`](https://github.com/openshift/velero/commit/81a29f44b813af9455990f75f55e855689370b4a) UPSTREAM: <drop>: update restic @ 32bd46f3e (branch oadp-1.6)
-  - [`4365110ccbf8`](https://github.com/openshift/velero/commit/4365110ccbf8c922796cf86b5f20976f559d59a9) Merge pull request #581 from oadp-rebasebot/rebase-bot-oadp-1.6
 
 **oadp-operator**
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `4365110ccbf8`
@@ -343,102 +247,6 @@ All 14 repos pinned at or after `v1.18.2-rc.2` (`c253c7fe37d7`)
   - [`dfe4309f99c2`](https://github.com/migtools/kopia/commit/dfe4309f99c24ec8fefd431035d4871a00557d66) Merge branch 'oadp-1.6' into cve-fix/oadp-1.6/20260921-1
   - [`c880aae06643`](https://github.com/migtools/kopia/commit/c880aae06643df934594bc0e8025b05193bbf225) Merge pull request #53 from oadp-rebasebot/cve-fix/oadp-1.6/20260921-1
 
-**velero-plugin-for-legacy-aws**
-- :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `4365110ccbf8`
-  - [`ecac71ac65bb`](https://github.com/openshift/velero/commit/ecac71ac65bb97139ec0d894d87bd8458e38cf85) Enforce resource filters on cluster-wide items (#10455)
-  - [`ef95718d266c`](https://github.com/openshift/velero/commit/ef95718d266c0408750b7ea1982126d63ab90380) Add operation context to user-facing error messages
-  - [`80a7b41f7b97`](https://github.com/openshift/velero/commit/80a7b41f7b9703029a3a8e9a847f9e7cda6a20a2) Merge pull request #10473 from adam-jian-zhang/fix-wildcard-ns-filters-for-1.18
-  - [`d7025edf8325`](https://github.com/openshift/velero/commit/d7025edf83258e649fd3154d3b27769db76c25ce) Merge branch 'release-1.18' into backport-10464-to-release-1.18
-  - [`0fe080edc67a`](https://github.com/openshift/velero/commit/0fe080edc67a0c902abbbe17ca9b454042864a44) Merge pull request #10474 from chlins/backport-10464-to-release-1.18
-  - [`31acdc02d83f`](https://github.com/openshift/velero/commit/31acdc02d83fe26d0e0bc47baf422c875d887e77) Bump Golang and dependencies versions. (#10489)
-  - [`1433dc2717bb`](https://github.com/openshift/velero/commit/1433dc2717bb87580366d3792af862ba083e3b3e) update 1.18.3 changelog
-  - [`cd3fd10b093d`](https://github.com/openshift/velero/commit/cd3fd10b093dad32ee284e27fcba4e9073c9c94b) Merge pull request #10498 from Lyndon-Li/release-1.18
-  - [`3301897ce4d9`](https://github.com/openshift/velero/commit/3301897ce4d9417a773ef75d566b62092a3b605e) merge upstream/v1.18.3 into oadp-1.6
-  - [`1f9c742ffba1`](https://github.com/openshift/velero/commit/1f9c742ffba1aed6dc42cd1fdf33dd4343029c79) skip subresource in resource discovery (#6688)
-  - [`ff875ea6bf35`](https://github.com/openshift/velero/commit/ff875ea6bf35004e06f382144ba1d9f41042689b) fix issue 6753
-  - [`d238714047dc`](https://github.com/openshift/velero/commit/d238714047dc299d4cafde03033d2a167dead091) Update restore controller logic for restore deletion (#6761)
-  - [`fdc2a34256c7`](https://github.com/openshift/velero/commit/fdc2a34256c7c3d4b71f728e29e3339e5c32365a) Fix #6752: add namespace exclude check.
-  - [`029092569b4e`](https://github.com/openshift/velero/commit/029092569b4ea869c58af0b99b7d69c319403563) add csi snapshot data movement doc
-  - [`1d1ec766cbef`](https://github.com/openshift/velero/commit/1d1ec766cbef52b931bb673277bca50fb92681dc) Modify changelogs for v1.12
-  - [`28912e65a631`](https://github.com/openshift/velero/commit/28912e65a631f26c17078a6976471448028da3a3) issue 6786:always delete VSC regardless of the deletion policy
-  - [`f01c41afb6ac`](https://github.com/openshift/velero/commit/f01c41afb6acc1556f87b753a6803d2e20bbcab5) issue: move plugin depdending podvolume functions to util pkg
-  - [`011819d35e82`](https://github.com/openshift/velero/commit/011819d35e82bb95cebf3d38f711397098b1ee5f) issue 6880: set ParallelUploadAboveSize as MaxInt64
-  - [`7653e7998b1f`](https://github.com/openshift/velero/commit/7653e7998b1fbe07e83fdacb77e51f1857677f30) changelog
-  - [`eb50831cce78`](https://github.com/openshift/velero/commit/eb50831cce78a8af5f1de449902f1f322c3c622a) Add support for block volumes (#6680) (#6897)
-  - [`76d1f1c0d1b4`](https://github.com/openshift/velero/commit/76d1f1c0d1b4e16ca6bdd03b64de177c39365bdf) Replace the base image with paketobuildpacks image
-  - [`fa1ac69b612c`](https://github.com/openshift/velero/commit/fa1ac69b612c66cc0d03f6bfc4244715634a9086) issue 6734: spread backup pod evenly
-  - [`71e9c63a23ea`](https://github.com/openshift/velero/commit/71e9c63a23ea402ebe8030ccc215db8398260a8f) Add doc links for new features to release note
-  - [`b5e23f756013`](https://github.com/openshift/velero/commit/b5e23f7560130466a0a3d02d3885cc5e733001e3) fix issue 6647
-  - [`7d073494ed72`](https://github.com/openshift/velero/commit/7d073494ed724ac66edf0a8400ff98552b6fa9b2) Perf improvements for existing resource restore
-  - [`ee6dc7fb1da1`](https://github.com/openshift/velero/commit/ee6dc7fb1da16c88d9f838814604047a174c10b7) issue #6807: Retry failed create when using generateName
-  - [`7c2d05450c95`](https://github.com/openshift/velero/commit/7c2d05450c955258da953ec1bf32a3a1ac234a17) Import auth provider plugins
-  - [`ec059b890732`](https://github.com/openshift/velero/commit/ec059b890732f214c7f1c137fd0fc1ce67808879) Add v1.12.1 changelog
-  - [`41665c5390a7`](https://github.com/openshift/velero/commit/41665c5390a765f3e0ce3520472a1d7181568954) Make Windows build skip BlockMode code.
-  - [`33508f366de2`](https://github.com/openshift/velero/commit/33508f366de22fc47bde2d6920d1bd343494b04d) udmrepo use region specified in BSL when s3URL is empty
-  - [`e35fd3019cc6`](https://github.com/openshift/velero/commit/e35fd3019cc64e0be6bacf149213d940529723da) Change v1.12.1 changelog
-  - [`ed26d9363631`](https://github.com/openshift/velero/commit/ed26d93636317e39c66a7d35f1d1171e1b251fea) Dockerfile.ubi/travis local files
-  - [`42682b27f0ab`](https://github.com/openshift/velero/commit/42682b27f0abd01049458ea8c7fc09ee4459b936) Add BZ + Publish automation to repo (#82)
-  - [`fdc947fa038f`](https://github.com/openshift/velero/commit/fdc947fa038f1af21c3b76f08e9fab171dc0ffd5) remove dependabot config from fork
-  - [`50bbaa135572`](https://github.com/openshift/velero/commit/50bbaa135572fd8ea6c7ae8f914dfb14d90ca4c6) Create Makefile.prow
-  - [`3e3e31e459b2`](https://github.com/openshift/velero/commit/3e3e31e459b220f7c46a9df49921027147aba416) set HOME in velero image for kopia, update controller-gen for CI (#280)
-  - [`7a5d12dd6bf3`](https://github.com/openshift/velero/commit/7a5d12dd6bf36c58d5d5868264460480bd8d386b) build velero-helper binary for datamover pod
-  - [`02ab905b8a99`](https://github.com/openshift/velero/commit/02ab905b8a997a172798eed028c37a2a52492064) restore: Use warning when Create IsAlreadyExist and Get error
-  - [`1cb342691ccb`](https://github.com/openshift/velero/commit/1cb342691ccb040a67a0ed0dc321147f6d0b768d) kopia/repository/config/aws.go: Set session.Options profile from config
-  - [`3d51a39caf06`](https://github.com/openshift/velero/commit/3d51a39caf062667c2cf481fca556e7e62c147f7) use ubi9-latest to build
-  - [`cc35c1774d87`](https://github.com/openshift/velero/commit/cc35c1774d8766390a3ff5f276fc2363e6fd9e87) OADP-4225: add tzdata to Dockerfile.ubi
-  - [`585d620deaaa`](https://github.com/openshift/velero/commit/585d620deaaa5c696d3c0ed25209bf0fe55712f8) fix: CI (#316)
-  - [`b88f050fc47a`](https://github.com/openshift/velero/commit/b88f050fc47a223a395f7e979deded1b6d11e297) fix: ARM images (#332)
-  - [`78a35c86c179`](https://github.com/openshift/velero/commit/78a35c86c1799c70b65102583b1845890e5f201a) ubi: BUILDPLATFORM to build stage to enable cross compile. (#336)
-  - [`7ca0c16f9a92`](https://github.com/openshift/velero/commit/7ca0c16f9a92a15e350bf01d84f5410c2d2fcfb6) OADP-4640: Downstream only to allow override kopia default algorithms (#334) (#338)
-  - [`8f141eddaed0`](https://github.com/openshift/velero/commit/8f141eddaed011edd79b0354a3bea9b28907265d) Downstream only: Rework of Makefile and incusion of lint
-  - [`5075b44282db`](https://github.com/openshift/velero/commit/5075b44282dbac61ce2bce6fa4200a2ad036ee22) Downstream only - fix lint error in downtream change (#343)
-  - [`bf030a1dd5aa`](https://github.com/openshift/velero/commit/bf030a1dd5aa6db221eb9c4f84d0e600158d28ab) run oadp-operator e2e test from the velero repo (#353)
-  - [`95af523b9f73`](https://github.com/openshift/velero/commit/95af523b9f73a61cfc75bba9267df1a9211f4da9) DS Owners
-  - [`37b6f06b762c`](https://github.com/openshift/velero/commit/37b6f06b762c32c5ac70600324f0d4c4ee4843ba) updated controller-gen version
-  - [`05bc6dc7486f`](https://github.com/openshift/velero/commit/05bc6dc7486fc341824a9b09d78b452ddb3d6532) Include velero-restore-helper binary in velero image (#374)
-  - [`5914e2db524a`](https://github.com/openshift/velero/commit/5914e2db524aef5faea3443283abc7e679979f8f) Fix restic checkout in Dockerfile.ubi to get default branch (#436)
-  - [`c104d1608c3f`](https://github.com/openshift/velero/commit/c104d1608c3fbe23e9e90487209f2821734fdedc) UPSTREAM: <drop>: Updating go modules
-  - [`b62c786ac8b5`](https://github.com/openshift/velero/commit/b62c786ac8b58014bab2bec26c31923ff2273c02) UPSTREAM: <drop>: update restic @ 8c4c3fbfe (branch oadp-dev)
-  - [`705d3104011e`](https://github.com/openshift/velero/commit/705d3104011e9855e22cee585463708857dd597f) UPSTREAM: <carry> Use context from test for the kopia algorithms
-  - [`f494d8cd3e1a`](https://github.com/openshift/velero/commit/f494d8cd3e1a4adb8baf46b673dd0aa7460314e3) UPSTREAM: <drop>: Updating go modules
-  - [`dea7aaaadf73`](https://github.com/openshift/velero/commit/dea7aaaadf73940caa5113f6db1b906e32956a91) UPSTREAM: <drop>: update restic @ 8c4c3fbfe (branch oadp-1.6)
-  - [`d1663f79073c`](https://github.com/openshift/velero/commit/d1663f79073c3f3579480044819faefb2fb0da84) UPSTREAM: <carry>: Fix golangci-lint configuration for v2.x
-  - [`0afaf98f5595`](https://github.com/openshift/velero/commit/0afaf98f5595241ad68799d58bd9adf9e22c5711) add konflux.Dockerfile to oadp-1.6
-  - [`fbd2e25b9378`](https://github.com/openshift/velero/commit/fbd2e25b9378c51515db3048d784726ce0408e45) update velero version to 1.18.0
-  - [`b9dc9cc56cc5`](https://github.com/openshift/velero/commit/b9dc9cc56cc55db2579ca9d158cbe0c56edfcdff) UPSTREAM: <drop>: Updating go modules
-  - [`8a3044439fc2`](https://github.com/openshift/velero/commit/8a3044439fc273b17a8faea33023df8587ae7adc) UPSTREAM: <drop>: Updating go modules
-  - [`3d26370cd390`](https://github.com/openshift/velero/commit/3d26370cd39038c2830a64ce91fa0b6639109c48) UPSTREAM: <drop>: Normalize Go version in Dockerfiles
-  - [`46b55ab108d6`](https://github.com/openshift/velero/commit/46b55ab108d6a44b7f9338168c5c4fda292b2c01) UPSTREAM: <carry>: update velero version to v1.18.1-rc.1
-  - [`0c3617df90c8`](https://github.com/openshift/velero/commit/0c3617df90c8e6bd1516b1ce606c8f61c89017d7) UPSTREAM: <drop>: Updating go modules
-  - [`c48b77bb0b4b`](https://github.com/openshift/velero/commit/c48b77bb0b4bad852e0f72567de2ff66c8541704) UPSTREAM: <carry>: update velero version to v1.18.1
-  - [`78dd3e9eb64d`](https://github.com/openshift/velero/commit/78dd3e9eb64d7f76f76a84ab6f138a516efd26e7) UPSTREAM: <drop>: Updating go modules
-  - [`b2c870fd22a7`](https://github.com/openshift/velero/commit/b2c870fd22a71100ddc1b49f061fcd8d9954f6ac) Fix CSI snapshot rate limiter context deadline errors
-  - [`a7387c32ab51`](https://github.com/openshift/velero/commit/a7387c32ab517afd612a8e33a7ddd3ae00759e2e) Fix backup performance regression with includedNamespaces ["*"]
-  - [`7682161fb1f2`](https://github.com/openshift/velero/commit/7682161fb1f23d70a33e3af5421c505b8e27ec06) UPSTREAM: <drop>: update restic @ 6accd0985 (branch oadp-1.6)
-  - [`f3d5777742fe`](https://github.com/openshift/velero/commit/f3d5777742fe0cc0151760ee78c97dd5d639b94b) UPSTREAM: <drop>: Updating go modules
-  - [`cb7590b19965`](https://github.com/openshift/velero/commit/cb7590b19965d32b5931f7f10db06b754cdd384f) UPSTREAM: <carry>: Fix golangci-lint version extraction for go install format
-  - [`40a24d48cb76`](https://github.com/openshift/velero/commit/40a24d48cb763838df0863147295d5c312f491c6) Fail fast when golangci-lint version extraction returns empty
-  - [`b2f6251cebbe`](https://github.com/openshift/velero/commit/b2f6251cebbedeac0054fded5e54b6777922b1c1) Add joeavaikath to OWNERS
-  - [`f820d62547fc`](https://github.com/openshift/velero/commit/f820d62547fc09ed19bad1e2cbd51b05102bb915) UPSTREAM: <drop>: Updating go modules
-  - [`ffd9cf9a2224`](https://github.com/openshift/velero/commit/ffd9cf9a2224ac5fc81be1a423b86f9850fbd97b) Bump velero version to v1.18.2-rc.2-OADP in konflux.Dockerfile
-  - [`01560c2e4b57`](https://github.com/openshift/velero/commit/01560c2e4b579e4c71fc6ea4d915757930a8e438) Remove inactive users from OWNERS
-  - [`bc1c6306846d`](https://github.com/openshift/velero/commit/bc1c6306846d0875435f30ec1a3eaf1836430122) UPSTREAM: <drop>: Updating go modules
-  - [`ba165bc06001`](https://github.com/openshift/velero/commit/ba165bc06001f38aad24909e4a463ce2e113515e) UPSTREAM: <drop>: update restic @ 990719ca5 (branch oadp-1.6)
-  - [`325e9b026d5d`](https://github.com/openshift/velero/commit/325e9b026d5d5f60157a060a796603e039cf3367) ci: gate changelog check to upstream repo on oadp-1.6
-  - [`9a47cb677b1b`](https://github.com/openshift/velero/commit/9a47cb677b1bcf9f2569926cfa81138ae1b5a01a) ci: gate upstream-only workflows to velero-io/velero on oadp-1.6
-  - [`b798fbac9ccc`](https://github.com/openshift/velero/commit/b798fbac9cccdd82c4254343651f4079df8ce7f2) ci: gate pr-ci-check to upstream main on oadp-1.6
-  - [`e76cd65f3225`](https://github.com/openshift/velero/commit/e76cd65f322528d432475f4b605e7ce2c3a0e566) Add PrasadJoshi12 as approver and reviewer
-  - [`fbc0c336a657`](https://github.com/openshift/velero/commit/fbc0c336a6577fe3207f2f3f981dd122ce8245af) UPSTREAM: <drop>: Updating go modules
-  - [`e3e1ec2dc05d`](https://github.com/openshift/velero/commit/e3e1ec2dc05d91c18d55eddafcf59c775e2321b0) Merge pull request #576 from oadp-rebasebot/rebase-bot-oadp-1.6
-  - [`8aeb03f8fec6`](https://github.com/openshift/velero/commit/8aeb03f8fec6ba391908fa0580b3b54e4e458849) UPSTREAM: <carry>: Pin e2e third-party clones to reviewed commits
-  - [`e12476d802d9`](https://github.com/openshift/velero/commit/e12476d802d95b3395b4a8d793b9ef832324e357) UPSTREAM: <carry>: Bump Go builder image to 1.26 for go.mod compatibility
-  - [`11fe4c58a7c0`](https://github.com/openshift/velero/commit/11fe4c58a7c0124f1f3dbd7241b375b93c4e69e7) Merge pull request #579 from redhat-chai-bot/cherry-pick/10141-oadp-1.6
-  - [`a57777849dae`](https://github.com/openshift/velero/commit/a57777849dae023fbbce7dbf0651171bacf4e527) Fix 1 CVEs
-  - [`dcb44760285c`](https://github.com/openshift/velero/commit/dcb44760285cbd2bd15fa3991638294830ab7cbb) Merge pull request #580 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20260922-1
-  - [`56268b748701`](https://github.com/openshift/velero/commit/56268b748701ec0cee78e6d6bbd88b47ff3f8355) UPSTREAM: <drop>: Updating go modules
-  - [`81a29f44b813`](https://github.com/openshift/velero/commit/81a29f44b813af9455990f75f55e855689370b4a) UPSTREAM: <drop>: update restic @ 32bd46f3e (branch oadp-1.6)
-  - [`4365110ccbf8`](https://github.com/openshift/velero/commit/4365110ccbf8c922796cf86b5f20976f559d59a9) Merge pull request #581 from oadp-rebasebot/rebase-bot-oadp-1.6
-
 ## :construction: Wave 4 — Downstream Controllers (0/4)
 
 | Component | Upstream | Rebase CI | PR | Rebase | Go | CI | Deps | Drift | Quay | Konflux |
@@ -446,7 +254,7 @@ All 14 repos pinned at or after `v1.18.2-rc.2` (`c253c7fe37d7`)
 | [oadp-non-admin](https://github.com/migtools/oadp-non-admin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-non-admin-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/oadp-non-admin/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/migtools/oadp-non-admin/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-non-admin) | 0/2 | — | [2026-09-23](https://quay.io/repository/konveyor/oadp-non-admin?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-non-admin/blob/oadp-1.6/konflux.Dockerfile) |
 | [openshift-velero-plugin](https://github.com/openshift/openshift-velero-plugin/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-openshift-velero-plugin-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/openshift-velero-plugin/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/openshift-velero-plugin) | 0/2 | — | [2026-09-23](https://quay.io/repository/konveyor/openshift-velero-plugin?tab=tags) | [rhel_9_golang_1.25](https://github.com/openshift/openshift-velero-plugin/blob/oadp-1.6/konflux.Dockerfile) |
 | [kubevirt-datamover-controller](https://github.com/migtools/kubevirt-datamover-controller/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-controller-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-kubevirt-datamover-controller-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/kubevirt-datamover-controller/tree/rebase-bot-oadp-1.6) | [1.26.0](https://github.com/migtools/kubevirt-datamover-controller/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/kubevirt-datamover-controller) | 0/1 | — | [2026-09-23](https://quay.io/repository/konveyor/kubevirt-datamover-controller?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/kubevirt-datamover-controller/blob/oadp-1.6/konflux.Dockerfile) |
-| [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 0/1 | — | [2026-09-23](https://quay.io/repository/konveyor/oadp-vmfr-access?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/konflux.Dockerfile) |
+| [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6) | — | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 0/1 | — | [2026-09-23](https://quay.io/repository/konveyor/oadp-vmfr-access-sshd?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/konflux.Dockerfile) |
 
 **oadp-non-admin**
 - :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `45ae8e4d75dd` → `8b6033177de1`
