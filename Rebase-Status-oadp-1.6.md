@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.6
 
-_Generated 2026-09-24 00:18 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-09-24 05:47 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **11/18 repos ready (61%)** | 7 errors
 
@@ -66,20 +66,35 @@ All 14 repos pinned at or after `v1.18.2-rc.2` (`c253c7fe37d7`)
 | [oadp-vm-file-restore](https://github.com/migtools/oadp-vm-file-restore/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.6](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-vm-file-restore-oadp-1-6) | [#110](https://github.com/migtools/oadp-vm-file-restore/pull/110) | [✅](https://github.com/oadp-rebasebot/oadp-vm-file-restore/tree/rebase-bot-oadp-1.6) | [1.25.8](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-vm-file-restore) | 0/1 | — | [2026-09-24](https://quay.io/repository/konveyor/oadp-vm-file-restore?tab=tags) [(3/3)](#images-oadp-vm-file-restore) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-vm-file-restore/blob/oadp-1.6/konflux.Dockerfile) |
 
 **oadp-non-admin**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `45ae8e4d75dd` → `4f83c95fbf74`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `45ae8e4d75dd` → `c68880e533af`
   - [`b6e4028e29ff`](https://github.com/openshift/oadp-operator/commit/b6e4028e29ff3f335d8158319214bb68ec04c0ed) Grant VMFR controller PVC delete permission
   - [`9d80c2d13710`](https://github.com/openshift/oadp-operator/commit/9d80c2d137104f21d60d4d2059181293e6bbdb22) UPSTREAM: <drop>: Updating go modules
   - [`77e87f8b64d7`](https://github.com/openshift/oadp-operator/commit/77e87f8b64d74c6700606a4dd134bdaec434d232) fix(nodeagent): propagate PodConfig.PriorityClassName to node-agent ConfigMap
   - [`80ca36813bec`](https://github.com/openshift/oadp-operator/commit/80ca36813becaddd07befbfe84f0d735da323ab6) Merge pull request #2459 from oadp-rebasebot/rebase-bot-oadp-1.6
+  - [`da8a7d59763b`](https://github.com/openshift/oadp-operator/commit/da8a7d59763bb9c001115a390ab822ed4ebb107a) OADP-6065: auto-detect AWS region for CloudStorage-backed BSLs
+  - [`e5f674a83ad8`](https://github.com/openshift/oadp-operator/commit/e5f674a83ad8832534d4cac0f80a60fb3ed0f3d7) Address CodeRabbit review on PR#2453
+  - [`42b932f82862`](https://github.com/openshift/oadp-operator/commit/42b932f82862770565953a2b045e0e8ccfb1d0c2) Always rebuild BSL config from CloudStorage CR, not conditionally
+  - [`ca9e5e1893fb`](https://github.com/openshift/oadp-operator/commit/ca9e5e1893fb0aaf460b3af7610c4102e6fd3097) Preserve nil BSL config when no source provides configuration
   - [`ab0db65a621b`](https://github.com/openshift/oadp-operator/commit/ab0db65a621bd7a68a0718f06c2f001becc558bd) Fix 2 CVEs
   - [`7edc1f553f68`](https://github.com/openshift/oadp-operator/commit/7edc1f553f68383098860edc7118d03cf99ea97a) OADP-8830: use correct selector for non-admin controller policy
   - [`acfe6acd0d61`](https://github.com/openshift/oadp-operator/commit/acfe6acd0d61ff5b4d64a06adf49fb3352139318) assert exact non-admin NetworkPolicy pod selector
   - [`a304f0736c76`](https://github.com/openshift/oadp-operator/commit/a304f0736c76ecce09c8357e69cda8a892e94177) Merge pull request #2460 from openshift-cherrypick-robot/cherry-pick-2452-to-oadp-1.6
+  - [`a2c82c6821f7`](https://github.com/openshift/oadp-operator/commit/a2c82c6821f71faff0280a25fe034a8b3ddbe806) fix(bsl): create Secret from inline CACert and use CACertRef for cert rotation
+  - [`d580758ad0ea`](https://github.com/openshift/oadp-operator/commit/d580758ad0ea80ace741230ac9fb4e710fd56381) fix(test): avoid import-shadowing of scheme package in new CACert secret test
+  - [`e990bc64d4b5`](https://github.com/openshift/oadp-operator/commit/e990bc64d4b548b6615471fb0bdaa1f5e7e1ef0a) fix(bsl): guard CACert secret against foreign ownership, propagate CACertRef resolution errors
+  - [`7b81be38c90a`](https://github.com/openshift/oadp-operator/commit/7b81be38c90aedcc833c5fbef8e07c77148df492) fix(bsl): make CACertRef precedence consistent across both CA cert consumers
+  - [`a06a53ca043a`](https://github.com/openshift/oadp-operator/commit/a06a53ca043a7e02b35672d6779190bf9f7d9f5c) docs(api): mark inline CACert deprecated in favor of CACertRef
+  - [`7b2dd3705829`](https://github.com/openshift/oadp-operator/commit/7b2dd37058292df1dfac3a8fcea038ec9d3a53ea) test(e2e): cover CACertRef alongside legacy CACert, add CloudStorage BSL coverage
+  - [`93256b93e366`](https://github.com/openshift/oadp-operator/commit/93256b93e3669b206e7bdec56481d9c75bbf26b3) test(e2e): set uploaderType in CloudStorage CACert E2E DPA spec
+  - [`bc6971ceacb4`](https://github.com/openshift/oadp-operator/commit/bc6971ceacb472a2ad8a5301cf529377a458201e) test(e2e): set CloudStorage prefix in CACert E2E DPA spec
+  - [`78bced9082f9`](https://github.com/openshift/oadp-operator/commit/78bced9082f9cd415520cb00cc6cae55ddeeebca) fix(e2e): set Default=true on CloudStorage cacert BSL
   - [`edffa5443b4a`](https://github.com/openshift/oadp-operator/commit/edffa5443b4a043f039ccbe1e207d012a50eddde) Merge pull request #2463 from openshift-cherrypick-robot/cherry-pick-2458-to-oadp-1.6
   - [`8d30cc9ad6b5`](https://github.com/openshift/oadp-operator/commit/8d30cc9ad6b5783e4a40b93562d10e1702bec30b) Merge pull request #2462 from oadp-rebasebot/cve-fix/oadp-1.6/20260921-1
   - [`8b6033177de1`](https://github.com/openshift/oadp-operator/commit/8b6033177de18c2473abf5a62e668e5333c82343) Merge pull request #2457 from openshift-cherrypick-robot/cherry-pick-2456-to-oadp-1.6
   - [`a92831677e98`](https://github.com/openshift/oadp-operator/commit/a92831677e98103a252495ba6f2c887b2ab8d81d) UPSTREAM: <drop>: Updating go modules
   - [`4f83c95fbf74`](https://github.com/openshift/oadp-operator/commit/4f83c95fbf7466c985eaaafd256313d493a72b8a) Merge pull request #2465 from oadp-rebasebot/rebase-bot-oadp-1.6
+  - [`3af0f05beb58`](https://github.com/openshift/oadp-operator/commit/3af0f05beb58ebf7395fed3cdd046d241c8ee969) Merge pull request #2464 from openshift-cherrypick-robot/cherry-pick-2454-to-oadp-1.6
+  - [`c68880e533af`](https://github.com/openshift/oadp-operator/commit/c68880e533af8fe1c38c4cb0f62351ce660c3c61) Merge pull request #2461 from openshift-cherrypick-robot/cherry-pick-2453-to-oadp-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `4365110ccbf8`
   - [`ecac71ac65bb`](https://github.com/openshift/velero/commit/ecac71ac65bb97139ec0d894d87bd8458e38cf85) Enforce resource filters on cluster-wide items (#10455)
   - [`ef95718d266c`](https://github.com/openshift/velero/commit/ef95718d266c0408750b7ea1982126d63ab90380) Add operation context to user-facing error messages
@@ -176,20 +191,35 @@ All 14 repos pinned at or after `v1.18.2-rc.2` (`c253c7fe37d7`)
   - [`4365110ccbf8`](https://github.com/openshift/velero/commit/4365110ccbf8c922796cf86b5f20976f559d59a9) Merge pull request #581 from oadp-rebasebot/rebase-bot-oadp-1.6
 
 **openshift-velero-plugin**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `45ae8e4d75dd` → `4f83c95fbf74`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `45ae8e4d75dd` → `c68880e533af`
   - [`b6e4028e29ff`](https://github.com/openshift/oadp-operator/commit/b6e4028e29ff3f335d8158319214bb68ec04c0ed) Grant VMFR controller PVC delete permission
   - [`9d80c2d13710`](https://github.com/openshift/oadp-operator/commit/9d80c2d137104f21d60d4d2059181293e6bbdb22) UPSTREAM: <drop>: Updating go modules
   - [`77e87f8b64d7`](https://github.com/openshift/oadp-operator/commit/77e87f8b64d74c6700606a4dd134bdaec434d232) fix(nodeagent): propagate PodConfig.PriorityClassName to node-agent ConfigMap
   - [`80ca36813bec`](https://github.com/openshift/oadp-operator/commit/80ca36813becaddd07befbfe84f0d735da323ab6) Merge pull request #2459 from oadp-rebasebot/rebase-bot-oadp-1.6
+  - [`da8a7d59763b`](https://github.com/openshift/oadp-operator/commit/da8a7d59763bb9c001115a390ab822ed4ebb107a) OADP-6065: auto-detect AWS region for CloudStorage-backed BSLs
+  - [`e5f674a83ad8`](https://github.com/openshift/oadp-operator/commit/e5f674a83ad8832534d4cac0f80a60fb3ed0f3d7) Address CodeRabbit review on PR#2453
+  - [`42b932f82862`](https://github.com/openshift/oadp-operator/commit/42b932f82862770565953a2b045e0e8ccfb1d0c2) Always rebuild BSL config from CloudStorage CR, not conditionally
+  - [`ca9e5e1893fb`](https://github.com/openshift/oadp-operator/commit/ca9e5e1893fb0aaf460b3af7610c4102e6fd3097) Preserve nil BSL config when no source provides configuration
   - [`ab0db65a621b`](https://github.com/openshift/oadp-operator/commit/ab0db65a621bd7a68a0718f06c2f001becc558bd) Fix 2 CVEs
   - [`7edc1f553f68`](https://github.com/openshift/oadp-operator/commit/7edc1f553f68383098860edc7118d03cf99ea97a) OADP-8830: use correct selector for non-admin controller policy
   - [`acfe6acd0d61`](https://github.com/openshift/oadp-operator/commit/acfe6acd0d61ff5b4d64a06adf49fb3352139318) assert exact non-admin NetworkPolicy pod selector
   - [`a304f0736c76`](https://github.com/openshift/oadp-operator/commit/a304f0736c76ecce09c8357e69cda8a892e94177) Merge pull request #2460 from openshift-cherrypick-robot/cherry-pick-2452-to-oadp-1.6
+  - [`a2c82c6821f7`](https://github.com/openshift/oadp-operator/commit/a2c82c6821f71faff0280a25fe034a8b3ddbe806) fix(bsl): create Secret from inline CACert and use CACertRef for cert rotation
+  - [`d580758ad0ea`](https://github.com/openshift/oadp-operator/commit/d580758ad0ea80ace741230ac9fb4e710fd56381) fix(test): avoid import-shadowing of scheme package in new CACert secret test
+  - [`e990bc64d4b5`](https://github.com/openshift/oadp-operator/commit/e990bc64d4b548b6615471fb0bdaa1f5e7e1ef0a) fix(bsl): guard CACert secret against foreign ownership, propagate CACertRef resolution errors
+  - [`7b81be38c90a`](https://github.com/openshift/oadp-operator/commit/7b81be38c90aedcc833c5fbef8e07c77148df492) fix(bsl): make CACertRef precedence consistent across both CA cert consumers
+  - [`a06a53ca043a`](https://github.com/openshift/oadp-operator/commit/a06a53ca043a7e02b35672d6779190bf9f7d9f5c) docs(api): mark inline CACert deprecated in favor of CACertRef
+  - [`7b2dd3705829`](https://github.com/openshift/oadp-operator/commit/7b2dd37058292df1dfac3a8fcea038ec9d3a53ea) test(e2e): cover CACertRef alongside legacy CACert, add CloudStorage BSL coverage
+  - [`93256b93e366`](https://github.com/openshift/oadp-operator/commit/93256b93e3669b206e7bdec56481d9c75bbf26b3) test(e2e): set uploaderType in CloudStorage CACert E2E DPA spec
+  - [`bc6971ceacb4`](https://github.com/openshift/oadp-operator/commit/bc6971ceacb472a2ad8a5301cf529377a458201e) test(e2e): set CloudStorage prefix in CACert E2E DPA spec
+  - [`78bced9082f9`](https://github.com/openshift/oadp-operator/commit/78bced9082f9cd415520cb00cc6cae55ddeeebca) fix(e2e): set Default=true on CloudStorage cacert BSL
   - [`edffa5443b4a`](https://github.com/openshift/oadp-operator/commit/edffa5443b4a043f039ccbe1e207d012a50eddde) Merge pull request #2463 from openshift-cherrypick-robot/cherry-pick-2458-to-oadp-1.6
   - [`8d30cc9ad6b5`](https://github.com/openshift/oadp-operator/commit/8d30cc9ad6b5783e4a40b93562d10e1702bec30b) Merge pull request #2462 from oadp-rebasebot/cve-fix/oadp-1.6/20260921-1
   - [`8b6033177de1`](https://github.com/openshift/oadp-operator/commit/8b6033177de18c2473abf5a62e668e5333c82343) Merge pull request #2457 from openshift-cherrypick-robot/cherry-pick-2456-to-oadp-1.6
   - [`a92831677e98`](https://github.com/openshift/oadp-operator/commit/a92831677e98103a252495ba6f2c887b2ab8d81d) UPSTREAM: <drop>: Updating go modules
   - [`4f83c95fbf74`](https://github.com/openshift/oadp-operator/commit/4f83c95fbf7466c985eaaafd256313d493a72b8a) Merge pull request #2465 from oadp-rebasebot/rebase-bot-oadp-1.6
+  - [`3af0f05beb58`](https://github.com/openshift/oadp-operator/commit/3af0f05beb58ebf7395fed3cdd046d241c8ee969) Merge pull request #2464 from openshift-cherrypick-robot/cherry-pick-2454-to-oadp-1.6
+  - [`c68880e533af`](https://github.com/openshift/oadp-operator/commit/c68880e533af8fe1c38c4cb0f62351ce660c3c61) Merge pull request #2461 from openshift-cherrypick-robot/cherry-pick-2453-to-oadp-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `4365110ccbf8`
   - [`ecac71ac65bb`](https://github.com/openshift/velero/commit/ecac71ac65bb97139ec0d894d87bd8458e38cf85) Enforce resource filters on cluster-wide items (#10455)
   - [`ef95718d266c`](https://github.com/openshift/velero/commit/ef95718d266c0408750b7ea1982126d63ab90380) Add operation context to user-facing error messages
@@ -494,20 +524,35 @@ All 14 repos pinned at or after `v1.18.2-rc.2` (`c253c7fe37d7`)
 - :zap: [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin/tree/oadp-1.6): `25e079bce7ab` → `24ca6dd477bd`
   - [`7d322931e9d0`](https://github.com/migtools/oadp-non-admin/commit/7d322931e9d034d34bd512f560f480683f1ae584) UPSTREAM: <drop>: Updating go modules
   - [`24ca6dd477bd`](https://github.com/migtools/oadp-non-admin/commit/24ca6dd477bd922a4117a7df43266b10094f979e) Merge pull request #386 from oadp-rebasebot/rebase-bot-oadp-1.6
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `45ae8e4d75dd` → `4f83c95fbf74`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `45ae8e4d75dd` → `c68880e533af`
   - [`b6e4028e29ff`](https://github.com/openshift/oadp-operator/commit/b6e4028e29ff3f335d8158319214bb68ec04c0ed) Grant VMFR controller PVC delete permission
   - [`9d80c2d13710`](https://github.com/openshift/oadp-operator/commit/9d80c2d137104f21d60d4d2059181293e6bbdb22) UPSTREAM: <drop>: Updating go modules
   - [`77e87f8b64d7`](https://github.com/openshift/oadp-operator/commit/77e87f8b64d74c6700606a4dd134bdaec434d232) fix(nodeagent): propagate PodConfig.PriorityClassName to node-agent ConfigMap
   - [`80ca36813bec`](https://github.com/openshift/oadp-operator/commit/80ca36813becaddd07befbfe84f0d735da323ab6) Merge pull request #2459 from oadp-rebasebot/rebase-bot-oadp-1.6
+  - [`da8a7d59763b`](https://github.com/openshift/oadp-operator/commit/da8a7d59763bb9c001115a390ab822ed4ebb107a) OADP-6065: auto-detect AWS region for CloudStorage-backed BSLs
+  - [`e5f674a83ad8`](https://github.com/openshift/oadp-operator/commit/e5f674a83ad8832534d4cac0f80a60fb3ed0f3d7) Address CodeRabbit review on PR#2453
+  - [`42b932f82862`](https://github.com/openshift/oadp-operator/commit/42b932f82862770565953a2b045e0e8ccfb1d0c2) Always rebuild BSL config from CloudStorage CR, not conditionally
+  - [`ca9e5e1893fb`](https://github.com/openshift/oadp-operator/commit/ca9e5e1893fb0aaf460b3af7610c4102e6fd3097) Preserve nil BSL config when no source provides configuration
   - [`ab0db65a621b`](https://github.com/openshift/oadp-operator/commit/ab0db65a621bd7a68a0718f06c2f001becc558bd) Fix 2 CVEs
   - [`7edc1f553f68`](https://github.com/openshift/oadp-operator/commit/7edc1f553f68383098860edc7118d03cf99ea97a) OADP-8830: use correct selector for non-admin controller policy
   - [`acfe6acd0d61`](https://github.com/openshift/oadp-operator/commit/acfe6acd0d61ff5b4d64a06adf49fb3352139318) assert exact non-admin NetworkPolicy pod selector
   - [`a304f0736c76`](https://github.com/openshift/oadp-operator/commit/a304f0736c76ecce09c8357e69cda8a892e94177) Merge pull request #2460 from openshift-cherrypick-robot/cherry-pick-2452-to-oadp-1.6
+  - [`a2c82c6821f7`](https://github.com/openshift/oadp-operator/commit/a2c82c6821f71faff0280a25fe034a8b3ddbe806) fix(bsl): create Secret from inline CACert and use CACertRef for cert rotation
+  - [`d580758ad0ea`](https://github.com/openshift/oadp-operator/commit/d580758ad0ea80ace741230ac9fb4e710fd56381) fix(test): avoid import-shadowing of scheme package in new CACert secret test
+  - [`e990bc64d4b5`](https://github.com/openshift/oadp-operator/commit/e990bc64d4b548b6615471fb0bdaa1f5e7e1ef0a) fix(bsl): guard CACert secret against foreign ownership, propagate CACertRef resolution errors
+  - [`7b81be38c90a`](https://github.com/openshift/oadp-operator/commit/7b81be38c90aedcc833c5fbef8e07c77148df492) fix(bsl): make CACertRef precedence consistent across both CA cert consumers
+  - [`a06a53ca043a`](https://github.com/openshift/oadp-operator/commit/a06a53ca043a7e02b35672d6779190bf9f7d9f5c) docs(api): mark inline CACert deprecated in favor of CACertRef
+  - [`7b2dd3705829`](https://github.com/openshift/oadp-operator/commit/7b2dd37058292df1dfac3a8fcea038ec9d3a53ea) test(e2e): cover CACertRef alongside legacy CACert, add CloudStorage BSL coverage
+  - [`93256b93e366`](https://github.com/openshift/oadp-operator/commit/93256b93e3669b206e7bdec56481d9c75bbf26b3) test(e2e): set uploaderType in CloudStorage CACert E2E DPA spec
+  - [`bc6971ceacb4`](https://github.com/openshift/oadp-operator/commit/bc6971ceacb472a2ad8a5301cf529377a458201e) test(e2e): set CloudStorage prefix in CACert E2E DPA spec
+  - [`78bced9082f9`](https://github.com/openshift/oadp-operator/commit/78bced9082f9cd415520cb00cc6cae55ddeeebca) fix(e2e): set Default=true on CloudStorage cacert BSL
   - [`edffa5443b4a`](https://github.com/openshift/oadp-operator/commit/edffa5443b4a043f039ccbe1e207d012a50eddde) Merge pull request #2463 from openshift-cherrypick-robot/cherry-pick-2458-to-oadp-1.6
   - [`8d30cc9ad6b5`](https://github.com/openshift/oadp-operator/commit/8d30cc9ad6b5783e4a40b93562d10e1702bec30b) Merge pull request #2462 from oadp-rebasebot/cve-fix/oadp-1.6/20260921-1
   - [`8b6033177de1`](https://github.com/openshift/oadp-operator/commit/8b6033177de18c2473abf5a62e668e5333c82343) Merge pull request #2457 from openshift-cherrypick-robot/cherry-pick-2456-to-oadp-1.6
   - [`a92831677e98`](https://github.com/openshift/oadp-operator/commit/a92831677e98103a252495ba6f2c887b2ab8d81d) UPSTREAM: <drop>: Updating go modules
   - [`4f83c95fbf74`](https://github.com/openshift/oadp-operator/commit/4f83c95fbf7466c985eaaafd256313d493a72b8a) Merge pull request #2465 from oadp-rebasebot/rebase-bot-oadp-1.6
+  - [`3af0f05beb58`](https://github.com/openshift/oadp-operator/commit/3af0f05beb58ebf7395fed3cdd046d241c8ee969) Merge pull request #2464 from openshift-cherrypick-robot/cherry-pick-2454-to-oadp-1.6
+  - [`c68880e533af`](https://github.com/openshift/oadp-operator/commit/c68880e533af8fe1c38c4cb0f62351ce660c3c61) Merge pull request #2461 from openshift-cherrypick-robot/cherry-pick-2453-to-oadp-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `4365110ccbf8`
   - [`ecac71ac65bb`](https://github.com/openshift/velero/commit/ecac71ac65bb97139ec0d894d87bd8458e38cf85) Enforce resource filters on cluster-wide items (#10455)
   - [`ef95718d266c`](https://github.com/openshift/velero/commit/ef95718d266c0408750b7ea1982126d63ab90380) Add operation context to user-facing error messages
@@ -795,20 +840,35 @@ All 14 repos pinned at or after `v1.18.2-rc.2` (`c253c7fe37d7`)
 - :zap: [migtools/oadp-non-admin](https://github.com/migtools/oadp-non-admin/tree/oadp-1.6): `25e079bce7ab` → `24ca6dd477bd`
   - [`7d322931e9d0`](https://github.com/migtools/oadp-non-admin/commit/7d322931e9d034d34bd512f560f480683f1ae584) UPSTREAM: <drop>: Updating go modules
   - [`24ca6dd477bd`](https://github.com/migtools/oadp-non-admin/commit/24ca6dd477bd922a4117a7df43266b10094f979e) Merge pull request #386 from oadp-rebasebot/rebase-bot-oadp-1.6
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `45ae8e4d75dd` → `4f83c95fbf74`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.6): `45ae8e4d75dd` → `c68880e533af`
   - [`b6e4028e29ff`](https://github.com/openshift/oadp-operator/commit/b6e4028e29ff3f335d8158319214bb68ec04c0ed) Grant VMFR controller PVC delete permission
   - [`9d80c2d13710`](https://github.com/openshift/oadp-operator/commit/9d80c2d137104f21d60d4d2059181293e6bbdb22) UPSTREAM: <drop>: Updating go modules
   - [`77e87f8b64d7`](https://github.com/openshift/oadp-operator/commit/77e87f8b64d74c6700606a4dd134bdaec434d232) fix(nodeagent): propagate PodConfig.PriorityClassName to node-agent ConfigMap
   - [`80ca36813bec`](https://github.com/openshift/oadp-operator/commit/80ca36813becaddd07befbfe84f0d735da323ab6) Merge pull request #2459 from oadp-rebasebot/rebase-bot-oadp-1.6
+  - [`da8a7d59763b`](https://github.com/openshift/oadp-operator/commit/da8a7d59763bb9c001115a390ab822ed4ebb107a) OADP-6065: auto-detect AWS region for CloudStorage-backed BSLs
+  - [`e5f674a83ad8`](https://github.com/openshift/oadp-operator/commit/e5f674a83ad8832534d4cac0f80a60fb3ed0f3d7) Address CodeRabbit review on PR#2453
+  - [`42b932f82862`](https://github.com/openshift/oadp-operator/commit/42b932f82862770565953a2b045e0e8ccfb1d0c2) Always rebuild BSL config from CloudStorage CR, not conditionally
+  - [`ca9e5e1893fb`](https://github.com/openshift/oadp-operator/commit/ca9e5e1893fb0aaf460b3af7610c4102e6fd3097) Preserve nil BSL config when no source provides configuration
   - [`ab0db65a621b`](https://github.com/openshift/oadp-operator/commit/ab0db65a621bd7a68a0718f06c2f001becc558bd) Fix 2 CVEs
   - [`7edc1f553f68`](https://github.com/openshift/oadp-operator/commit/7edc1f553f68383098860edc7118d03cf99ea97a) OADP-8830: use correct selector for non-admin controller policy
   - [`acfe6acd0d61`](https://github.com/openshift/oadp-operator/commit/acfe6acd0d61ff5b4d64a06adf49fb3352139318) assert exact non-admin NetworkPolicy pod selector
   - [`a304f0736c76`](https://github.com/openshift/oadp-operator/commit/a304f0736c76ecce09c8357e69cda8a892e94177) Merge pull request #2460 from openshift-cherrypick-robot/cherry-pick-2452-to-oadp-1.6
+  - [`a2c82c6821f7`](https://github.com/openshift/oadp-operator/commit/a2c82c6821f71faff0280a25fe034a8b3ddbe806) fix(bsl): create Secret from inline CACert and use CACertRef for cert rotation
+  - [`d580758ad0ea`](https://github.com/openshift/oadp-operator/commit/d580758ad0ea80ace741230ac9fb4e710fd56381) fix(test): avoid import-shadowing of scheme package in new CACert secret test
+  - [`e990bc64d4b5`](https://github.com/openshift/oadp-operator/commit/e990bc64d4b548b6615471fb0bdaa1f5e7e1ef0a) fix(bsl): guard CACert secret against foreign ownership, propagate CACertRef resolution errors
+  - [`7b81be38c90a`](https://github.com/openshift/oadp-operator/commit/7b81be38c90aedcc833c5fbef8e07c77148df492) fix(bsl): make CACertRef precedence consistent across both CA cert consumers
+  - [`a06a53ca043a`](https://github.com/openshift/oadp-operator/commit/a06a53ca043a7e02b35672d6779190bf9f7d9f5c) docs(api): mark inline CACert deprecated in favor of CACertRef
+  - [`7b2dd3705829`](https://github.com/openshift/oadp-operator/commit/7b2dd37058292df1dfac3a8fcea038ec9d3a53ea) test(e2e): cover CACertRef alongside legacy CACert, add CloudStorage BSL coverage
+  - [`93256b93e366`](https://github.com/openshift/oadp-operator/commit/93256b93e3669b206e7bdec56481d9c75bbf26b3) test(e2e): set uploaderType in CloudStorage CACert E2E DPA spec
+  - [`bc6971ceacb4`](https://github.com/openshift/oadp-operator/commit/bc6971ceacb472a2ad8a5301cf529377a458201e) test(e2e): set CloudStorage prefix in CACert E2E DPA spec
+  - [`78bced9082f9`](https://github.com/openshift/oadp-operator/commit/78bced9082f9cd415520cb00cc6cae55ddeeebca) fix(e2e): set Default=true on CloudStorage cacert BSL
   - [`edffa5443b4a`](https://github.com/openshift/oadp-operator/commit/edffa5443b4a043f039ccbe1e207d012a50eddde) Merge pull request #2463 from openshift-cherrypick-robot/cherry-pick-2458-to-oadp-1.6
   - [`8d30cc9ad6b5`](https://github.com/openshift/oadp-operator/commit/8d30cc9ad6b5783e4a40b93562d10e1702bec30b) Merge pull request #2462 from oadp-rebasebot/cve-fix/oadp-1.6/20260921-1
   - [`8b6033177de1`](https://github.com/openshift/oadp-operator/commit/8b6033177de18c2473abf5a62e668e5333c82343) Merge pull request #2457 from openshift-cherrypick-robot/cherry-pick-2456-to-oadp-1.6
   - [`a92831677e98`](https://github.com/openshift/oadp-operator/commit/a92831677e98103a252495ba6f2c887b2ab8d81d) UPSTREAM: <drop>: Updating go modules
   - [`4f83c95fbf74`](https://github.com/openshift/oadp-operator/commit/4f83c95fbf7466c985eaaafd256313d493a72b8a) Merge pull request #2465 from oadp-rebasebot/rebase-bot-oadp-1.6
+  - [`3af0f05beb58`](https://github.com/openshift/oadp-operator/commit/3af0f05beb58ebf7395fed3cdd046d241c8ee969) Merge pull request #2464 from openshift-cherrypick-robot/cherry-pick-2454-to-oadp-1.6
+  - [`c68880e533af`](https://github.com/openshift/oadp-operator/commit/c68880e533af8fe1c38c4cb0f62351ce660c3c61) Merge pull request #2461 from openshift-cherrypick-robot/cherry-pick-2453-to-oadp-1.6
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.6): `e81ee90062e6` → `4365110ccbf8`
   - [`ecac71ac65bb`](https://github.com/openshift/velero/commit/ecac71ac65bb97139ec0d894d87bd8458e38cf85) Enforce resource filters on cluster-wide items (#10455)
   - [`ef95718d266c`](https://github.com/openshift/velero/commit/ef95718d266c0408750b7ea1982126d63ab90380) Add operation context to user-facing error messages
