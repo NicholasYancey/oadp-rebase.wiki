@@ -58,43 +58,41 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-12/18 repos ready (66%) | 6 error(s) | :mailbox_with_mail: bot triggered 0 times, 64 opened prs, 60 merged prs
+15/18 repos ready (83%) | 3 error(s) | :mailbox_with_mail: bot triggered 0 times, 67 opened prs, 63 merged prs
 
 :white_check_mark: Velero `v1.18.2-rc.2` — all 14 repos aligned
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [oadp-vm-file-restore #110](https://github.com/migtools/oadp-vm-file-restore/pull/110) Wave 4 · **today**
+> Latest PR: [oadp-must-gather #171](https://github.com/openshift/oadp-must-gather/pull/171) Wave 5 · **today**
 
-- :construction: [Wave 4 — Downstream Controllers (1/4)](Rebase-Status-oadp-1.6#construction-wave-4--downstream-controllers-14)
 - :construction: [Wave 5 — Final Dependents (0/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-03)
 
 **Open rebase PRs:**
 
-- [oadp-non-admin #387](https://github.com/migtools/oadp-non-admin/pull/387) — Wave 4 (2026-09-23)
-- [kubevirt-datamover-controller #241](https://github.com/migtools/kubevirt-datamover-controller/pull/241) — Wave 4 (2026-09-23)
-- [oadp-vm-file-restore #110](https://github.com/migtools/oadp-vm-file-restore/pull/110) — Wave 4 (2026-09-23)
+- [oadp-must-gather #171](https://github.com/openshift/oadp-must-gather/pull/171) — Wave 5 (2026-09-24)
+- [oadp-cli #275](https://github.com/migtools/oadp-cli/pull/275) — Wave 5 (2026-09-24)
+- [kubevirt-datamover-plugin #66](https://github.com/migtools/kubevirt-datamover-plugin/pull/66) — Wave 5 (2026-09-24)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.6*
-12/18 repos ready (66%) | 6 error(s) | :mailbox_with_mail: bot triggered 0 times, 64 opened prs, 60 merged prs
+15/18 repos ready (83%) | 3 error(s) | :mailbox_with_mail: bot triggered 0 times, 67 opened prs, 63 merged prs
 :white_check_mark: Velero v1.18.2-rc.2 — all 14 repos aligned
 :white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
-  • Wave 4 — Downstream Controllers (1/4)
   • Wave 5 — Final Dependents (0/3)
 
 :memo: Open rebase PRs:
-  • oadp-non-admin #387 — Wave 4 (2026-09-23)
-    https://github.com/migtools/oadp-non-admin/pull/387
-  • kubevirt-datamover-controller #241 — Wave 4 (2026-09-23)
-    https://github.com/migtools/kubevirt-datamover-controller/pull/241
-  • oadp-vm-file-restore #110 — Wave 4 (2026-09-23)
-    https://github.com/migtools/oadp-vm-file-restore/pull/110
+  • oadp-must-gather #171 — Wave 5 (2026-09-24)
+    https://github.com/openshift/oadp-must-gather/pull/171
+  • oadp-cli #275 — Wave 5 (2026-09-24)
+    https://github.com/migtools/oadp-cli/pull/275
+  • kubevirt-datamover-plugin #66 — Wave 5 (2026-09-24)
+    https://github.com/migtools/kubevirt-datamover-plugin/pull/66
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.6
 ```
