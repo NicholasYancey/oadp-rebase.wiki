@@ -58,21 +58,33 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-18/18 repos ready (100%) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
+18/18 repos ready (100%) | :mailbox_with_mail: bot triggered 0 times, 1 opened prs, 0 merged prs
 
 :white_check_mark: Velero `v1.18.2-rc.2` — all 14 repos aligned
 
-:white_check_mark: No open CVE fix PRs
+:shield: 1 open CVE fix PR(s) — [details](Rebase-Status-oadp-1.6#shield-open-cve-fix-prs-1)
 
+> Latest PR: [openshift-velero-plugin #483](https://github.com/openshift/openshift-velero-plugin/pull/483) Wave 4 · **today**
+
+
+**Open rebase PRs:**
+
+- [openshift-velero-plugin #483](https://github.com/openshift/openshift-velero-plugin/pull/483) — Wave 4 (2026-09-28)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.6*
-18/18 repos ready (100%) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
+18/18 repos ready (100%) | :mailbox_with_mail: bot triggered 0 times, 1 opened prs, 0 merged prs
 :white_check_mark: Velero v1.18.2-rc.2 — all 14 repos aligned
-:white_check_mark: No open CVE fix PRs
+:shield: 1 open CVE fix PR(s)
+  • openshift/openshift-velero-plugin #483 — Fix 4 CVEs (CVE-2025-52881, CVE-2025-66506, CVE-2026-49478, ...)
+    https://github.com/openshift/openshift-velero-plugin/pull/483
+
+:memo: Open rebase PRs:
+  • openshift-velero-plugin #483 — Wave 4 (2026-09-28)
+    https://github.com/openshift/openshift-velero-plugin/pull/483
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.6
 ```
