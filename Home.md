@@ -58,7 +58,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-10/18 repos ready (55%) | 8 error(s) | :mailbox_with_mail: bot triggered 0 times, 16 opened prs, 9 merged prs
+4/18 repos ready (22%) | 14 error(s) | :mailbox_with_mail: bot triggered 0 times, 16 opened prs, 10 merged prs
 
 :white_check_mark: Velero `v1.18.2-rc.2` — all 14 repos aligned
 
@@ -66,7 +66,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 > Latest PR: [oadp-must-gather #172](https://github.com/openshift/oadp-must-gather/pull/172) Wave 5 · **today**
 
-- :construction: [Wave 3 — Plugins and Operator (6/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-67)
+- :construction: [Wave 3 — Plugins and Operator (0/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-07)
 - :construction: [Wave 4 — Downstream Controllers (0/4)](Rebase-Status-oadp-1.6#construction-wave-4--downstream-controllers-04)
 - :construction: [Wave 5 — Final Dependents (0/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-03)
 
@@ -74,7 +74,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 - [oadp-operator #2471](https://github.com/openshift/oadp-operator/pull/2471) — Wave 3 (2026-09-29)
 - [oadp-non-admin #388](https://github.com/migtools/oadp-non-admin/pull/388) — Wave 4 (2026-09-29)
-- [openshift-velero-plugin #484](https://github.com/openshift/openshift-velero-plugin/pull/484) — Wave 4 (2026-09-29)
 - [kubevirt-datamover-controller #242](https://github.com/migtools/kubevirt-datamover-controller/pull/242) — Wave 4 (2026-09-29)
 - [oadp-must-gather #172](https://github.com/openshift/oadp-must-gather/pull/172) — Wave 5 (2026-09-29)
 - [oadp-cli #276](https://github.com/migtools/oadp-cli/pull/276) — Wave 5 (2026-09-29)
@@ -85,12 +84,12 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ```
 *OADP Rebase Status: oadp-1.6*
-10/18 repos ready (55%) | 8 error(s) | :mailbox_with_mail: bot triggered 0 times, 16 opened prs, 9 merged prs
+4/18 repos ready (22%) | 14 error(s) | :mailbox_with_mail: bot triggered 0 times, 16 opened prs, 10 merged prs
 :white_check_mark: Velero v1.18.2-rc.2 — all 14 repos aligned
 :white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
-  • Wave 3 — Plugins and Operator (6/7)
+  • Wave 3 — Plugins and Operator (0/7)
   • Wave 4 — Downstream Controllers (0/4)
   • Wave 5 — Final Dependents (0/3)
 
@@ -99,8 +98,6 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
     https://github.com/openshift/oadp-operator/pull/2471
   • oadp-non-admin #388 — Wave 4 (2026-09-29)
     https://github.com/migtools/oadp-non-admin/pull/388
-  • openshift-velero-plugin #484 — Wave 4 (2026-09-29)
-    https://github.com/openshift/openshift-velero-plugin/pull/484
   • kubevirt-datamover-controller #242 — Wave 4 (2026-09-29)
     https://github.com/migtools/kubevirt-datamover-controller/pull/242
   • oadp-must-gather #172 — Wave 5 (2026-09-29)
