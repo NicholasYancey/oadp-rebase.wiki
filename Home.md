@@ -58,21 +58,45 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-18/18 repos ready (100%) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
+8/18 repos ready (44%) | 10 error(s) | :mailbox_with_mail: bot triggered 0 times, 7 opened prs, 4 merged prs
 
 :white_check_mark: Velero `v1.18.2-rc.2` — all 14 repos aligned
 
 :white_check_mark: No open CVE fix PRs
 
+> Latest PR: [velero-plugin-for-microsoft-azure #178](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/178) Wave 3 · **today**
+
+- :construction: [Wave 3 — Plugins and Operator (4/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-47)
+- :construction: [Wave 4 — Downstream Controllers (0/4)](Rebase-Status-oadp-1.6#construction-wave-4--downstream-controllers-04)
+- :construction: [Wave 5 — Final Dependents (0/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-03)
+
+**Open rebase PRs:**
+
+- [oadp-operator #2474](https://github.com/openshift/oadp-operator/pull/2474) — Wave 3 (2026-10-01)
+- [velero-plugin-for-legacy-aws #118](https://github.com/openshift/velero-plugin-for-legacy-aws/pull/118) — Wave 3 (2026-10-01)
+- [velero-plugin-for-microsoft-azure #178](https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/178) — Wave 3 (2026-10-01)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.6*
-18/18 repos ready (100%) | :mailbox_with_mail: bot triggered 0 times, 0 opened prs, 0 merged prs
+8/18 repos ready (44%) | 10 error(s) | :mailbox_with_mail: bot triggered 0 times, 7 opened prs, 4 merged prs
 :white_check_mark: Velero v1.18.2-rc.2 — all 14 repos aligned
 :white_check_mark: No open CVE fix PRs
+
+:construction: Waves needing attention:
+  • Wave 3 — Plugins and Operator (4/7)
+  • Wave 4 — Downstream Controllers (0/4)
+  • Wave 5 — Final Dependents (0/3)
+
+:memo: Open rebase PRs:
+  • oadp-operator #2474 — Wave 3 (2026-10-01)
+    https://github.com/openshift/oadp-operator/pull/2474
+  • velero-plugin-for-legacy-aws #118 — Wave 3 (2026-10-01)
+    https://github.com/openshift/velero-plugin-for-legacy-aws/pull/118
+  • velero-plugin-for-microsoft-azure #178 — Wave 3 (2026-10-01)
+    https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/178
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.6
 ```
