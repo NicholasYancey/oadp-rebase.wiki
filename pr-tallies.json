@@ -55,7 +55,7 @@
     ]
   },
   "oadp-1.6": {
-    "reset_at": "2026-09-28T03:13:46.949699509Z",
+    "reset_at": "2026-10-01T01:46:44.934764543Z",
     "history": [
       {
         "date": "2026-09-24",
@@ -63,6 +63,13 @@
         "triggered": 0,
         "opened": 67,
         "merged": 66
+      },
+      {
+        "date": "2026-10-01",
+        "score": "18/18 repos ready (100%)",
+        "triggered": 0,
+        "opened": 25,
+        "merged": 25
       }
     ]
   },
