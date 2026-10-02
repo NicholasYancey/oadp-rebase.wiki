@@ -58,35 +58,21 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-17/18 repos ready (94%) | 1 error(s) | :mailbox_with_mail: bot triggered 0 times, 14 opened prs, 13 merged prs
+18/18 repos ready (100%) | :mailbox_with_mail: bot triggered 0 times, 14 opened prs, 14 merged prs
 
 :white_check_mark: Velero `v1.18.2-rc.2` — all 14 repos aligned
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [kubevirt-datamover-plugin #69](https://github.com/migtools/kubevirt-datamover-plugin/pull/69) Wave 5 · **today**
-
-- :construction: [Wave 5 — Final Dependents (2/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-23)
-
-**Open rebase PRs:**
-
-- [kubevirt-datamover-plugin #69](https://github.com/migtools/kubevirt-datamover-plugin/pull/69) — Wave 5 (2026-10-02)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.6*
-17/18 repos ready (94%) | 1 error(s) | :mailbox_with_mail: bot triggered 0 times, 14 opened prs, 13 merged prs
+18/18 repos ready (100%) | :mailbox_with_mail: bot triggered 0 times, 14 opened prs, 14 merged prs
 :white_check_mark: Velero v1.18.2-rc.2 — all 14 repos aligned
 :white_check_mark: No open CVE fix PRs
-
-:construction: Waves needing attention:
-  • Wave 5 — Final Dependents (2/3)
-
-:memo: Open rebase PRs:
-  • kubevirt-datamover-plugin #69 — Wave 5 (2026-10-02)
-    https://github.com/migtools/kubevirt-datamover-plugin/pull/69
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.6
 ```
@@ -192,6 +178,7 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 | Date | Score | Triggered | Opened | Merged |
 |------|-------|-----------|--------|--------|
+| 2026-10-02 | 18/18 repos ready (100%) | 0 | 14 | 14 |
 | 2026-10-01 | 18/18 repos ready (100%) | 0 | 25 | 25 |
 | 2026-09-24 | 18/18 repos ready (100%) | 0 | 67 | 66 |
 
