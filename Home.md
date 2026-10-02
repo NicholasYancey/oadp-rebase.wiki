@@ -58,39 +58,35 @@ Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oa
 
 ## [oadp-1.6](Rebase-Status-oadp-1.6)
 
-10/18 repos ready (55%) | 8 error(s) | :mailbox_with_mail: bot triggered 0 times, 7 opened prs, 6 merged prs
+17/18 repos ready (94%) | 1 error(s) | :mailbox_with_mail: bot triggered 0 times, 14 opened prs, 13 merged prs
 
 :white_check_mark: Velero `v1.18.2-rc.2` — all 14 repos aligned
 
 :white_check_mark: No open CVE fix PRs
 
-> Latest PR: [oadp-operator #2474](https://github.com/openshift/oadp-operator/pull/2474) Wave 3 · **today**
+> Latest PR: [kubevirt-datamover-plugin #69](https://github.com/migtools/kubevirt-datamover-plugin/pull/69) Wave 5 · **today**
 
-- :construction: [Wave 3 — Plugins and Operator (6/7)](Rebase-Status-oadp-1.6#construction-wave-3--plugins-and-operator-67)
-- :construction: [Wave 4 — Downstream Controllers (0/4)](Rebase-Status-oadp-1.6#construction-wave-4--downstream-controllers-04)
-- :construction: [Wave 5 — Final Dependents (0/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-03)
+- :construction: [Wave 5 — Final Dependents (2/3)](Rebase-Status-oadp-1.6#construction-wave-5--final-dependents-23)
 
 **Open rebase PRs:**
 
-- [oadp-operator #2474](https://github.com/openshift/oadp-operator/pull/2474) — Wave 3 (2026-10-01)
+- [kubevirt-datamover-plugin #69](https://github.com/migtools/kubevirt-datamover-plugin/pull/69) — Wave 5 (2026-10-02)
 
 <details>
 <summary>Copy</summary>
 
 ```
 *OADP Rebase Status: oadp-1.6*
-10/18 repos ready (55%) | 8 error(s) | :mailbox_with_mail: bot triggered 0 times, 7 opened prs, 6 merged prs
+17/18 repos ready (94%) | 1 error(s) | :mailbox_with_mail: bot triggered 0 times, 14 opened prs, 13 merged prs
 :white_check_mark: Velero v1.18.2-rc.2 — all 14 repos aligned
 :white_check_mark: No open CVE fix PRs
 
 :construction: Waves needing attention:
-  • Wave 3 — Plugins and Operator (6/7)
-  • Wave 4 — Downstream Controllers (0/4)
-  • Wave 5 — Final Dependents (0/3)
+  • Wave 5 — Final Dependents (2/3)
 
 :memo: Open rebase PRs:
-  • oadp-operator #2474 — Wave 3 (2026-10-01)
-    https://github.com/openshift/oadp-operator/pull/2474
+  • kubevirt-datamover-plugin #69 — Wave 5 (2026-10-02)
+    https://github.com/migtools/kubevirt-datamover-plugin/pull/69
 
 Full status: https://github.com/oadp-rebasebot/oadp-rebase/wiki/Rebase-Status-oadp-1.6
 ```
