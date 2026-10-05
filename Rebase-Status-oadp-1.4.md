@@ -1,6 +1,6 @@
 # OADP Rebase Status: oadp-1.4
 
-_Generated 2026-10-05 11:07 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
+_Generated 2026-10-05 20:07 UTC_ | [Rebase Repository](https://github.com/oadp-rebasebot/oadp-rebase)
 
 **2/11 repos ready (18%)** | 9 errors
 
@@ -35,7 +35,7 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
 
 | Component | Upstream | Rebase CI | PR | Rebase | Go | CI | Deps | Drift | Quay | Konflux |
 | --- | --- | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| [velero](https://github.com/openshift/velero/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.14.0](https://github.com/velero-io/velero/tree/v1.14.0) | [![oadp-1.4](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-4)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-4) | — | [✅](https://github.com/oadp-rebasebot/velero/tree/rebase-bot-oadp-1.4) | [1.25.0](https://github.com/openshift/velero/blob/oadp-1.4/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero) | 2/2 | ✅ | [2026-10-05](https://quay.io/repository/konveyor/velero?tab=tags) [(2/2)](#images-velero) | [rhel_9_golang_1.25](https://github.com/openshift/velero/blob/oadp-1.4/konflux.Dockerfile) |
+| [velero](https://github.com/openshift/velero/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) | [v1.14.0](https://github.com/velero-io/velero/tree/v1.14.0) | [![oadp-1.4](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-4)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-openshift-velero-oadp-1-4) | — | [✅](https://github.com/oadp-rebasebot/velero/tree/rebase-bot-oadp-1.4) | [1.25.0](https://github.com/openshift/velero/blob/oadp-1.4/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/openshift/velero) | 2/2 | ✅ | [2026-10-05](https://quay.io/repository/konveyor/velero-restore-helper?tab=tags) [(2/2)](#images-velero) | [rhel_9_golang_1.25](https://github.com/openshift/velero/blob/oadp-1.4/konflux.Dockerfile) |
 
 **velero**
 
@@ -103,7 +103,7 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
 | [oadp-cli](https://github.com/migtools/oadp-cli/pulls?q=is%3Apr+(is%3Aopen+OR+is%3Aclosed)+in%3Atitle+%22Merge+https%3A%2F%2Fgithub.com%2F%22) |  | [![oadp-1.4](https://prow.ci.openshift.org/badge.svg?jobs=periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-cli-oadp-1-4)](https://prow.ci.openshift.org/job-history/gs/origin-ci-test/logs/periodic-ci-openshift-eng-rebasebot-main-migtools-oadp-cli-oadp-1-4) | — | [✅](https://github.com/oadp-rebasebot/oadp-cli/tree/rebase-bot-oadp-1.4) | [1.25.0](https://github.com/migtools/oadp-cli/blob/oadp-1.4/go.mod) | [✅](https://github.com/openshift/release/tree/master/ci-operator/config/migtools/oadp-cli) | 1/2 | — | [2026-10-05](https://quay.io/repository/konveyor/oadp-cli-binaries?tab=tags) | [rhel_9_golang_1.25](https://github.com/migtools/oadp-cli/blob/oadp-1.4/konflux.Dockerfile) |
 
 **oadp-must-gather**
-- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.4): `9744818c8909` → `c0b5d8408adc`
+- :zap: [openshift/oadp-operator](https://github.com/openshift/oadp-operator/tree/oadp-1.4): `9744818c8909` → `3aabcf069ded`
   - [`d6d25ac40ab4`](https://github.com/openshift/oadp-operator/commit/d6d25ac40ab4fcf158623a909e6b59b4dd5ab92d) Make controller-gen/kustomize/golangci-lint version checks reliable
   - [`af5468b0883c`](https://github.com/openshift/oadp-operator/commit/af5468b0883c730044aa99a6d913a6b0338bda2c) Fix envtest arch-check to test exit code 126 specifically
   - [`ef5af152ac28`](https://github.com/openshift/oadp-operator/commit/ef5af152ac289836e24c57d3f74493ef174cea93) Extend arch-check to controller-gen/kustomize/golangci-lint too
@@ -116,6 +116,12 @@ All 9 repos pinned at or after `v1.14.0` (`2fc6300f2239`)
   - [`ceb152b754b5`](https://github.com/openshift/oadp-operator/commit/ceb152b754b569647bf0788169ca621b0e50eed7) Add --ginkgo.junit-report flag to oadp-1.4 test-e2e target
   - [`431ca46e0000`](https://github.com/openshift/oadp-operator/commit/431ca46e00006d42be0484fa58c6d894673f5032) Merge pull request #2411 from kaovilai/issue-2410-oadp-1.4-junit-report
   - [`c0b5d8408adc`](https://github.com/openshift/oadp-operator/commit/c0b5d8408adc2e2a673af9945abbb396d854c054) Merge pull request #2368 from kaovilai/fix-tool-version-check-oadp-1.4
+  - [`da4f1cc07c66`](https://github.com/openshift/oadp-operator/commit/da4f1cc07c667117635f31fef38e32b30c334a89) oadp-1.5: OADP-6765: feat(bsl): concatenate all CA certificates from BSLs and include system defaults (#1969)
+  - [`71b3622580b4`](https://github.com/openshift/oadp-operator/commit/71b3622580b4d4dc21e10a9c9afd8637b6533da6) fix: include missing bsl.go changes from original PR
+  - [`f7f0c7bb1bdb`](https://github.com/openshift/oadp-operator/commit/f7f0c7bb1bdb1bafc10839899ae896d6880abf32) fix: align DPA namespace with CloudStorage namespace in test
+  - [`6b45016621e3`](https://github.com/openshift/oadp-operator/commit/6b45016621e359b5aa606def944a5dea9b4c17d5) OADP-8835: fix CA cert ConfigMap creation in processCACertForBSLs
+  - [`9a0d51616944`](https://github.com/openshift/oadp-operator/commit/9a0d5161694446605d6e7668234dbcee7116c22a) OADP-8835: add DPA owner reference on velero-ca-bundle ConfigMap
+  - [`3aabcf069ded`](https://github.com/openshift/oadp-operator/commit/3aabcf069ded9b04414d2bc82f1f358883cc0f6f) Merge pull request #2466 from redhat-chai-bot/cherry-pick-1969-to-oadp-1.4
 - :zap: [openshift/velero](https://github.com/openshift/velero/tree/oadp-1.4): `2945c62545ba` → `4afd95eb159a`
   - [`cc9a73d54913`](https://github.com/openshift/velero/commit/cc9a73d549132b5499cf40efc3a3cc3bd2cf419e) Merge pull request #10001 from shubham-pampattiwar/fix/skip-workflows-on-forks
   - [`4afd95eb159a`](https://github.com/openshift/velero/commit/4afd95eb159a0bc8941e5bd1f7de102d59233cc6) Merge pull request #566 from kaovilai/workflow-skip-on-forks-oadp-1.4
